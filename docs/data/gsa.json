@@ -1094,6 +1094,30 @@
    "title": "6FL0658 - GSA seeks to lease Office Space in Orlando, FL",
    "type": "Solicitation"
   },
+  "1eb343c45db445fd97434d93697554f7": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Independence",
+   "deadline": "2026-12-04",
+   "firstSeen": "2026-12-01",
+   "id": "1eb343c45db445fd97434d93697554f7",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/1eb343c45db445fd97434d93697554f7/view",
+   "naics": "531130",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-11-30",
+   "setAside": "No Set aside used",
+   "solnum": "4MO0364",
+   "state": "MO",
+   "title": "General Services Administration (GSA) seeks to lease 383,043 ABOA SF of underground storage space in Independence, MO",
+   "type": "Presolicitation"
+  },
   "1f0bb29ee1a0477292f8b56395c0fb73": {
    "active": true,
    "awardAmount": "1461685.68",
@@ -2327,6 +2351,30 @@
    "title": "Seeking Competitive Lease Proposals \u2013 Administrative Office Space in in Atlanta, GA - Request for Lease Proposals No. 26NAT02",
    "type": "Combined Synopsis/Solicitation"
   },
+  "448cc9bb810941bcb3a4b6da39e79e1b": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Caldwell",
+   "deadline": "2027-01-04",
+   "firstSeen": "2026-12-01",
+   "id": "448cc9bb810941bcb3a4b6da39e79e1b",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/448cc9bb810941bcb3a4b6da39e79e1b/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "kacy.cameron@gsa.gov",
+    "name": "Kacy Cameron",
+    "phone": "2062495330"
+   },
+   "posted": "2026-11-30",
+   "setAside": "No Set aside used",
+   "solnum": "6ID0125",
+   "state": "ID",
+   "title": "Government seeks expressions of interest for 4,630 ABOA SF of Office or Retail space for SSA in Caldwell, Idaho",
+   "type": "Presolicitation"
+  },
   "45ecdae69fc14c0295a9228d5588845c": {
    "active": true,
    "awardAmount": "",
@@ -2582,6 +2630,30 @@
    "state": "FL",
    "title": "GSA Pre-solicitation Notice for Sole Source in Marathon FL (6FL0665)",
    "type": "Presolicitation"
+  },
+  "5179fc830a424a0093c7a987d26876c7": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Fresno",
+   "deadline": "2026-12-14",
+   "firstSeen": "2026-12-01",
+   "id": "5179fc830a424a0093c7a987d26876c7",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/5179fc830a424a0093c7a987d26876c7/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "stephen.janssen@gsa.gov",
+    "name": "Stephen Janssen, GSA Contracting Officer",
+    "phone": "917-675-0957"
+   },
+   "posted": "2026-11-30",
+   "setAside": "",
+   "solnum": "6CA1468",
+   "state": "CA",
+   "title": "Government Seeks to Lease Office Space in Fresno, CA",
+   "type": "Sources Sought"
   },
   "51abf108167649e88e4eed70425fd611": {
    "active": true,
@@ -3238,6 +3310,30 @@
    "title": "General Services Administration Lease: Office Space Pearl, TX",
    "type": "Justification"
   },
+  "72869ce6c283459480977867dad0d2b7": {
+   "active": true,
+   "awardAmount": "19839124.32",
+   "awardee": "OAKWOOD PARTNERS L.L.C.",
+   "city": "",
+   "deadline": "",
+   "firstSeen": "2026-12-01",
+   "id": "72869ce6c283459480977867dad0d2b7",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/72869ce6c283459480977867dad0d2b7/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "William.Korchak@jll.com",
+    "name": "William Korchak",
+    "phone": "2128125818"
+   },
+   "posted": "2026-11-30",
+   "setAside": "No Set aside used",
+   "solnum": "6NY0729",
+   "state": "",
+   "title": "US Government seeks to Lease Office Space in Poughkeepsie, NY",
+   "type": "Award Notice"
+  },
   "732fbbcd38e44ac8a4789fbe03ae23d7": {
    "active": true,
    "awardAmount": "",
@@ -3823,6 +3919,30 @@
    "title": "U.S. Government Seeks to Lease Office and Related Space in Battle Creek, MI",
    "type": "Presolicitation"
   },
+  "8f68378439964d139fbb2ebedd1becb5": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Charlottesville",
+   "deadline": "2026-12-15",
+   "firstSeen": "2026-12-01",
+   "id": "8f68378439964d139fbb2ebedd1becb5",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/8f68378439964d139fbb2ebedd1becb5/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "clarissa.mahoney@gsa.gov",
+    "name": "Clarissa Mahoney - PRAA-C",
+    "phone": ""
+   },
+   "posted": "2026-11-30",
+   "setAside": "",
+   "solnum": "6VA0793",
+   "state": "VA",
+   "title": "The Government is seeking to lease office and related space in Charlottesville, VA for a minimum of 6,000 ANSI/BOMA Office Area (ABOA) to a maximum of 6,600 ABOA square feet.",
+   "type": "Presolicitation"
+  },
   "8f8feec2ad214ccf8062e2314095eac6": {
    "active": true,
    "awardAmount": "",
@@ -3868,6 +3988,54 @@
    "state": "FL",
    "title": "General Services Administration (GSA) seeks to lease the following space in Miami, FL: Solicitation No. 3FL0529",
    "type": "Presolicitation"
+  },
+  "93168f616ce2411298060cbec4f29200": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Bowling Green",
+   "deadline": "2026-12-30",
+   "firstSeen": "2026-12-01",
+   "id": "93168f616ce2411298060cbec4f29200",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/93168f616ce2411298060cbec4f29200/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "raquel.howard@gsa.gov",
+    "name": "Raquel Howard",
+    "phone": "4045040012"
+   },
+   "posted": "2026-11-30",
+   "setAside": "",
+   "solnum": "8KY2143-1",
+   "state": "KY",
+   "title": "8KY2143-U.S. Government Seeks to Lease Office and Related Space in Bowling Green and Surrounding Areas",
+   "type": "Presolicitation"
+  },
+  "93225550b4dc48a7badda27fb468a598": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "",
+   "firstSeen": "2026-12-01",
+   "id": "93225550b4dc48a7badda27fb468a598",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/93225550b4dc48a7badda27fb468a598/view",
+   "naics": "531120",
+   "office": "Pbs R7 Office Of Leasing",
+   "poc": {
+    "email": "joseph.schurle@gsa.gov",
+    "name": " Joseph Schurle",
+    "phone": "8169267240"
+   },
+   "posted": "2026-11-30",
+   "setAside": "",
+   "solnum": "6GA0350",
+   "state": "",
+   "title": "General Services Administration Leasing: Office Space Atlanta City, Georgia",
+   "type": "Justification"
   },
   "9368ed9a4d7849c7b545a05e0e86438e": {
    "active": true,
@@ -4498,6 +4666,30 @@
    "title": "General Services Administration-Lease, Office Space, Albuquerque, NM",
    "type": "Award Notice"
   },
+  "a74d77c7989449109d7ca92736a78fb0": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Albany",
+   "deadline": "2026-12-09",
+   "firstSeen": "2026-12-01",
+   "id": "a74d77c7989449109d7ca92736a78fb0",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/a74d77c7989449109d7ca92736a78fb0/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "elizabeth.mccullough@gsa.gov",
+    "name": "Elizabeth McCullough",
+    "phone": "2675932398"
+   },
+   "posted": "2026-11-30",
+   "setAside": "No Set aside used",
+   "solnum": "3NY0919",
+   "state": "NY",
+   "title": "US Government Notice of Lease Requirement in Albany, NY",
+   "type": "Presolicitation"
+  },
   "a799b7fb719947448b5f1d8b9c9e9e40": {
    "active": true,
    "awardAmount": "",
@@ -4599,7 +4791,6 @@
    "deadline": "",
    "firstSeen": "2026-11-27",
    "id": "aa574f2781ff4d49822744e9b34e566e",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/aa574f2781ff4d49822744e9b34e566e/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -5175,6 +5366,30 @@
    "state": "TX",
    "title": "General Services Administration (GSA) Seeks to lease the following space: Solicitation No. 4TX1001",
    "type": "Presolicitation"
+  },
+  "be103700d59946848f7f950418c50ec5": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Blythe",
+   "deadline": "2027-01-08",
+   "firstSeen": "2026-12-01",
+   "id": "be103700d59946848f7f950418c50ec5",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/be103700d59946848f7f950418c50ec5/view",
+   "naics": "531120",
+   "office": "Pbs R9 Leasing Div",
+   "poc": {
+    "email": "joseph.yu@gsa.gov",
+    "name": "Joseph Yu",
+    "phone": ""
+   },
+   "posted": "2026-11-30",
+   "setAside": "",
+   "solnum": "8CA3587",
+   "state": "CA",
+   "title": "US GOVERNMENT SEEKS TO LEASE OFFICE SPACE IN BLYTHE, CA",
+   "type": "Solicitation"
   },
   "be241405bde7418f90db8c54dece2e59": {
    "active": true,
@@ -6904,6 +7119,30 @@
    "title": "0FL2359 Justification for Other Than Full and Open Competition",
    "type": "Justification"
   },
+  "f33afee2f8db490c85cef714ca819916": {
+   "active": true,
+   "awardAmount": "302280.00",
+   "awardee": "DENISON PARKING INC",
+   "city": "Indianapolis",
+   "deadline": "",
+   "firstSeen": "2026-12-01",
+   "id": "f33afee2f8db490c85cef714ca819916",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/f33afee2f8db490c85cef714ca819916/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "henry.hargrove@gsa.gov",
+    "name": "Henry Hargrove III",
+    "phone": ""
+   },
+   "posted": "2026-11-27",
+   "setAside": "No Set aside used",
+   "solnum": "6IN0201",
+   "state": "IN",
+   "title": "Award Notice / Posting redacted Justification for Other than Full and-Open Competition",
+   "type": "Award Notice"
+  },
   "f4d0721b800f45199b2e0fa686643987": {
    "active": true,
    "awardAmount": "",
@@ -7164,5 +7403,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-11-27T21:47:17+00:00"
+ "updated": "2026-12-01T03:30:42+00:00"
 }
