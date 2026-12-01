@@ -31,6 +31,7 @@ jobs:
           EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_TO_GSA: ${{ secrets.EMAIL_TO_GSA }}
+          EMAIL_TO_SETASIDE: ${{ secrets.EMAIL_TO_SETASIDE }}
           PORTAL_URL: ${{ vars.PORTAL_URL }}
 
       - name: Save updated data for the portal

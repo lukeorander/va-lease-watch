@@ -38,6 +38,7 @@
   nav.views .n { font-size: 12px; opacity: .75; margin-left: 4px; }
 
   .controls { display: flex; gap: 10px; flex-wrap: wrap; padding: 18px 0 10px; align-items: center; }
+  .controls select { max-width: 260px; }
   .controls input, .controls select { font: inherit; padding: 8px 10px; border: 1px solid #C9CED6; background: #fff; border-radius: 3px; }
   .controls input { flex: 1 1 240px; }
   .controls .spacer { flex: 1; }
@@ -102,7 +103,7 @@
   <div class="wrap">
     <div class="masthead">
       <div class="titlebar"><h1 id="feedTitle">VA Lease Watch</h1>
-        <nav class="feeds" aria-label="Agency"><a href="./" data-feed="va">VA</a><a href="./?feed=gsa" data-feed="gsa">GSA</a></nav></div>
+        <nav class="feeds" aria-label="Agency"><a href="./" data-feed="va">VA</a><a href="./?feed=gsa" data-feed="gsa">GSA</a><a href="./?feed=hz" data-feed="hz">HUBZone/ISBEE</a></nav></div>
       <div class="stamp" id="stamp">Loading SAM.gov data…</div>
     </div>
     <p class="summary" id="summary"></p>
@@ -117,8 +118,10 @@
 
 <main class="wrap">
   <div class="controls">
-    <input id="q" type="search" placeholder="Search title, city, solicitation number" aria-label="Search">
+    <input id="q" type="search" placeholder="Search title, city, agency, NAICS, solicitation #" aria-label="Search">
     <select id="state" aria-label="State"><option value="">All states</option></select>
+    <select id="agency" aria-label="Agency" hidden><option value="">All agencies</option></select>
+    <select id="setaside" aria-label="Set-aside" hidden><option value="">All set-asides</option></select>
     <select id="status" aria-label="My status">
       <option value="">Any status</option>
       <option value="unreviewed">Unreviewed</option>
@@ -137,14 +140,18 @@
 (() => {
   const FEEDS = {
     va:  { name: "VA Lease Watch",  noun: "VA lease notice",  data: "data/opportunities.json", store: "vlw:" },
-    gsa: { name: "GSA Lease Watch", noun: "GSA lease notice", data: "data/gsa.json",           store: "glw:" }
+    gsa: { name: "GSA Lease Watch", noun: "GSA lease notice", data: "data/gsa.json",           store: "glw:" },
+    hz:  { name: "HUBZone & ISBEE Watch", noun: "HUBZone/ISBEE notice", data: "data/setaside.json", store: "hlw:", wide: true }
   };
-  const feedKey = new URLSearchParams(location.search).get("feed") === "gsa" ? "gsa" : "va";
+  const requested = new URLSearchParams(location.search).get("feed");
+  const feedKey = FEEDS[requested] ? requested : "va";
   const FEED = FEEDS[feedKey];
   document.title = FEED.name + " | The Avens Group";
   document.getElementById("feedTitle").textContent = FEED.name;
   for (const a of document.querySelectorAll(".feeds a")) a.setAttribute("aria-current", a.dataset.feed === feedKey ? "page" : "false");
-  const SOON = 60, HOT = 15;
+  const SOON = 60, HOT = 15, PAGE = 150;
+  let limit = PAGE;
+  const shortSetAside = d => (d || "").replace(/\s*\([^()]*\)\s*$/, "").trim();
   const BUCKETS = [[5, "Due within 5 days"], [10, "Due in 6 to 10 days"], [15, "Due in 11 to 15 days"],
                    [30, "Due in 16 to 30 days"], [45, "Due in 31 to 45 days"], [60, "Due in 46 to 60 days"]];
   const bucketOf = n => BUCKETS.find(b => n <= b[0]);
@@ -174,11 +181,15 @@
   function filtered() {
     const q = document.getElementById("q").value.trim().toLowerCase();
     const st = document.getElementById("state").value;
+    const ag = document.getElementById("agency").value;
+    const sa = document.getElementById("setaside").value;
     const ms = document.getElementById("status").value;
     return items.filter(r => views[view](r)
       && (!st || r.state === st)
+      && (!ag || r.agency === ag)
+      && (!sa || shortSetAside(r.setAside) === sa)
       && (!ms || statusOf(r) === ms)
-      && (!q || [r.title, r.city, r.state, r.solnum, r.office].join(" ").toLowerCase().includes(q)))
+      && (!q || [r.title, r.city, r.state, r.solnum, r.office, r.agency, r.naics].join(" ").toLowerCase().includes(q)))
       .sort((a, b) => {
         if (view === "awards" || view === "all") return (b.posted || "").localeCompare(a.posted || "");
         const da = daysLeft(a), db = daysLeft(b);
@@ -207,7 +218,8 @@
       return;
     }
     let lastBucket = null;
-    list.innerHTML = rows.map(r => {
+    const shown = rows.slice(0, limit);
+    list.innerHTML = shown.map(r => {
       let groupHead = "";
       if (view === "soon") {
         const b = bucketOf(daysLeft(r));
@@ -219,17 +231,18 @@
       }
       const s = statusOf(r), note = (marks[r.id] && marks[r.id].note) || "";
       const where = [r.city, r.state].filter(Boolean).join(", ") || "Location not listed";
+      const agencyBit = FEED.wide && r.agency ? `<span>${esc(r.agency)}</span>` : "";
       const tags = [
         r.firstSeen === latestSeen ? `<span class="tag new">New today</span>` : "",
         r.isUpdate ? `<span class="tag">Amendment</span>` : "",
-        r.setAside ? `<span class="tag ${/service-disabled|sdvosb/i.test(r.setAside) ? "sdvosb" : ""}">${esc(r.setAside.replace(/\s*\(FAR.*\)$/, ""))}</span>` : "",
+        r.setAside ? `<span class="tag ${/service-disabled|sdvosb/i.test(r.setAside) ? "sdvosb" : ""}">${esc(shortSetAside(r.setAside))}</span>` : "",
         isAward(r) && r.awardee ? `<span class="tag">Awarded to ${esc(r.awardee)}${r.awardAmount ? " | $" + Number(r.awardAmount).toLocaleString() : ""}</span>` : ""
       ].join("");
       return groupHead + `<li class="opp ${s === "passed" ? "passed" : ""}" data-id="${esc(r.id)}">
         ${clock(r)}
         <div class="main">
           <h2><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a></h2>
-          <div class="meta"><span>${esc(where)}</span><span>${esc(r.type)}</span>${r.solnum ? `<span>${esc(r.solnum)}</span>` : ""}</div>
+          <div class="meta">${agencyBit}<span>${esc(where)}</span><span>${esc(r.type)}</span>${r.solnum ? `<span>${esc(r.solnum)}</span>` : ""}</div>
           <div class="tags">${tags}</div>
           <details ${note ? "open" : ""}><summary>Contact and notes</summary>
             <div class="more">${esc(r.office)}${r.poc && r.poc.name ? `<br>${esc(r.poc.name)}` : ""}${r.poc && r.poc.email ? ` | <a href="mailto:${esc(r.poc.email)}">${esc(r.poc.email)}</a>` : ""}${r.poc && r.poc.phone ? ` | ${esc(r.poc.phone)}` : ""}
@@ -242,7 +255,10 @@
             ${["unreviewed", "watching", "pursuing", "passed"].map(o => `<option value="${o}" ${o === s ? "selected" : ""}>${o[0].toUpperCase() + o.slice(1)}</option>`).join("")}
           </select></div>
       </li>`;
-    }).join("");
+    }).join("") + (rows.length > shown.length
+      ? `<li class="empty"><button class="btn" id="more">Show ${Math.min(PAGE, rows.length - shown.length)} more of ${rows.length - shown.length} remaining</button></li>` : "");
+    const more = document.getElementById("more");
+    if (more) more.onclick = () => { limit += PAGE; render(); };
   }
 
   function save(id, patch) {
@@ -258,13 +274,14 @@
     const li = e.target.closest("li.opp");
     if (li && e.target.matches("[data-note]")) save(li.dataset.id, { note: e.target.value });
   });
-  for (const id of ["q", "state", "status"]) document.getElementById(id).addEventListener("input", render);
+  for (const id of ["q", "state", "agency", "setaside", "status"])
+    document.getElementById(id).addEventListener("input", () => { limit = PAGE; render(); });
   document.querySelector("nav.views").addEventListener("click", e => {
-    const b = e.target.closest("button"); if (b) { view = b.dataset.view; render(); }
+    const b = e.target.closest("button"); if (b) { view = b.dataset.view; limit = PAGE; render(); }
   });
 
   document.getElementById("csv").addEventListener("click", () => {
-    const cols = ["title", "city", "state", "type", "solnum", "deadline", "posted", "setAside", "office", "link"];
+    const cols = ["title", "agency", "office", "city", "state", "type", "solnum", "naics", "deadline", "posted", "setAside", "link"];
     const lines = [cols.concat("myStatus", "myNotes").join(",")].concat(filtered().map(r =>
       cols.map(c => r[c]).concat(statusOf(r), (marks[r.id] && marks[r.id].note) || "")
         .map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(",")));
@@ -299,6 +316,14 @@
         (pursuing ? `, and you're pursuing <b>${pursuing}</b>.` : ".");
       const states = [...new Set(items.map(r => r.state).filter(Boolean))].sort();
       document.getElementById("state").insertAdjacentHTML("beforeend", states.map(s => `<option>${s}</option>`).join(""));
+      const fill = (id, values) => {
+        const el = document.getElementById(id);
+        if (values.length < 2) return;
+        el.insertAdjacentHTML("beforeend", values.map(v => `<option>${esc(v)}</option>`).join(""));
+        el.hidden = false;
+      };
+      fill("agency", [...new Set(items.map(r => r.agency).filter(Boolean))].sort());
+      fill("setaside", [...new Set(items.map(r => shortSetAside(r.setAside)).filter(Boolean))].sort());
       render();
     })
     .catch(() => {

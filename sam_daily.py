@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-VA & GSA Lease Watch - daily SAM.gov pull for The Avens Group.
+VA, GSA and HUBZone/ISBEE Lease Watch - daily SAM.gov pull for The Avens Group.
 
 Every run:
   1. Queries the SAM.gov Get Opportunities API for recent VA lease notices
@@ -16,6 +16,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import smtplib
 import sys
 from email.mime.multipart import MIMEMultipart
@@ -37,6 +38,15 @@ FEEDS = [
     {"key": "gsa", "name": "GSA Lease Watch", "noun": "GSA lease notice",
      "agency": "GENERAL SERVICES ADMINISTRATION",
      "data": "docs/data/gsa.json", "to_env": "EMAIL_TO_GSA", "portal_suffix": "?feed=gsa"},
+    # Set-aside feed: every agency and industry, matched by set-aside type instead of agency.
+    # Codes: HZC = HUBZone set-aside, HZS = HUBZone sole source,
+    #        ISBEE = Indian Small Business Economic Enterprise, IEE = Indian Economic Enterprise.
+    {"key": "hz", "name": "HUBZone & ISBEE Watch", "noun": "HUBZone/ISBEE notice",
+     "set_asides": ["HZC", "HZS", "ISBEE", "IEE"],
+     "data": "docs/data/setaside.json", "to_env": "EMAIL_TO_SETASIDE", "portal_suffix": "?feed=hz",
+     "backfill_days": 30,       # first run only; this feed is high-volume
+     "keep_days": 30,           # drop notices once their deadline is this many days past
+     "email_cap": 40},          # max rows per email section; the rest are in the portal
 ]
 # Words that mark a "lease" as NOT real estate live in exclude_words.txt (one per line),
 # so you can edit them in the GitHub website without touching this script.
@@ -102,15 +112,25 @@ def fetch_page_set(params, api_key):
             return out
 
 
-def fetch_all(api_key, days_back):
+def window(days_back):
     today = dt.date.today()
-    window = {"postedFrom": (today - dt.timedelta(days=days_back)).strftime("%m/%d/%Y"),
-              "postedTo": today.strftime("%m/%d/%Y")}
-    raw = []
+    return {"postedFrom": (today - dt.timedelta(days=days_back)).strftime("%m/%d/%Y"),
+            "postedTo": today.strftime("%m/%d/%Y")}
+
+
+def fetch_lease_queries(api_key, days_back):
+    raw, w = [], window(days_back)
     for code in NAICS_CODES:
-        raw += fetch_page_set(dict(window, ncode=code), api_key)
+        raw += fetch_page_set(dict(w, ncode=code), api_key)
     for title in TITLE_QUERIES:
-        raw += fetch_page_set(dict(window, title=title), api_key)
+        raw += fetch_page_set(dict(w, title=title), api_key)
+    return raw
+
+
+def fetch_set_asides(api_key, codes, days_back):
+    raw, w = [], window(days_back)
+    for code in codes:
+        raw += fetch_page_set(dict(w, typeOfSetAside=code), api_key)
     return raw
 
 
@@ -118,6 +138,10 @@ def fetch_all(api_key, days_back):
 def matches_feed(o, feed):
     path = (o.get("fullParentPathName") or "").upper()
     title = (o.get("title") or "").upper()
+    if feed.get("set_asides"):
+        # All industries: only specific notices listed in exclude_words.txt are dropped, not words.
+        return (o.get("typeOfSetAside") in feed["set_asides"]
+                and not is_excluded("", o.get("noticeId"), o.get("solicitationNumber")))
     if feed["agency"] not in path:
         return False
     if is_excluded(title, o.get("noticeId"), o.get("solicitationNumber")):
@@ -152,6 +176,7 @@ def normalize(o):
         "posted": o.get("postedDate") or "",
         "deadline": deadline.isoformat() if deadline else "",
         "office": path.split(".")[-1].strip().title() if path else "",
+        "agency": agency_name(path),
         "city": ((pop.get("city") or {}).get("name") or "").title(),
         "state": (pop.get("state") or {}).get("code") or "",
         "setAside": o.get("typeOfSetAsideDescription") or "",
@@ -166,6 +191,14 @@ def normalize(o):
     }
 
 
+def agency_name(path):
+    top = (path or "").split(".")[0].strip()
+    if "," in top:  # "VETERANS AFFAIRS, DEPARTMENT OF" -> "Department of Veterans Affairs"
+        name, _, prefix = top.partition(",")
+        top = f"{prefix.strip()} {name.strip()}"
+    return top.title().replace(" Of ", " of ").replace(" And ", " and ").replace(" The ", " the ")
+
+
 def is_award(rec):
     return "award" in rec["type"].lower()
 
@@ -177,7 +210,7 @@ def load_store(path):
     return {"updated": None, "items": {}}
 
 
-def merge(store, records, today):
+def merge(store, records, today, keep_days=180):
     items = store["items"]
     known_sols = {r["solnum"] for r in items.values() if r.get("solnum")}
     new, amended = [], []
@@ -195,7 +228,7 @@ def merge(store, records, today):
             known_sols.add(rec["solnum"])
         items[rec["id"]] = rec
     # Prune anything long dead so the file stays small.
-    cutoff = (dt.date.today() - dt.timedelta(days=180)).isoformat()
+    cutoff = (dt.date.today() - dt.timedelta(days=keep_days)).isoformat()
     for key in [k for k, r in items.items()
                 if (r.get("deadline") or r.get("posted", "")[:10] or "9999") < cutoff]:
         del items[key]
@@ -226,11 +259,18 @@ def days_left(rec):
     if not rec.get("deadline"):
         return ""
     n = (dt.date.fromisoformat(rec["deadline"]) - dt.date.today()).days
-    return "due today" if n == 0 else (f"{n} days left" if n > 0 else "closed")
+    return ("due today" if n == 0 else "1 day left" if n == 1 else f"{n} days left" if n > 0 else "closed")
 
 
-def row_html(rec, stripe):
+def short_set_aside(desc):
+    """Drop the trailing '(FAR 19.13)' / '(specific to ...)' part of a set-aside description."""
+    return re.sub(r"\s*\([^()]*\)\s*$", "", desc or "").strip()
+
+
+def row_html(rec, stripe, show_agency=False):
     where = ", ".join(x for x in [rec["city"], rec["state"]] if x) or "Location not listed"
+    if show_agency and rec.get("agency"):
+        where = f"{rec['agency']} | {where}"
     due = (f"Due {dt.date.fromisoformat(rec['deadline']).strftime('%b %d, %Y')} ({days_left(rec)})"
            if rec.get("deadline") else "No response date")
     extra = ""
@@ -242,12 +282,23 @@ def row_html(rec, stripe):
     <tr><td style="background:{bg};padding:12px 14px;border-bottom:1px solid {GRAY};
         font-family:'Century Gothic',Arial,sans-serif;font-size:13px;color:#000;">
       <a href="{esc(rec['link'])}" style="color:{NAVY};font-weight:bold;font-size:14px;text-decoration:none;">{esc(rec['title'])}</a><br>
-      <span style="color:#333;">{esc(where)} | {esc(rec['type'])}{' | ' + esc(rec['setAside']) if rec['setAside'] else ''}</span><br>
-      <span style="color:#333;">{esc(due)}{' | Sol. ' + esc(rec['solnum']) if rec['solnum'] else ''}</span>{extra}
+      <span style="color:#333;">{esc(where)} | {esc(rec['type'])}{' | ' + esc(short_set_aside(rec['setAside'])) if rec['setAside'] else ''}</span><br>
+      <span style="color:#333;">{esc(due)}{' | Sol. ' + esc(rec['solnum']) if rec['solnum'] else ''}{' | NAICS ' + esc(rec['naics']) if show_agency and rec.get('naics') else ''}</span>{extra}
     </td></tr>"""
 
 
-def section_html(title, recs, empty_text):
+def more_row(n):
+    return (f"""<tr><td style="padding:10px 14px;color:{NAVY};font-family:'Century Gothic',Arial,sans-serif;
+        font-size:13px;border-bottom:1px solid {GRAY};font-style:italic;">Plus {n} more in the portal.</td></tr>""")
+
+
+def rows_html(recs, cap=None, show_agency=False):
+    shown = recs[:cap] if cap else recs
+    out = "".join(row_html(r, i % 2 == 1, show_agency) for i, r in enumerate(shown))
+    return out + (more_row(len(recs) - len(shown)) if len(recs) > len(shown) else "")
+
+
+def section_html(title, recs, empty_text, cap=None, show_agency=False):
     head = f"""<tr><td style="background:{ORANGE};color:#fff;padding:8px 14px;
         font-family:'Century Gothic',Arial,sans-serif;font-weight:bold;font-size:14px;">
         {esc(title)} ({len(recs)})</td></tr>"""
@@ -255,11 +306,11 @@ def section_html(title, recs, empty_text):
         body = f"""<tr><td style="padding:10px 14px;color:{SILVER};font-family:'Century Gothic',Arial,sans-serif;
             font-size:13px;border-bottom:1px solid {GRAY};">{esc(empty_text)}</td></tr>"""
     else:
-        body = "".join(row_html(r, i % 2 == 1) for i, r in enumerate(recs))
+        body = rows_html(recs, cap, show_agency)
     return head + body + '<tr><td style="height:14px;"></td></tr>'
 
 
-def due_section_html(soon):
+def due_section_html(soon, cap=None, show_agency=False):
     title = f"Responses due in the next {CLOSING_SOON_DAYS} days"
     if not soon:
         return section_html(title, [], "No upcoming deadlines.")
@@ -275,7 +326,7 @@ def due_section_html(soon):
         body += f"""<tr><td style="background:{NAVY_TINT};color:{NAVY};padding:6px 14px;
             font-family:'Century Gothic',Arial,sans-serif;font-weight:bold;font-size:12px;">
             {esc(label)} ({len(group)})</td></tr>"""
-        body += "".join(row_html(r, i % 2 == 1) for i, r in enumerate(group))
+        body += rows_html(group, cap, show_agency)
     return head + body + '<tr><td style="height:14px;"></td></tr>'
 
 
@@ -285,7 +336,8 @@ def days_until(rec):
 
 def build_email(feed, new, amended, soon, portal_url, first_run):
     name = feed["name"]
-    fresh = [r for r in new if not is_award(r)]
+    cap, wide = feed.get("email_cap"), bool(feed.get("set_asides"))
+    fresh = sorted((r for r in new if not is_award(r)), key=lambda r: r.get("deadline") or "9999")
     awards = [r for r in new + amended if is_award(r)]
     amended = [r for r in amended if not is_award(r)]
     today = dt.date.today().strftime("%A, %B %d, %Y")
@@ -308,10 +360,10 @@ def build_email(feed, new, amended, soon, portal_url, first_run):
         <p style="margin:0 0 10px;">{esc(intro)}</p>{portal}
       </td></tr>
       <tr><td style="padding:0 20px;"><table width="100%" cellpadding="0" cellspacing="0">
-        {section_html("New notices", fresh, "Nothing new posted since the last pull.")}
-        {section_html("Amendments and updates", amended, "No amendments to notices you're tracking.")}
-        {due_section_html(soon)}
-        {section_html("Recent awards", awards, "No new award notices.")}
+        {section_html("New notices", fresh, "Nothing new posted since the last pull.", cap, wide)}
+        {section_html("Amendments and updates", amended, "No amendments to notices you're tracking.", cap, wide)}
+        {due_section_html(soon, cap, wide)}
+        {section_html("Recent awards", awards, "No new award notices.", cap, wide)}
       </table></td></tr>
       <tr><td style="border-top:3px solid {ORANGE};padding:12px 20px;font-family:'Century Gothic',Arial,sans-serif;
           font-size:11px;color:{SILVER};">The Avens Group | 303-731-0530 | GoAvens.com<br>
@@ -387,28 +439,47 @@ def main():
         path = ROOT / feed["data"]
         store = load_store(path)
         # Re-apply the exclude list to saved notices, so new entries clean up the portal too.
+        # The set-aside feed covers every industry, so only specific notices apply to it, not words.
+        wide = bool(feed.get("set_asides"))
         removed = [k for k, r in store["items"].items()
-                   if is_excluded(r.get("title"), r.get("id"), r.get("solnum"))]
+                   if is_excluded("" if wide else r.get("title"), r.get("id"), r.get("solnum"))]
         for k in removed:
             del store["items"][k]
         if removed:
             print(f"{feed['name']}: removed {len(removed)} saved notices matching exclude_words.txt.")
         stores[feed["key"]] = (path, store, not store["items"])
-    any_first = any(first for _, _, first in stores.values())
-    days_back = int(env("BACKFILL_DAYS", "90")) if any_first else int(env("LOOKBACK_DAYS", "4"))
 
+    lookback = int(env("LOOKBACK_DAYS", "4"))
+    lease_first = any(stores[f["key"]][2] for f in FEEDS if not f.get("set_asides"))
     if args.sample:
         raw = json.loads(Path(args.sample).read_text()).get("opportunitiesData", [])
+        raw_by_feed = {f["key"]: raw for f in FEEDS}
     else:
         api_key = env("SAM_API_KEY")
         if not api_key:
             sys.exit("SAM_API_KEY is not set.")
-        raw = fetch_all(api_key, days_back)
-    print(f"Pulled {len(raw)} notices from SAM.gov.")
+        lease_raw = fetch_lease_queries(api_key, int(env("BACKFILL_DAYS", "90")) if lease_first else lookback)
+        print(f"Pulled {len(lease_raw)} lease notices from SAM.gov.")
+        raw_by_feed = {}
+        for f in FEEDS:
+            if not f.get("set_asides"):
+                raw_by_feed[f["key"]] = lease_raw
+                continue
+            days = f.get("backfill_days", 30) if stores[f["key"]][2] else lookback
+            try:
+                raw_by_feed[f["key"]] = fetch_set_asides(api_key, f["set_asides"], days)
+                print(f"Pulled {len(raw_by_feed[f['key']])} set-aside notices from SAM.gov.")
+            except (SystemExit, Exception) as e:  # don't let this feed stop the lease feeds
+                print(f"{f['name']}: SAM.gov pull failed, skipping this feed today: {e}")
+                raw_by_feed[f["key"]] = None
 
     errors = []
     for feed in FEEDS:
         path, store, first_run = stores[feed["key"]]
+        raw = raw_by_feed[feed["key"]]
+        if raw is None:
+            errors.append(feed["name"])
+            continue
         seen, records = set(), []
         for o in raw:
             if o.get("noticeId") in seen or not matches_feed(o, feed):
@@ -419,7 +490,7 @@ def main():
                 continue
             records.append(rec)
 
-        new, amended = merge(store, records, dt.date.today().isoformat())
+        new, amended = merge(store, records, dt.date.today().isoformat(), feed.get("keep_days", 180))
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(store, indent=1, sort_keys=True))
         print(f"{feed['name']}: {len(records)} matches, {len(new)} new, {len(amended)} amended. "
@@ -438,7 +509,7 @@ def main():
                 print(f"{feed['name']} email failed: {e}")
                 errors.append(feed["name"])
     if errors:
-        sys.exit(f"Email failed for: {', '.join(errors)}. Portal data was still saved.")
+        sys.exit(f"Problem with: {', '.join(errors)}. Portal data for the other feeds was still saved.")
 
 if __name__ == "__main__":
     main()

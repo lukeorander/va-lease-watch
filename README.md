@@ -67,3 +67,20 @@ This writes `email_preview.html` and `docs/data/opportunities.json` from fake sa
 - **"daily API limit reached"**: Too many manual runs today. It resets tomorrow.
 - **No email but the run succeeded**: Check the SMTP secrets and the Microsoft 365 SMTP setting above.
 - **Portal says the data file hasn't been created**: Run the workflow once from the Actions tab.
+
+## HUBZone & ISBEE Watch (third feed)
+A separate daily email and portal tab (add `?feed=hz` to the portal link) for every federal notice, any agency and any industry, with one of these set-asides:
+
+| Code | Set-aside |
+|---|---|
+| HZC | HUBZone set-aside |
+| HZS | HUBZone sole source |
+| ISBEE | Indian Small Business Economic Enterprise |
+| IEE | Indian Economic Enterprise |
+
+- Recipients come from the `EMAIL_TO_SETASIDE` secret. Leave it unset and the portal still updates without emailing.
+- The first run loads the last 30 days. After that it pulls the last 4 days each morning like the other feeds.
+- Each email section lists up to 40 notices; the rest are in the portal, which has agency and set-aside filters.
+- Word entries in `exclude_words.txt` do not apply to this feed (it covers every industry). Links and solicitation numbers do.
+- Uses 4 extra SAM.gov API calls per day, more on a heavy day (1,000 notices per call).
+- To change the codes, edit `set_asides` in the `FEEDS` list at the top of `sam_daily.py`.
