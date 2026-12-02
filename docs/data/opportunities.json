@@ -507,6 +507,30 @@
    "title": "Ponce Vet Center - Relocation",
    "type": "Solicitation"
   },
+  "2a1dece9a1034166a6aa4270f92cf9a3": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Lowell",
+   "deadline": "2026-12-07",
+   "firstSeen": "2026-12-02",
+   "id": "2a1dece9a1034166a6aa4270f92cf9a3",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/2a1dece9a1034166a6aa4270f92cf9a3/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "roberta.smiley@va.gov",
+    "name": "Roberta Smiley",
+    "phone": "NA - email inquiries only"
+   },
+   "posted": "2026-12-01",
+   "setAside": "No Set aside used",
+   "solnum": "36C10F27Q0003",
+   "state": "MA",
+   "title": "Real Property Lease - Intent to Sole Source - Lowell, MA",
+   "type": "Sources Sought"
+  },
   "2b26f6c73d6c4552b8b2caa6841fc76c": {
    "active": true,
    "awardAmount": "3126214.00",
@@ -529,6 +553,30 @@
    "state": "AR",
    "title": "Conway CBOC Superseding Lease",
    "type": "Award Notice"
+  },
+  "2b3210da6deb44a197d8fbfecc295725": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "21520",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-02",
+   "id": "2b3210da6deb44a197d8fbfecc295725",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/2b3210da6deb44a197d8fbfecc295725/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "Patti.lorensen@va.gov",
+    "name": "Patti Lorensen",
+    "phone": ""
+   },
+   "posted": "2026-12-01",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "solnum": "36C24W27R0004_Amendment2",
+   "state": "TX",
+   "title": "El Paso, TX Community Based Outpatient Clinic (CBOC)",
+   "type": "Solicitation"
   },
   "2d4a64e46c1a41bf85297b8fc73b423a": {
    "active": true,
@@ -3596,5 +3644,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-01T03:30:41+00:00"
+ "updated": "2026-12-02T11:32:20+00:00"
 }

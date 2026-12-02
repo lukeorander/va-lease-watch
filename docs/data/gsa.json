@@ -1102,7 +1102,6 @@
    "deadline": "2026-12-04",
    "firstSeen": "2026-12-01",
    "id": "1eb343c45db445fd97434d93697554f7",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/1eb343c45db445fd97434d93697554f7/view",
    "naics": "531130",
    "office": "Pbs R00 Center For Broker Services",
@@ -2359,7 +2358,6 @@
    "deadline": "2027-01-04",
    "firstSeen": "2026-12-01",
    "id": "448cc9bb810941bcb3a4b6da39e79e1b",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/448cc9bb810941bcb3a4b6da39e79e1b/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2639,7 +2637,6 @@
    "deadline": "2026-12-14",
    "firstSeen": "2026-12-01",
    "id": "5179fc830a424a0093c7a987d26876c7",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/5179fc830a424a0093c7a987d26876c7/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2747,6 +2744,54 @@
    "state": "CA",
    "title": "Lease Space in Los Angeles, CA",
    "type": "Presolicitation"
+  },
+  "55f614b9af8c445cb71845f990c67190": {
+   "active": true,
+   "awardAmount": "42789364.80",
+   "awardee": "601 SOUTH FIGUEROA LLC",
+   "city": "Los Angeles",
+   "deadline": "",
+   "firstSeen": "2026-12-02",
+   "id": "55f614b9af8c445cb71845f990c67190",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/55f614b9af8c445cb71845f990c67190/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "William.Fletcher@gsa.gov",
+    "name": "William J Fletcher 'Fletch' - Lease Contracting Officer",
+    "phone": "(480) 335-5553"
+   },
+   "posted": "2026-12-01",
+   "setAside": "",
+   "solnum": "9CA3164",
+   "state": "CA",
+   "title": "General Services Administration (GSA) awards 66,753 RSF of Office and related space in Los Angeles, CA.",
+   "type": "Award Notice"
+  },
+  "560113259fad482a8b1c9dcef0aef866": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "48560",
+   "deadline": "2026-12-07",
+   "firstSeen": "2026-12-02",
+   "id": "560113259fad482a8b1c9dcef0aef866",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/560113259fad482a8b1c9dcef0aef866/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "linda.hattersley@gsa.gov",
+    "name": "Linda Hattersley",
+    "phone": "3122090137"
+   },
+   "posted": "2026-12-01",
+   "setAside": "",
+   "solnum": "6TN0262",
+   "state": "TN",
+   "title": "Lease of office space within Nashville, TN Request for Lease Proposals (RLP) #26NAT01",
+   "type": "Combined Synopsis/Solicitation"
   },
   "581ed92189fa4089b75b64d57d0ec872": {
    "active": true,
@@ -3193,6 +3238,30 @@
    "title": "Award Notice for PUB DEFENDERS Portland, ME",
    "type": "Award Notice"
   },
+  "6f64bc664b324a6c82437379c6cb95fc": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Bayamon",
+   "deadline": "2026-12-23",
+   "firstSeen": "2026-12-02",
+   "id": "6f64bc664b324a6c82437379c6cb95fc",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/6f64bc664b324a6c82437379c6cb95fc/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "dominic.vedder@gsa.gov",
+    "name": "Dominic Vedder",
+    "phone": "7038526215"
+   },
+   "posted": "2026-12-01",
+   "setAside": "",
+   "solnum": "4PR0143-1",
+   "state": "PR",
+   "title": "The Government is seeking 4,069 ANSI BOMA Sq Ft of Office and related space in Bayamon, Puerto Rico",
+   "type": "Solicitation"
+  },
   "6ff888112d1e4e13a108c053c5ab25f1": {
    "active": true,
    "awardAmount": "",
@@ -3318,7 +3387,6 @@
    "deadline": "",
    "firstSeen": "2026-12-01",
    "id": "72869ce6c283459480977867dad0d2b7",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/72869ce6c283459480977867dad0d2b7/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -3495,6 +3563,30 @@
    "solnum": "0KY2111",
    "state": "KY",
    "title": "U.S. Government Seeks to Lease Office and Related Space in Lexington, KY",
+   "type": "Presolicitation"
+  },
+  "7eaeec1637624e83a7f27a16b37ceb69": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Los Angeles",
+   "deadline": "2026-12-21",
+   "firstSeen": "2026-12-02",
+   "id": "7eaeec1637624e83a7f27a16b37ceb69",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/7eaeec1637624e83a7f27a16b37ceb69/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "Lindsay.N.Vanover@gsa.gov",
+    "name": "Lindsay Vanover",
+    "phone": "(925) 790-2143"
+   },
+   "posted": "2026-12-01",
+   "setAside": "",
+   "solnum": "6CA1473A",
+   "state": "CA",
+   "title": "General Services Administration (GSA) seeks to lease warehouse space in Los Angeles, CA",
    "type": "Presolicitation"
   },
   "7f142162092a47f5a0e50a1894d217bf": {
@@ -3927,7 +4019,6 @@
    "deadline": "2026-12-15",
    "firstSeen": "2026-12-01",
    "id": "8f68378439964d139fbb2ebedd1becb5",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/8f68378439964d139fbb2ebedd1becb5/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -3997,7 +4088,6 @@
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-01",
    "id": "93168f616ce2411298060cbec4f29200",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/93168f616ce2411298060cbec4f29200/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -4021,7 +4111,6 @@
    "deadline": "",
    "firstSeen": "2026-12-01",
    "id": "93225550b4dc48a7badda27fb468a598",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/93225550b4dc48a7badda27fb468a598/view",
    "naics": "531120",
    "office": "Pbs R7 Office Of Leasing",
@@ -4674,7 +4763,6 @@
    "deadline": "2026-12-09",
    "firstSeen": "2026-12-01",
    "id": "a74d77c7989449109d7ca92736a78fb0",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/a74d77c7989449109d7ca92736a78fb0/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -5018,6 +5106,30 @@
    "state": "NY",
    "title": "Presolicitation notice - Monticello, NY",
    "type": "Presolicitation"
+  },
+  "b33b9ebc4e68420a9f0b5772539069f8": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Fort Worth",
+   "deadline": "2026-12-21",
+   "firstSeen": "2026-12-02",
+   "id": "b33b9ebc4e68420a9f0b5772539069f8",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/b33b9ebc4e68420a9f0b5772539069f8/view",
+   "naics": "531190",
+   "office": "Pbs R7 Office Of Leasing",
+   "poc": {
+    "email": "Chantal.wells@gsa.gov",
+    "name": "Chantal Wells",
+    "phone": ""
+   },
+   "posted": "2026-12-01",
+   "setAside": "",
+   "solnum": "4OK0194",
+   "state": "TX",
+   "title": "General Services Administration Lease: Office Space Tulsa, Oklahoma",
+   "type": "Solicitation"
   },
   "b7941b2414cb4a3f9cc16733800845dc": {
    "active": true,
@@ -5375,7 +5487,6 @@
    "deadline": "2027-01-08",
    "firstSeen": "2026-12-01",
    "id": "be103700d59946848f7f950418c50ec5",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/be103700d59946848f7f950418c50ec5/view",
    "naics": "531120",
    "office": "Pbs R9 Leasing Div",
@@ -6535,6 +6646,30 @@
    "title": "0TN2112 - U.S. Government Seeks Office Space in Clarksville, TN",
    "type": "Presolicitation"
   },
+  "dd70e8c1ca414a16a9f650c43b537b0d": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Phoenix",
+   "deadline": "2027-01-08",
+   "firstSeen": "2026-12-02",
+   "id": "dd70e8c1ca414a16a9f650c43b537b0d",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/dd70e8c1ca414a16a9f650c43b537b0d/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "devpal.gupta@cushwake.com",
+    "name": "Devpal Gupta",
+    "phone": "6025240976"
+   },
+   "posted": "2026-12-01",
+   "setAside": "",
+   "solnum": "3AZ0297",
+   "state": "AZ",
+   "title": "U.S. Government Seeks to Lease 43,279 ABOA of Office Space in Phoenix, AZ - Presoliciation 3AZ0297",
+   "type": "Presolicitation"
+  },
   "de45d4d98a094608ae59db2d969e0daa": {
    "active": true,
    "awardAmount": "",
@@ -7307,6 +7442,30 @@
    "title": "General Services Administration (GSA) seeks to lease office space in Port Angeles, WA and Sequim, WA",
    "type": "Solicitation"
   },
+  "fb41499aa87a445c8666cd6b2dbca261": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Rochester",
+   "deadline": "2026-12-28",
+   "firstSeen": "2026-12-02",
+   "id": "fb41499aa87a445c8666cd6b2dbca261",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/fb41499aa87a445c8666cd6b2dbca261/view",
+   "naics": "531190",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thomas.roberts@gsa.gov",
+    "name": "Thomas Roberts",
+    "phone": "8172017519"
+   },
+   "posted": "2026-12-01",
+   "setAside": "No Set aside used",
+   "solnum": "6NY0820",
+   "state": "NY",
+   "title": "General Services Administration Lease: Office Space Rochester, New York",
+   "type": "Solicitation"
+  },
   "fb9cb86c95994a9c914af88b3cc6d499": {
    "active": true,
    "awardAmount": "",
@@ -7403,5 +7562,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-01T03:30:42+00:00"
+ "updated": "2026-12-02T11:32:22+00:00"
 }
