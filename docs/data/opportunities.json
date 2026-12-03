@@ -515,7 +515,6 @@
    "deadline": "2026-12-07",
    "firstSeen": "2026-12-02",
    "id": "2a1dece9a1034166a6aa4270f92cf9a3",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/2a1dece9a1034166a6aa4270f92cf9a3/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -562,7 +561,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-02",
    "id": "2b3210da6deb44a197d8fbfecc295725",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/2b3210da6deb44a197d8fbfecc295725/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -1617,6 +1615,30 @@
    "title": "Peoria CBOC Succeeding Lease Sources Sought",
    "type": "Sources Sought"
   },
+  "6a9d5868245440efb6abb3aab6ace1c0": {
+   "active": true,
+   "awardAmount": "678465.96",
+   "awardee": "CYNERGY PROFESSIONAL SYSTEMS LLC",
+   "city": "San Antonio",
+   "deadline": "",
+   "firstSeen": "2026-12-03",
+   "id": "6a9d5868245440efb6abb3aab6ace1c0",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/6a9d5868245440efb6abb3aab6ace1c0/view",
+   "naics": "",
+   "office": "257-Network Contract Office 17 (36C257)",
+   "poc": {
+    "email": "Gillian.Hooge@va.gov",
+    "name": "Gillian M. Hooge",
+    "phone": "2103643724"
+   },
+   "posted": "2026-12-02",
+   "setAside": "",
+   "solnum": "36C257-27-AP-0731",
+   "state": "NM",
+   "title": "Emergency Bridge for MFD and Printer Lease",
+   "type": "Award Notice"
+  },
   "6c0e1405a911478b9df8836333362128": {
    "active": true,
    "awardAmount": "",
@@ -1731,6 +1753,30 @@
    "state": "FL",
    "title": "X1DB--South Palm Beach County, FL OPC 56,076 ANSI/BOMA",
    "type": "Combined Synopsis/Solicitation"
+  },
+  "763b0004b9ed4bd58fbfb2807d43fa86": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Gassaway",
+   "deadline": "2026-12-04",
+   "firstSeen": "2026-12-03",
+   "id": "763b0004b9ed4bd58fbfb2807d43fa86",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/763b0004b9ed4bd58fbfb2807d43fa86/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "rachael.hallock@va.gov",
+    "name": "Rachael Hallock",
+    "phone": ""
+   },
+   "posted": "2026-12-02",
+   "setAside": "",
+   "solnum": "36C10F27R0019",
+   "state": "WV",
+   "title": "X1DZ- Notice of Intent to Award Succeeding Lease Without Competition- Gassaway, WV 26624",
+   "type": "Sources Sought"
   },
   "797f84918d1e4fa896241cca43e20765": {
    "active": true,
@@ -2515,6 +2561,30 @@
    "title": "Q522--CTX Mobile Austin MRI Lease",
    "type": "Award Notice"
   },
+  "ba2ef187bdb9438a8fa277b2be512291": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-03",
+   "id": "ba2ef187bdb9438a8fa277b2be512291",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ba2ef187bdb9438a8fa277b2be512291/view",
+   "naics": "531120",
+   "office": "255-Network Contract Office 15 (36C255)",
+   "poc": {
+    "email": "terry.martin1@va.gov",
+    "name": "Terry Martin",
+    "phone": ""
+   },
+   "posted": "2026-12-02",
+   "setAside": "No Set aside used",
+   "solnum": "36C25527R0011",
+   "state": "MO",
+   "title": "Lease Medical Space, 19,000 ABOA",
+   "type": "Solicitation"
+  },
   "ba82433d001e480b8d95d44b09cfc70c": {
    "active": true,
    "awardAmount": "",
@@ -3067,6 +3137,30 @@
    "state": "TX",
    "title": "New Replacing for Amarillo Vet Center",
    "type": "Award Notice"
+  },
+  "df5aa8b3e57c458ebb4be36d50ee8036": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Richland Hills",
+   "deadline": "2026-12-04",
+   "firstSeen": "2026-12-03",
+   "id": "df5aa8b3e57c458ebb4be36d50ee8036",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/df5aa8b3e57c458ebb4be36d50ee8036/view",
+   "naics": "531120",
+   "office": "Rpo West (36C24W)",
+   "poc": {
+    "email": "Tashia.Marsh@va.gov",
+    "name": "TaShia Marsh-Brown",
+    "phone": ""
+   },
+   "posted": "2026-12-02",
+   "setAside": "",
+   "solnum": "36C24W26R0055",
+   "state": "TX",
+   "title": "New Lease for VA Clinic (CBOC) Tarrant County, Texas",
+   "type": "Solicitation"
   },
   "e2a273b8f71447d1bfd4ba6db633ccf8": {
    "active": true,
@@ -3644,5 +3738,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-02T11:32:20+00:00"
+ "updated": "2026-12-03T15:34:44+00:00"
 }
