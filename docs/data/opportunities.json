@@ -1131,6 +1131,30 @@
    "title": "X1DB--Department of Veterans Affairs Butler New Castle Road VAMC Butler, PA HISTORIC REUSE OPPORTUNITY Request for Proposals",
    "type": "Combined Synopsis/Solicitation"
   },
+  "4a0c23a3b5424f5cb260ca1bc15dae58": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-08",
+   "firstSeen": "2026-12-04",
+   "id": "4a0c23a3b5424f5cb260ca1bc15dae58",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/4a0c23a3b5424f5cb260ca1bc15dae58/view",
+   "naics": "811210",
+   "office": "252-Network Contract Office 12 (36C252)",
+   "poc": {
+    "email": "vernise.newton@va.gov",
+    "name": "Vernise Newton",
+    "phone": "414-844-4850"
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "36C25227Q0117",
+   "state": "",
+   "title": "J065--CareFusion's BD Pyxis ES Support - MedKP Lease (VA-27-00007790)",
+   "type": "Special Notice"
+  },
   "4a1ff24e1a0d410b9f15ec0315371d66": {
    "active": true,
    "awardAmount": "",
@@ -1623,7 +1647,6 @@
    "deadline": "",
    "firstSeen": "2026-12-03",
    "id": "6a9d5868245440efb6abb3aab6ace1c0",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/6a9d5868245440efb6abb3aab6ace1c0/view",
    "naics": "",
    "office": "257-Network Contract Office 17 (36C257)",
@@ -1731,6 +1754,30 @@
    "title": "X1DB--Department of Veterans Affairs: Official Cancellation CANCELLATION: Historic Reuse ROBLEY REX Louisville, KY",
    "type": "Special Notice"
   },
+  "7484ff8475d0427da46e3f7bfcc09367": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Shelby",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-04",
+   "id": "7484ff8475d0427da46e3f7bfcc09367",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/7484ff8475d0427da46e3f7bfcc09367/view",
+   "naics": "531190",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "william.maddox@va.gov",
+    "name": "William Maddox",
+    "phone": ""
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "36C10F27L0011",
+   "state": "MT",
+   "title": "Shelby/Cutbank MT CBOC New Replacement Lease",
+   "type": "Solicitation"
+  },
   "75c6a6d2c74443f7af93c69b183c71e9": {
    "active": true,
    "awardAmount": "",
@@ -1762,7 +1809,6 @@
    "deadline": "2026-12-04",
    "firstSeen": "2026-12-03",
    "id": "763b0004b9ed4bd58fbfb2807d43fa86",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/763b0004b9ed4bd58fbfb2807d43fa86/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -2145,6 +2191,30 @@
    "solnum": "36C24226R0115",
    "state": "NY",
    "title": "X1DB--Valley Stream CBOC - New Replacing Lease (VA-28-00000026)",
+   "type": "Sources Sought"
+  },
+  "9025fd43a76e4721a55dce3dfd0e861e": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-04",
+   "id": "9025fd43a76e4721a55dce3dfd0e861e",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/9025fd43a76e4721a55dce3dfd0e861e/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "mayra.rosa@va.gov",
+    "name": "Mayra I Rosa",
+    "phone": "813-834-7971"
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "36C10F27Q0010",
+   "state": "",
+   "title": "X1DB--South Memphis, TN Outpatient Clinic 63,337 ANSI/BOMA",
    "type": "Sources Sought"
   },
   "90445e515c1344f89aa99f8c2833eb7f": {
@@ -2569,7 +2639,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-03",
    "id": "ba2ef187bdb9438a8fa277b2be512291",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/ba2ef187bdb9438a8fa277b2be512291/view",
    "naics": "531120",
    "office": "255-Network Contract Office 15 (36C255)",
@@ -3146,7 +3215,6 @@
    "deadline": "2026-12-04",
    "firstSeen": "2026-12-03",
    "id": "df5aa8b3e57c458ebb4be36d50ee8036",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/df5aa8b3e57c458ebb4be36d50ee8036/view",
    "naics": "531120",
    "office": "Rpo West (36C24W)",
@@ -3576,6 +3644,30 @@
    "title": "W038--Wheeled Loader Lease Minneapolis VAMC",
    "type": "Award Notice"
   },
+  "f7d4ab4d2c6040a4991bbc33e55b11d5": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Iron Mountain",
+   "deadline": "2026-12-09",
+   "firstSeen": "2026-12-04",
+   "id": "f7d4ab4d2c6040a4991bbc33e55b11d5",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/f7d4ab4d2c6040a4991bbc33e55b11d5/view",
+   "naics": "339112",
+   "office": "252-Network Contract Office 12 (36C252)",
+   "poc": {
+    "email": "vernise.newton@va.gov",
+    "name": "Vernise L Newton",
+    "phone": "414-844-4850"
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "36C25227Q0117",
+   "state": "",
+   "title": "6515--CareFusion's BD Pyxis ES Support - MedKP Lease (VA-27-00007790)",
+   "type": "Sources Sought"
+  },
   "f97182d2c3244f07b4f763c6b1710b85": {
    "active": true,
    "awardAmount": "1601780.72",
@@ -3738,5 +3830,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-03T15:34:44+00:00"
+ "updated": "2026-12-04T21:20:41+00:00"
 }

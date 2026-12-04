@@ -92,6 +92,30 @@
    "title": "Notice of Intent to Exercise Renewal Option",
    "type": "Special Notice"
   },
+  "0254df9fdeac48c693344895abfdf433": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Atlanta",
+   "deadline": "2027-01-12",
+   "firstSeen": "2026-12-04",
+   "id": "0254df9fdeac48c693344895abfdf433",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/0254df9fdeac48c693344895abfdf433/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "bradford.seifert@gsa.gov",
+    "name": "Brad Seifert",
+    "phone": "2026524192"
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "6GA0306",
+   "state": "GA",
+   "title": "General Services Administration (GSA) seeks to lease the following space in Atlanta, GA: Solicitation No. 6GA0306",
+   "type": "Solicitation"
+  },
   "0279eff6177a4f2dbdc129fd5e12fabd": {
    "active": true,
    "awardAmount": "",
@@ -1870,7 +1894,6 @@
    "deadline": "2026-12-23",
    "firstSeen": "2026-12-03",
    "id": "34ab4896afc14fa9878075812bc3537d",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/34ab4896afc14fa9878075812bc3537d/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -1977,6 +2000,30 @@
    "state": "CA",
    "title": "General Services Administration (GSA) seeks to lease office space in Montclair, CA",
    "type": "Presolicitation"
+  },
+  "37269780f0694786b1dc8254fad1e162": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Wilmington",
+   "deadline": "2026-12-21",
+   "firstSeen": "2026-12-04",
+   "id": "37269780f0694786b1dc8254fad1e162",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/37269780f0694786b1dc8254fad1e162/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "johnetta.haire@gsa.gov",
+    "name": "Johnetta Haire",
+    "phone": "404-610-7034"
+   },
+   "posted": "2026-12-03",
+   "setAside": "No Set aside used",
+   "solnum": "4NC0392",
+   "state": "NC",
+   "title": "NOTICE OF INTENT TO LEASE SPACE USING OTHER THAN FULL & OPEN COMPETITION WILMINGTON, NC",
+   "type": "Sources Sought"
   },
   "3748da05a9f94d64a1616bff981a2087": {
    "active": true,
@@ -2492,6 +2539,30 @@
    "title": "Lease Award - On-Airport TSA Lease",
    "type": "Award Notice"
   },
+  "49aa87995ea14ba388bff8b7fb67b280": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Santa Ana",
+   "deadline": "2027-01-13",
+   "firstSeen": "2026-12-04",
+   "id": "49aa87995ea14ba388bff8b7fb67b280",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/49aa87995ea14ba388bff8b7fb67b280/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "john.a.bell@gsa.gov",
+    "name": "JOHN A. BELL",
+    "phone": ""
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "3CA1715",
+   "state": "CA",
+   "title": "US GOVERNMENT SEEKS TO LEASE SPACE IN SANTA ANA, CA",
+   "type": "Presolicitation"
+  },
   "49b94e65c4a0452fb2a6db69e74ef4b7": {
    "active": true,
    "awardAmount": "",
@@ -2514,6 +2585,30 @@
    "state": "FL",
    "title": "General Services Administration (GSA) Seeks to lease the following space: Solicitation No. 0FL2316",
    "type": "Presolicitation"
+  },
+  "4a993422922c4bb2b22af18ee6728e92": {
+   "active": true,
+   "awardAmount": "69776358.50",
+   "awardee": "UNITED STATES POSTAL SERVICE",
+   "city": "Newark",
+   "deadline": "",
+   "firstSeen": "2026-12-04",
+   "id": "4a993422922c4bb2b22af18ee6728e92",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/4a993422922c4bb2b22af18ee6728e92/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "raffaela.battiloro@gsa.gov",
+    "name": "Raffaela Battiloro",
+    "phone": "2122643446"
+   },
+   "posted": "2026-12-03",
+   "setAside": "",
+   "solnum": "4NJ0273",
+   "state": "NJ",
+   "title": "GSA Award Notice on Lease LNJ00130 to USPS",
+   "type": "Award Notice"
   },
   "4af7395059444480b44526bc41eaf1a2": {
    "active": true,
@@ -2546,7 +2641,6 @@
    "deadline": "2026-12-11",
    "firstSeen": "2026-12-03",
    "id": "4b8343be6fe54d698492d56b1056c2db",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/4b8343be6fe54d698492d56b1056c2db/view",
    "naics": "531120",
    "office": "Pbs R6 Office Of Leasing",
@@ -2825,7 +2919,6 @@
    "deadline": "2027-01-02",
    "firstSeen": "2026-12-03",
    "id": "55c768602a194e419d1b3ff80b38cd2b",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/55c768602a194e419d1b3ff80b38cd2b/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3169,6 +3262,30 @@
    "title": "Lease of Office Space within Ocala, FL. Request for Lease Proposals (RLP) #26NAT01 - Office Space",
    "type": "Combined Synopsis/Solicitation"
   },
+  "64e08a0313d84bcea3ecd5dc72986efb": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Cary",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-04",
+   "id": "64e08a0313d84bcea3ecd5dc72986efb",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/64e08a0313d84bcea3ecd5dc72986efb/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "alexander.litvak@gsa.gov",
+    "name": "Alexander Litvak ",
+    "phone": "646-659-5886"
+   },
+   "posted": "2026-12-04",
+   "setAside": "No Set aside used",
+   "solnum": "4NC0336-REV",
+   "state": "NC",
+   "title": "Lease of Office Space within Sanford, North Carolina. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "66bebcf1a19c49d2ab8dbd749dcc4261": {
    "active": true,
    "awardAmount": "",
@@ -3177,7 +3294,6 @@
    "deadline": "2026-12-07",
    "firstSeen": "2026-12-03",
    "id": "66bebcf1a19c49d2ab8dbd749dcc4261",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/66bebcf1a19c49d2ab8dbd749dcc4261/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3926,7 +4042,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-03",
    "id": "85ab1e73eb75439c9d3b90cecc0297c2",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/85ab1e73eb75439c9d3b90cecc0297c2/view",
    "naics": "531120",
    "office": "Pbs R7 Office Of Leasing",
@@ -4013,6 +4128,54 @@
    "state": "CA",
    "title": "Lease Space in Los Angeles, CA",
    "type": "Presolicitation"
+  },
+  "87565b852f9741a1a4b98131fc9bf492": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Montclair",
+   "deadline": "2027-01-12",
+   "firstSeen": "2026-12-04",
+   "id": "87565b852f9741a1a4b98131fc9bf492",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/87565b852f9741a1a4b98131fc9bf492/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "William.Fletcher@gsa.gov",
+    "name": "William J Fletcher 'Fletch' - Lease Contracting Officer",
+    "phone": "(480) 335-5553"
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "6CA1221",
+   "state": "CA",
+   "title": "General Services Administration (GSA) seeks to lease warehouse space in Montclair, CA",
+   "type": "Solicitation"
+  },
+  "879cbe2550264b95b85b31d891aab34c": {
+   "active": true,
+   "awardAmount": "4022734.94",
+   "awardee": "BEAUMONT TOWER VENTURE, LTD.",
+   "city": "Beaumont",
+   "deadline": "",
+   "firstSeen": "2026-12-04",
+   "id": "879cbe2550264b95b85b31d891aab34c",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/879cbe2550264b95b85b31d891aab34c/view",
+   "naics": "",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "torrence.borden@gsa.gov",
+    "name": "Torrence Borden",
+    "phone": "6828161625"
+   },
+   "posted": "2026-12-03",
+   "setAside": "",
+   "solnum": "3TX1202",
+   "state": "TX",
+   "title": "Lease of Office Space in Beaumont, Texas",
+   "type": "Award Notice"
   },
   "88b1872f03384fe3b2f88dd25db54b31": {
    "active": true,
@@ -4758,6 +4921,30 @@
    "title": "General Services Administration (GSA) Seeks Leased Space in Vicksburg, MS",
    "type": "Presolicitation"
   },
+  "a1c8a6b88cc14025a9f23932e0b2822f": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "San Antonio",
+   "deadline": "2027-01-04",
+   "firstSeen": "2026-12-04",
+   "id": "a1c8a6b88cc14025a9f23932e0b2822f",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/a1c8a6b88cc14025a9f23932e0b2822f/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "spencer.parsons@gsa.gov",
+    "name": "Spencer Parsons - PRAA-C",
+    "phone": "9726921513"
+   },
+   "posted": "2026-12-03",
+   "setAside": "",
+   "solnum": "6TX0841",
+   "state": "TX",
+   "title": "US GOVERNMENT WANTS TO LEASE OFFICE SPACE IN SAN ANTONIO, TX",
+   "type": "Solicitation"
+  },
   "a21649c5916b4798a4b8a1764df55bc8": {
    "active": true,
    "awardAmount": "",
@@ -4919,6 +5106,30 @@
    "state": "TX",
    "title": "General Services Administration-Lease, Office Space, Albuquerque, NM",
    "type": "Award Notice"
+  },
+  "a74d43d845d747b3bcce072307c92bc1": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Denver",
+   "deadline": "2026-12-08",
+   "firstSeen": "2026-12-04",
+   "id": "a74d43d845d747b3bcce072307c92bc1",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/a74d43d845d747b3bcce072307c92bc1/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thayeng.h.chang@gsa.gov",
+    "name": "Thayeng Chang",
+    "phone": "720-257-8505"
+   },
+   "posted": "2026-12-03",
+   "setAside": "",
+   "solnum": "4MT0184",
+   "state": "CO",
+   "title": "US Government Seeking On-Airport Space in Billings, MT",
+   "type": "Sources Sought"
   },
   "a74d77c7989449109d7ca92736a78fb0": {
    "active": true,
@@ -5162,7 +5373,6 @@
    "deadline": "2026-12-22",
    "firstSeen": "2026-12-03",
    "id": "ae5369cde6e1487ebc8fbf969d93ed55",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/ae5369cde6e1487ebc8fbf969d93ed55/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -5458,6 +5668,30 @@
    "solnum": "1AK2099",
    "state": "AK",
    "title": "General Services Administration (GSA) seeks to lease office space in Palmer and Wasilla, AK",
+   "type": "Presolicitation"
+  },
+  "b8bbf15677bd4e6f9866c2a0e821faf1": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "York",
+   "deadline": "2026-12-08",
+   "firstSeen": "2026-12-04",
+   "id": "b8bbf15677bd4e6f9866c2a0e821faf1",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/b8bbf15677bd4e6f9866c2a0e821faf1/view",
+   "naics": "531120",
+   "office": "Pbs R3 Office Of Leasing",
+   "poc": {
+    "email": "jennifer.kauffmann@gsa.gov",
+    "name": "Jennifer M Kauffmann",
+    "phone": "2672945227"
+   },
+   "posted": "2026-12-03",
+   "setAside": "",
+   "solnum": "3PA0408",
+   "state": "PA",
+   "title": "Leased Office Space in York, PA",
    "type": "Presolicitation"
   },
   "b8d574974a914fbf863d7c8c197b50b7": {
@@ -5953,7 +6187,6 @@
    "deadline": "2026-12-29",
    "firstSeen": "2026-12-03",
    "id": "c579158ba21f43b0b25271a3ef5f45e5",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/c579158ba21f43b0b25271a3ef5f45e5/view",
    "naics": "531190",
    "office": "Pbs Office Of Leasing",
@@ -6038,6 +6271,30 @@
    "state": "NC",
    "title": "6NC0185 General Services Administration (GSA) seeks to lease 3,500 SQ FT of warehouse space in Raleigh, NC",
    "type": "Presolicitation"
+  },
+  "c85bc18d23e149e3ae8a13f269c75b9e": {
+   "active": true,
+   "awardAmount": "2940817.46",
+   "awardee": "ISI FEDERAL WAY LLC",
+   "city": "Federal Way",
+   "deadline": "",
+   "firstSeen": "2026-12-04",
+   "id": "c85bc18d23e149e3ae8a13f269c75b9e",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/c85bc18d23e149e3ae8a13f269c75b9e/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "Susan.baghdikian@gsa.gov",
+    "name": "Susan Baghdikian",
+    "phone": "2139233918"
+   },
+   "posted": "2026-12-04",
+   "setAside": "",
+   "solnum": "6WA0547",
+   "state": "WA",
+   "title": "Award of lease for Office space in Federal Way, WA",
+   "type": "Award Notice"
   },
   "c8fc8bb0f7ea48f6a27701504adbea9f": {
    "active": true,
@@ -7473,7 +7730,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-03",
    "id": "f1c265f8636c4636b52813b214293f15",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/f1c265f8636c4636b52813b214293f15/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -7797,5 +8053,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-03T15:34:45+00:00"
+ "updated": "2026-12-04T21:20:41+00:00"
 }
