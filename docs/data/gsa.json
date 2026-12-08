@@ -23,6 +23,30 @@
    "title": "U.S. Government Seeks To Lease Office Space in Bridgeport, CT",
    "type": "Presolicitation"
   },
+  "00c9cbb81c9d4b6da82a3edef1e026b4": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Saipan",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-08",
+   "id": "00c9cbb81c9d4b6da82a3edef1e026b4",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/00c9cbb81c9d4b6da82a3edef1e026b4/view",
+   "naics": "531120",
+   "office": "Pbs R6 Office Of Leasing",
+   "poc": {
+    "email": "frank.whiting@gsa.gov",
+    "name": "Frank Whiting",
+    "phone": ""
+   },
+   "posted": "2026-12-07",
+   "setAside": "",
+   "solnum": "3MP0022",
+   "state": "MP",
+   "title": "Lease Space in Saipan, Commonwealth of the Northern Mariana Islands",
+   "type": "Presolicitation"
+  },
   "0117fdac98f74cccb8a300bcf5522846": {
    "active": true,
    "awardAmount": "",
@@ -100,7 +124,6 @@
    "deadline": "2027-01-12",
    "firstSeen": "2026-12-04",
    "id": "0254df9fdeac48c693344895abfdf433",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/0254df9fdeac48c693344895abfdf433/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2237,6 +2260,30 @@
    "title": "Justification of Lease Extension, 10,307 ABOA SF of Office space in Wichita Falls, TX",
    "type": "Justification"
   },
+  "3c1f736ba7b743ceb195be6f0f1bb508": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Denver",
+   "deadline": "2026-12-24",
+   "firstSeen": "2026-12-08",
+   "id": "3c1f736ba7b743ceb195be6f0f1bb508",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/3c1f736ba7b743ceb195be6f0f1bb508/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "dana.mcneil@gsa.gov",
+    "name": "Dana McNeil",
+    "phone": "(503) 383-1783"
+   },
+   "posted": "2026-12-07",
+   "setAside": "",
+   "solnum": "6CO0558-2",
+   "state": "IN",
+   "title": "U.S. Government Seeks to Lease Office Space in Denver, Colorado",
+   "type": "Presolicitation"
+  },
   "3d8718c8300f41c8a5724d5c10301823": {
    "active": true,
    "awardAmount": "",
@@ -2516,6 +2563,30 @@
    "title": "General Services Administration Lease: Office Space Pearl, TX",
    "type": "Award Notice"
   },
+  "4663632b0264474ca79ea68aa0307995": {
+   "active": true,
+   "awardAmount": "13878461.00",
+   "awardee": "443 DONELSON PIKE, LLC",
+   "city": "Nashville",
+   "deadline": "",
+   "firstSeen": "2026-12-08",
+   "id": "4663632b0264474ca79ea68aa0307995",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/4663632b0264474ca79ea68aa0307995/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "bradford.seifert@gsa.gov",
+    "name": "Brad Seifert",
+    "phone": "2026524192"
+   },
+   "posted": "2026-12-07",
+   "setAside": "",
+   "solnum": "5TN0300",
+   "state": "TN",
+   "title": "Award Notice in Nashville, TN: Solicitation No. 5TN0300",
+   "type": "Award Notice"
+  },
   "499eac6ed4474f5a9ae64b8883166c22": {
    "active": true,
    "awardAmount": "295000.00",
@@ -2547,7 +2618,6 @@
    "deadline": "2027-01-13",
    "firstSeen": "2026-12-04",
    "id": "49aa87995ea14ba388bff8b7fb67b280",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/49aa87995ea14ba388bff8b7fb67b280/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -3270,7 +3340,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-04",
    "id": "64e08a0313d84bcea3ecd5dc72986efb",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/64e08a0313d84bcea3ecd5dc72986efb/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4137,7 +4206,6 @@
    "deadline": "2027-01-12",
    "firstSeen": "2026-12-04",
    "id": "87565b852f9741a1a4b98131fc9bf492",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/87565b852f9741a1a4b98131fc9bf492/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -5529,6 +5597,30 @@
    "title": "General Services Administration Lease: Office Space Tulsa, Oklahoma",
    "type": "Solicitation"
   },
+  "b3732a11207d4704b1efc7d8e8058610": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Los Angeles",
+   "deadline": "2026-12-21",
+   "firstSeen": "2026-12-08",
+   "id": "b3732a11207d4704b1efc7d8e8058610",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/b3732a11207d4704b1efc7d8e8058610/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "Lindsay.N.Vanover@gsa.gov",
+    "name": "Lindsay Vanover",
+    "phone": "(925) 790-2143"
+   },
+   "posted": "2026-12-07",
+   "setAside": "",
+   "solnum": "6CA1473A",
+   "state": "CA",
+   "title": "General Services Administration (GSA) seeks to lease warehouse space in Los Angeles, CA",
+   "type": "Presolicitation"
+  },
   "b7941b2414cb4a3f9cc16733800845dc": {
    "active": true,
    "awardAmount": "1065330.00",
@@ -6280,7 +6372,6 @@
    "deadline": "",
    "firstSeen": "2026-12-04",
    "id": "c85bc18d23e149e3ae8a13f269c75b9e",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/c85bc18d23e149e3ae8a13f269c75b9e/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -6295,6 +6386,30 @@
    "state": "WA",
    "title": "Award of lease for Office space in Federal Way, WA",
    "type": "Award Notice"
+  },
+  "c8ebe558e3b24e459816f48a2e072349": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Buffalo",
+   "deadline": "2027-02-05",
+   "firstSeen": "2026-12-08",
+   "id": "c8ebe558e3b24e459816f48a2e072349",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/c8ebe558e3b24e459816f48a2e072349/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "Darrin.Hotaling@gsa.gov",
+    "name": "Darrin Hotaling - Lease Contracting Officer",
+    "phone": "(303) 963-6576"
+   },
+   "posted": "2026-12-07",
+   "setAside": "",
+   "solnum": "5WY0078",
+   "state": "WY",
+   "title": "General Services Administration (GSA) seeks to lease Office, Warehouse and Secured Wareyard space in Buffalo, WY",
+   "type": "Solicitation"
   },
   "c8fc8bb0f7ea48f6a27701504adbea9f": {
    "active": true,
@@ -8053,5 +8168,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-04T21:20:41+00:00"
+ "updated": "2026-12-08T02:45:49+00:00"
 }

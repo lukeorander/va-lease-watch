@@ -668,6 +668,30 @@
    "title": "W066--Olympus Scope Lease & Maintenance in support of the Sioux Falls VA HCS",
    "type": "Award Notice"
   },
+  "30dd9abc31934592a7a5651e102aa5d8": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-08",
+   "id": "30dd9abc31934592a7a5651e102aa5d8",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/30dd9abc31934592a7a5651e102aa5d8/view",
+   "naics": "531120",
+   "office": "255-Network Contract Office 15 (36C255)",
+   "poc": {
+    "email": "terry.martin1@va.gov",
+    "name": "Terry Martin",
+    "phone": ""
+   },
+   "posted": "2026-12-07",
+   "setAside": "No Set aside used",
+   "solnum": "36C25527R0011",
+   "state": "MO",
+   "title": "Lease Medical Space, 19,000 ABOA",
+   "type": "Solicitation"
+  },
   "3493649c2b4843aaac895bba8ba1cf43": {
    "active": true,
    "awardAmount": "",
@@ -1200,6 +1224,30 @@
    "state": "MO",
    "title": "Lease Medical Space, 19,000 ABOA",
    "type": "Solicitation"
+  },
+  "4e0be1a0552d40e7904b487d3ac753a4": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-11",
+   "firstSeen": "2026-12-08",
+   "id": "4e0be1a0552d40e7904b487d3ac753a4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/4e0be1a0552d40e7904b487d3ac753a4/view",
+   "naics": "811210",
+   "office": "252-Network Contract Office 12 (36C252)",
+   "poc": {
+    "email": "vernise.newton@va.gov",
+    "name": "Vernise L Newton",
+    "phone": "414-844-4850"
+   },
+   "posted": "2026-12-07",
+   "setAside": "",
+   "solnum": "36C25227Q0117",
+   "state": "",
+   "title": "J065--CareFusion's BD Pyxis ES Support - MedKP Lease (VA-27-00007790)",
+   "type": "Special Notice"
   },
   "4f293229cdae418bad222ae16ad946d5": {
    "active": true,
@@ -1762,7 +1810,6 @@
    "deadline": "2027-01-05",
    "firstSeen": "2026-12-04",
    "id": "7484ff8475d0427da46e3f7bfcc09367",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/7484ff8475d0427da46e3f7bfcc09367/view",
    "naics": "531190",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -2201,7 +2248,6 @@
    "deadline": "2027-01-05",
    "firstSeen": "2026-12-04",
    "id": "9025fd43a76e4721a55dce3dfd0e861e",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/9025fd43a76e4721a55dce3dfd0e861e/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -3652,7 +3698,6 @@
    "deadline": "2026-12-09",
    "firstSeen": "2026-12-04",
    "id": "f7d4ab4d2c6040a4991bbc33e55b11d5",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/f7d4ab4d2c6040a4991bbc33e55b11d5/view",
    "naics": "339112",
    "office": "252-Network Contract Office 12 (36C252)",
@@ -3783,6 +3828,30 @@
    "title": "X1DB--Fort Wayne FY2025 OPC RLP",
    "type": "Combined Synopsis/Solicitation"
   },
+  "fd1872f68e594365a9dc1308ecb6cd31": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "21520",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-08",
+   "id": "fd1872f68e594365a9dc1308ecb6cd31",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/fd1872f68e594365a9dc1308ecb6cd31/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "Patti.lorensen@va.gov",
+    "name": "Patti Lorensen",
+    "phone": ""
+   },
+   "posted": "2026-12-07",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "solnum": "36C24W27R0004_Amendment2",
+   "state": "TX",
+   "title": "El Paso, TX Community Based Outpatient Clinic (CBOC)",
+   "type": "Solicitation"
+  },
   "fe643cd69094435f8f4b668c46838e9b": {
    "active": true,
    "awardAmount": "",
@@ -3830,5 +3899,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-04T21:20:41+00:00"
+ "updated": "2026-12-08T02:45:49+00:00"
 }
