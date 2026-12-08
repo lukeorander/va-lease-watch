@@ -31,7 +31,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-08",
    "id": "00c9cbb81c9d4b6da82a3edef1e026b4",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/00c9cbb81c9d4b6da82a3edef1e026b4/view",
    "naics": "531120",
    "office": "Pbs R6 Office Of Leasing",
@@ -162,6 +161,30 @@
    "state": "FL",
    "title": "Redacted JOFOC (Lease Extension) in Pembroke Pines, FL",
    "type": "Justification"
+  },
+  "02847d10149f493383fa99cbe56bfe8f": {
+   "active": true,
+   "awardAmount": "279994418.00",
+   "awardee": "ARLINGTON VA I FGF LLC",
+   "city": "Arlington",
+   "deadline": "",
+   "firstSeen": "2026-12-08",
+   "id": "02847d10149f493383fa99cbe56bfe8f",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/02847d10149f493383fa99cbe56bfe8f/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "henry.chapman@gsa.gov",
+    "name": "Henry O. Chapman",
+    "phone": "2025855665"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "0VA2549",
+   "state": "VA",
+   "title": "U.S. Government Awards Lease of Office and Related Space in Arlington, Virginia",
+   "type": "Award Notice"
   },
   "03e48299788a4f51a2eb3b245f087283": {
    "active": true,
@@ -932,6 +955,30 @@
    "title": "US GOVERNMENT WANTS TO LEASE OFFICE SPACE IN SAN ANTONIO, TX",
    "type": "Presolicitation"
   },
+  "185c0817670e429584886590a8c8df33": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Newark",
+   "deadline": "2026-12-29",
+   "firstSeen": "2026-12-08",
+   "id": "185c0817670e429584886590a8c8df33",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/185c0817670e429584886590a8c8df33/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "alanna.fitzpatrick@gsa.gov",
+    "name": "Alanna Fitzpatrick Rutz",
+    "phone": "3472770795"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "5NJ0301",
+   "state": "NJ",
+   "title": "5NJ0301 DEA Newark Sources Sought",
+   "type": "Sources Sought"
+  },
   "18a6d4317e87412b8b75b7614589428e": {
    "active": true,
    "awardAmount": "",
@@ -1441,6 +1488,30 @@
    "state": "IL",
    "title": "U.S. Government Seeking to Lease Warehouse Space in Chicago, IL",
    "type": "Presolicitation"
+  },
+  "24fdc25d3e014873a519beb6787d6926": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Lakeland",
+   "deadline": "2026-12-28",
+   "firstSeen": "2026-12-08",
+   "id": "24fdc25d3e014873a519beb6787d6926",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/24fdc25d3e014873a519beb6787d6926/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "tyrekca.miller@gsa.gov",
+    "name": "Tyrekca Miller",
+    "phone": "6786409097"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "6FL0714",
+   "state": "FL",
+   "title": "Government seeking office space in Lakeland, FL",
+   "type": "Solicitation"
   },
   "25850beebd4c48b5afc059fef272db29": {
    "active": true,
@@ -2236,6 +2307,30 @@
    "title": "Lease of Office Space within Philadelphia, PA. Request for Lease Proposals (RLP) #26NAT02",
    "type": "Presolicitation"
   },
+  "3bc1e6d92ab941c2b4f5f8dfa88df405": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Phoenix",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-08",
+   "id": "3bc1e6d92ab941c2b4f5f8dfa88df405",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/3bc1e6d92ab941c2b4f5f8dfa88df405/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "daniel.j.mcgrath@gsa.gov",
+    "name": "Daniel McGrath",
+    "phone": "6198407842"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "4AZ0309",
+   "state": "AZ",
+   "title": "General Services Administration (GSA) seeks to lease 65,289 ABOA SF of Office space in Phoenix, AZ",
+   "type": "Solicitation"
+  },
   "3c1f1d8f83c64701b63f8f75de40bb3c": {
    "active": true,
    "awardAmount": "",
@@ -2268,7 +2363,6 @@
    "deadline": "2026-12-24",
    "firstSeen": "2026-12-08",
    "id": "3c1f736ba7b743ceb195be6f0f1bb508",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/3c1f736ba7b743ceb195be6f0f1bb508/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -2571,7 +2665,6 @@
    "deadline": "",
    "firstSeen": "2026-12-08",
    "id": "4663632b0264474ca79ea68aa0307995",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/4663632b0264474ca79ea68aa0307995/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3049,6 +3142,30 @@
    "state": "TN",
    "title": "Lease of office space within Nashville, TN Request for Lease Proposals (RLP) #26NAT01",
    "type": "Combined Synopsis/Solicitation"
+  },
+  "577d64c1161249e5b745297c207debad": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Anchorage",
+   "deadline": "",
+   "firstSeen": "2026-12-08",
+   "id": "577d64c1161249e5b745297c207debad",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/577d64c1161249e5b745297c207debad/view",
+   "naics": "531120",
+   "office": "Pbs R7 Office Of Leasing",
+   "poc": {
+    "email": "Chantal.wells@gsa.gov",
+    "name": "Chantal Wells",
+    "phone": ""
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "3AK0295",
+   "state": "AK",
+   "title": "General Services Administration (GSA) Lease: Office Space Anchorage, Alaska",
+   "type": "Justification"
   },
   "581ed92189fa4089b75b64d57d0ec872": {
    "active": true,
@@ -4055,6 +4172,30 @@
    "title": "US GOVERNMENT AWARDS SOLE SOURCE LEASE IN RENO, NV",
    "type": "Justification"
   },
+  "840550025b0c4cfe9c9404f06c3f4a89": {
+   "active": true,
+   "awardAmount": "192155336.40",
+   "awardee": "USGBF ONE LIBERTY CENTER LLC",
+   "city": "Arlington",
+   "deadline": "",
+   "firstSeen": "2026-12-08",
+   "id": "840550025b0c4cfe9c9404f06c3f4a89",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/840550025b0c4cfe9c9404f06c3f4a89/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "henry.chapman@gsa.gov",
+    "name": "Henry O. Chapman",
+    "phone": "2025855665"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "0VA2550",
+   "state": "VA",
+   "title": "U.S. Government Awards Lease of Office and Related Space in Suburban Virginia",
+   "type": "Award Notice"
+  },
   "8422b1c8c50e4d91bad1d971b7a11fbd": {
    "active": true,
    "awardAmount": "",
@@ -4338,6 +4479,30 @@
    "title": "JOFOC for Caldwell, ID",
    "type": "Justification"
   },
+  "8cfd51a493764131b1b646fe72e0c250": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Hyannis",
+   "deadline": "2026-12-31",
+   "firstSeen": "2026-12-08",
+   "id": "8cfd51a493764131b1b646fe72e0c250",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/8cfd51a493764131b1b646fe72e0c250/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "dominic.vedder@gsa.gov",
+    "name": "Dominic Vedder",
+    "phone": "7038526215"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "4MA0230",
+   "state": "MA",
+   "title": "United States Government Seeks To Lease Office Space In Hyannis, MA",
+   "type": "Presolicitation"
+  },
   "8e080f81ff134c95ac44d6c8b30c9a8c": {
    "active": true,
    "awardAmount": "",
@@ -4544,6 +4709,30 @@
    "state": "FL",
    "title": "General Services Administration (GSA) seeks to lease the following space in Miami, FL:",
    "type": "Solicitation"
+  },
+  "9427be1f64cb41da8cb49d16f101938e": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Auburn",
+   "deadline": "2027-01-04",
+   "firstSeen": "2026-12-08",
+   "id": "9427be1f64cb41da8cb49d16f101938e",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/9427be1f64cb41da8cb49d16f101938e/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "dana.mcneil@gsa.gov",
+    "name": "Dana McNeil",
+    "phone": "5033831783"
+   },
+   "posted": "2026-12-08",
+   "setAside": "No Set aside used",
+   "solnum": "6WA0574",
+   "state": "NE",
+   "title": "U.S. Government Seeks Warehouse Space in Auburn, WA",
+   "type": "Presolicitation"
   },
   "9544f51f7c0f4007b4f4d6b52f54aff7": {
    "active": true,
@@ -4989,6 +5178,30 @@
    "title": "General Services Administration (GSA) Seeks Leased Space in Vicksburg, MS",
    "type": "Presolicitation"
   },
+  "9fa56053834d4b738235397719aba794": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Santa Ana",
+   "deadline": "2027-01-13",
+   "firstSeen": "2026-12-08",
+   "id": "9fa56053834d4b738235397719aba794",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/9fa56053834d4b738235397719aba794/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "john.a.bell@gsa.gov",
+    "name": "JOHN A. BELL",
+    "phone": ""
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "3CA1715",
+   "state": "CA",
+   "title": "US GOVERNMENT SEEKS TO LEASE SPACE IN SANTA ANA, CA",
+   "type": "Presolicitation"
+  },
   "a1c8a6b88cc14025a9f23932e0b2822f": {
    "active": true,
    "awardAmount": "",
@@ -5244,6 +5457,30 @@
    "state": "PA",
    "title": "Notice of Intent to Lease Space Using Other Than Full and Open Competition",
    "type": "Presolicitation"
+  },
+  "a83cc2261c3e438985b11421f5b5ebe9": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Newark",
+   "deadline": "2026-12-29",
+   "firstSeen": "2026-12-08",
+   "id": "a83cc2261c3e438985b11421f5b5ebe9",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/a83cc2261c3e438985b11421f5b5ebe9/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "alanna.fitzpatrick@gsa.gov",
+    "name": "Alanna Fitzpatrick Rutz",
+    "phone": "3472770795"
+   },
+   "posted": "2026-12-08",
+   "setAside": "No Set aside used",
+   "solnum": "5NJ0252A",
+   "state": "NJ",
+   "title": "5NJ0252 DEA Newark Sources Sought",
+   "type": "Sources Sought"
   },
   "a86be3a05f3244aab4f55f3ba39989a4": {
    "active": true,
@@ -5605,7 +5842,6 @@
    "deadline": "2026-12-21",
    "firstSeen": "2026-12-08",
    "id": "b3732a11207d4704b1efc7d8e8058610",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/b3732a11207d4704b1efc7d8e8058610/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -6395,7 +6631,6 @@
    "deadline": "2027-02-05",
    "firstSeen": "2026-12-08",
    "id": "c8ebe558e3b24e459816f48a2e072349",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/c8ebe558e3b24e459816f48a2e072349/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -7555,6 +7790,30 @@
    "title": "Redacted Justification for 0MD2322 in Baltimore, MD",
    "type": "Justification"
   },
+  "ea5c5fcb87054c52a2ecba1b06991efd": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Miami",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-08",
+   "id": "ea5c5fcb87054c52a2ecba1b06991efd",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/ea5c5fcb87054c52a2ecba1b06991efd/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "bradford.seifert@gsa.gov",
+    "name": "Brad Seifert",
+    "phone": "2026524192"
+   },
+   "posted": "2026-12-08",
+   "setAside": "",
+   "solnum": "6FL0677",
+   "state": "FL",
+   "title": "General Services Administration (GSA) seeks to lease the following space: Solicitation No. 6FL0677",
+   "type": "Presolicitation"
+  },
   "ea611ad662254ca685581ea74a2594c2": {
    "active": true,
    "awardAmount": "",
@@ -8168,5 +8427,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-08T02:45:49+00:00"
+ "updated": "2026-12-08T23:53:21+00:00"
 }

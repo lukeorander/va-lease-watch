@@ -1233,7 +1233,6 @@
    "deadline": "2026-12-11",
    "firstSeen": "2026-12-08",
    "id": "4e0be1a0552d40e7904b487d3ac753a4",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/4e0be1a0552d40e7904b487d3ac753a4/view",
    "naics": "811210",
    "office": "252-Network Contract Office 12 (36C252)",
@@ -1962,6 +1961,30 @@
    "state": "",
    "title": "X1DB--Tampa, FL Community Living Center CLC 144,302 ANSI/BOMA 152,167 RSF",
    "type": "Award Notice"
+  },
+  "7ecc3e9c79ec44479fa44f0a05e5b883": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-08",
+   "id": "7ecc3e9c79ec44479fa44f0a05e5b883",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/7ecc3e9c79ec44479fa44f0a05e5b883/view",
+   "naics": "531120",
+   "office": "255-Network Contract Office 15 (36C255)",
+   "poc": {
+    "email": "terry.martin1@va.gov",
+    "name": "Terry Martin",
+    "phone": ""
+   },
+   "posted": "2026-12-08",
+   "setAside": "No Set aside used",
+   "solnum": "36C25527R0011",
+   "state": "MO",
+   "title": "Lease Medical Space, 19,000 ABOA",
+   "type": "Solicitation"
   },
   "7efcc00f7fb24500afa544f48586a200": {
    "active": true,
@@ -3836,7 +3859,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-08",
    "id": "fd1872f68e594365a9dc1308ecb6cd31",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/fd1872f68e594365a9dc1308ecb6cd31/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -3899,5 +3921,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-08T02:45:49+00:00"
+ "updated": "2026-12-08T23:53:20+00:00"
 }
