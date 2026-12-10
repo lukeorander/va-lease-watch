@@ -170,7 +170,6 @@
    "deadline": "",
    "firstSeen": "2026-12-08",
    "id": "02847d10149f493383fa99cbe56bfe8f",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/02847d10149f493383fa99cbe56bfe8f/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -963,7 +962,6 @@
    "deadline": "2026-12-29",
    "firstSeen": "2026-12-08",
    "id": "185c0817670e429584886590a8c8df33",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/185c0817670e429584886590a8c8df33/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -1211,6 +1209,30 @@
    "state": "FL",
    "title": "6FL0658 - GSA seeks to lease Office Space in Orlando, FL",
    "type": "Solicitation"
+  },
+  "1e912feba238413490914c298f661f56": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Saipan",
+   "deadline": "2026-12-23",
+   "firstSeen": "2026-12-10",
+   "id": "1e912feba238413490914c298f661f56",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/1e912feba238413490914c298f661f56/view",
+   "naics": "531120",
+   "office": "Pbs R6 Office Of Leasing",
+   "poc": {
+    "email": "frank.whiting@gsa.gov",
+    "name": "Frank Whiting",
+    "phone": ""
+   },
+   "posted": "2026-12-09",
+   "setAside": "",
+   "solnum": "3MP0022",
+   "state": "MP",
+   "title": "Lease Space in Saipan, Commonwealth of the Northern Mariana Islands",
+   "type": "Presolicitation"
   },
   "1eb343c45db445fd97434d93697554f7": {
    "active": true,
@@ -1497,7 +1519,6 @@
    "deadline": "2026-12-28",
    "firstSeen": "2026-12-08",
    "id": "24fdc25d3e014873a519beb6787d6926",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/24fdc25d3e014873a519beb6787d6926/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -1653,6 +1674,30 @@
    "state": "VA",
    "title": "Lease of Office Space within Norfolk, VA. Request for Lease Proposals (RLP) #26NAT02",
    "type": "Combined Synopsis/Solicitation"
+  },
+  "2944f574ff814a97a6ac5636384f1c3a": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Mcallen",
+   "deadline": "2027-01-14",
+   "firstSeen": "2026-12-10",
+   "id": "2944f574ff814a97a6ac5636384f1c3a",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/2944f574ff814a97a6ac5636384f1c3a/view",
+   "naics": "531130",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "nicole.simmerman@gsa.gov",
+    "name": "Nicole Simmerman",
+    "phone": ""
+   },
+   "posted": "2026-12-09",
+   "setAside": "No Set aside used",
+   "solnum": "4TX1115",
+   "state": "TX",
+   "title": "General Services Administration (GSA) seeks to lease the following space: McAllen, Texas",
+   "type": "Solicitation"
   },
   "298039c4eea04b129563b96098661f45": {
    "active": true,
@@ -2026,6 +2071,30 @@
    "title": "Post Award Synopsis TSA Vineyard Haven On-Airport Renewal",
    "type": "Award Notice"
   },
+  "3619921336634fc4ba1b976fc02cce88": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Ponce",
+   "deadline": "2027-01-08",
+   "firstSeen": "2026-12-10",
+   "id": "3619921336634fc4ba1b976fc02cce88",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/3619921336634fc4ba1b976fc02cce88/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "timothy.wells@gsa.gov",
+    "name": "Tim Wells",
+    "phone": "2674437331"
+   },
+   "posted": "2026-12-09",
+   "setAside": "",
+   "solnum": "2PR0158-1",
+   "state": "PR",
+   "title": "Request for Lease Proposals 2PR0158-1, Warehouse Space in Ponce, Puerto Rico",
+   "type": "Solicitation"
+  },
   "361d3db4b4db49f0aab220e4c6c1411d": {
    "active": true,
    "awardAmount": "3472350.92",
@@ -2260,6 +2329,30 @@
    "title": "General Services Administration (GSA) seeks to lease the following space: Solicitation No. 6GA0308",
    "type": "Solicitation"
   },
+  "3b62168acf5049e183457d164336d0dc": {
+   "active": true,
+   "awardAmount": "2329480.00",
+   "awardee": "MBL Ventures, LLLP",
+   "city": "Vidalia",
+   "deadline": "",
+   "firstSeen": "2026-12-10",
+   "id": "3b62168acf5049e183457d164336d0dc",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/3b62168acf5049e183457d164336d0dc/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "melissa.hein@gsa.gov",
+    "name": "Melissa Hein - PRAA-C",
+    "phone": "2123261064"
+   },
+   "posted": "2026-12-09",
+   "setAside": "",
+   "solnum": "0GA2191",
+   "state": "GA",
+   "title": "Award Notice: General Services Administration (GSA) seeks to lease office space in Vidalia, GA",
+   "type": "Award Notice"
+  },
   "3b906c33f6684dbf9ca265c57d8c19e7": {
    "active": true,
    "awardAmount": "",
@@ -2315,7 +2408,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-08",
    "id": "3bc1e6d92ab941c2b4f5f8dfa88df405",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/3bc1e6d92ab941c2b4f5f8dfa88df405/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2469,6 +2561,30 @@
    "state": "WY",
    "title": "General Services Administration (GSA) Seeks To Lease The Following Space:",
    "type": "Presolicitation"
+  },
+  "41348f5903814bd19437b3eaa5ac2298": {
+   "active": true,
+   "awardAmount": "48696391.65",
+   "awardee": "EGP 5441 ALBUQUERQUE LLC",
+   "city": "Albuquerque",
+   "deadline": "",
+   "firstSeen": "2026-12-10",
+   "id": "41348f5903814bd19437b3eaa5ac2298",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/41348f5903814bd19437b3eaa5ac2298/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "kristin.ritter@gsa.gov",
+    "name": "Kristin D. Ritter",
+    "phone": "8168066818"
+   },
+   "posted": "2026-12-09",
+   "setAside": "",
+   "solnum": "2NM0197",
+   "state": "NM",
+   "title": "Lease Award for Albuquerque, NM",
+   "type": "Award Notice"
   },
   "4333ce08611044efb947213cad57d387": {
    "active": true,
@@ -3151,7 +3267,6 @@
    "deadline": "",
    "firstSeen": "2026-12-08",
    "id": "577d64c1161249e5b745297c207debad",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/577d64c1161249e5b745297c207debad/view",
    "naics": "531120",
    "office": "Pbs R7 Office Of Leasing",
@@ -3635,6 +3750,30 @@
    "title": "General Services Administration (GSA) seeks to lease the following space in Atlanta, GA: Solicitation No. 6GA0339",
    "type": "Presolicitation"
   },
+  "6d4a4fdf9174465cbf511feff34b1261": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Milwaukee",
+   "deadline": "2027-01-11",
+   "firstSeen": "2026-12-10",
+   "id": "6d4a4fdf9174465cbf511feff34b1261",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/6d4a4fdf9174465cbf511feff34b1261/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "crystal.garibay@gsa.gov",
+    "name": "Crystal Garibay",
+    "phone": ""
+   },
+   "posted": "2026-12-09",
+   "setAside": "No Set aside used",
+   "solnum": "3WI0227",
+   "state": "WI",
+   "title": "US Government seeks 26,550 \u2013 29,297 ABOA SF of office and related space in Milwaukee, WI.",
+   "type": "Presolicitation"
+  },
   "6eb34dd3b507498a8f07f454418b8c31": {
    "active": true,
    "awardAmount": "1621094.00",
@@ -3985,6 +4124,30 @@
    "title": "U.S. Government Seeks to Lease Office and Related Space in Lexington, KY",
    "type": "Presolicitation"
   },
+  "7c435f876f1346fa9ede887dc0282ebd": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Auburn",
+   "deadline": "2027-01-04",
+   "firstSeen": "2026-12-10",
+   "id": "7c435f876f1346fa9ede887dc0282ebd",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/7c435f876f1346fa9ede887dc0282ebd/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "dana.mcneil@gsa.gov",
+    "name": "Dana McNeil",
+    "phone": "5033831783"
+   },
+   "posted": "2026-12-09",
+   "setAside": "No Set aside used",
+   "solnum": "6WA0574",
+   "state": "WA",
+   "title": "U.S. Government Seeks Warehouse Space in Auburn, WA",
+   "type": "Presolicitation"
+  },
   "7eaeec1637624e83a7f27a16b37ceb69": {
    "active": true,
    "awardAmount": "",
@@ -4180,7 +4343,6 @@
    "deadline": "",
    "firstSeen": "2026-12-08",
    "id": "840550025b0c4cfe9c9404f06c3f4a89",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/840550025b0c4cfe9c9404f06c3f4a89/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -4487,7 +4649,6 @@
    "deadline": "2026-12-31",
    "firstSeen": "2026-12-08",
    "id": "8cfd51a493764131b1b646fe72e0c250",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/8cfd51a493764131b1b646fe72e0c250/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -5186,7 +5347,6 @@
    "deadline": "2027-01-13",
    "firstSeen": "2026-12-08",
    "id": "9fa56053834d4b738235397719aba794",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/9fa56053834d4b738235397719aba794/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -5466,7 +5626,6 @@
    "deadline": "2026-12-29",
    "firstSeen": "2026-12-08",
    "id": "a83cc2261c3e438985b11421f5b5ebe9",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/a83cc2261c3e438985b11421f5b5ebe9/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -5692,6 +5851,30 @@
    "state": "UT",
    "title": "General Services Administration (GSA) seeks to lease office space in Salt Lake City, UT",
    "type": "Presolicitation"
+  },
+  "af324b67780d46958747d35abf681dca": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Albuquerque",
+   "deadline": "",
+   "firstSeen": "2026-12-10",
+   "id": "af324b67780d46958747d35abf681dca",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/af324b67780d46958747d35abf681dca/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "kristin.ritter@gsa.gov",
+    "name": "Kristin D. Ritter",
+    "phone": "8168066818"
+   },
+   "posted": "2026-12-09",
+   "setAside": "",
+   "solnum": "2NM0197",
+   "state": "NM",
+   "title": "JOFOC for Albuquerque, NM",
+   "type": "Justification"
   },
   "b062cee5062a46e0b6768c2e35a75a26": {
    "active": true,
@@ -6949,6 +7132,30 @@
    "title": "Justification for Other Than Full and Open Competition - Atlanta, GA",
    "type": "Justification"
   },
+  "ce03877e848a483e85928f6b85a7abe4": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Brownsville",
+   "deadline": "2027-01-11",
+   "firstSeen": "2026-12-10",
+   "id": "ce03877e848a483e85928f6b85a7abe4",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/ce03877e848a483e85928f6b85a7abe4/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "jason.lichty@gsa.gov",
+    "name": "Jason Lichty",
+    "phone": "9727392213"
+   },
+   "posted": "2026-12-09",
+   "setAside": "",
+   "solnum": "4TX1080-A",
+   "state": "TX",
+   "title": "RLP 4TX1080 BROWNSVILLE / HARLINGEN TX",
+   "type": "Solicitation"
+  },
   "d08cf5f8842042b8b45d56e9ad466caa": {
    "active": true,
    "awardAmount": "272602.68",
@@ -7798,7 +8005,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-08",
    "id": "ea5c5fcb87054c52a2ecba1b06991efd",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/ea5c5fcb87054c52a2ecba1b06991efd/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -7976,6 +8182,30 @@
    "solnum": "5NY0701",
    "state": "NY",
    "title": "This is a Pre-Solicitation for a Succeeding Antenna Lease in Buffalo, NY",
+   "type": "Presolicitation"
+  },
+  "ee39a2f3e2a04e14a36757e98d3554dd": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "72660",
+   "deadline": "2027-01-11",
+   "firstSeen": "2026-12-10",
+   "id": "ee39a2f3e2a04e14a36757e98d3554dd",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/ee39a2f3e2a04e14a36757e98d3554dd/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "robert.jones@gsa.gov",
+    "name": "Robert E. Jones, Jr",
+    "phone": ""
+   },
+   "posted": "2026-12-09",
+   "setAside": "No Set aside used",
+   "solnum": "1IL2284",
+   "state": "IL",
+   "title": "US Government seeks 5,383-6,190 ABOA SF of office and related space in Springfield, IL.",
    "type": "Presolicitation"
   },
   "eef9df6ddda74c8a8df041387123c248": {
@@ -8307,6 +8537,30 @@
    "title": "General Services Administration (GSA) seeks to lease office space in Port Angeles, WA and Sequim, WA",
    "type": "Solicitation"
   },
+  "faeadae460ca447ebfe191b3a82b6f1a": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Orlando",
+   "deadline": "2027-01-02",
+   "firstSeen": "2026-12-10",
+   "id": "faeadae460ca447ebfe191b3a82b6f1a",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/faeadae460ca447ebfe191b3a82b6f1a/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "Ryan.Ohagan@gsa.gov",
+    "name": "Ryan O'Hagan",
+    "phone": "6172834027"
+   },
+   "posted": "2026-12-09",
+   "setAside": "No Set aside used",
+   "solnum": "3FL0509",
+   "state": "FL",
+   "title": "U.S. General Services Administration Seeking Leased Space in Orlando, FL",
+   "type": "Sources Sought"
+  },
   "fb41499aa87a445c8666cd6b2dbca261": {
    "active": true,
    "awardAmount": "",
@@ -8427,5 +8681,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-08T23:53:21+00:00"
+ "updated": "2026-12-10T03:54:24+00:00"
 }

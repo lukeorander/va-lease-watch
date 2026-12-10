@@ -1970,7 +1970,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-08",
    "id": "7ecc3e9c79ec44479fa44f0a05e5b883",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/7ecc3e9c79ec44479fa44f0a05e5b883/view",
    "naics": "531120",
    "office": "255-Network Contract Office 15 (36C255)",
@@ -3921,5 +3920,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-08T23:53:20+00:00"
+ "updated": "2026-12-10T03:54:23+00:00"
 }
