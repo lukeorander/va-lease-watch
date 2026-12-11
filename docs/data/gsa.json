@@ -46,6 +46,30 @@
    "title": "Lease Space in Saipan, Commonwealth of the Northern Mariana Islands",
    "type": "Presolicitation"
   },
+  "010877b8a4ad47d4bb8c1c6ef3806cc4": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Hyattsville",
+   "deadline": "",
+   "firstSeen": "2026-12-11",
+   "id": "010877b8a4ad47d4bb8c1c6ef3806cc4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/010877b8a4ad47d4bb8c1c6ef3806cc4/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "alanna.fitzpatrick@gsa.gov",
+    "name": "Alanna Fitzpatrick Rutz",
+    "phone": "3472770795"
+   },
+   "posted": "2026-12-10",
+   "setAside": "",
+   "solnum": "2MD0442",
+   "state": "MD",
+   "title": "BEP Hyattsville MD",
+   "type": "Justification"
+  },
   "0117fdac98f74cccb8a300bcf5522846": {
    "active": true,
    "awardAmount": "",
@@ -1218,7 +1242,6 @@
    "deadline": "2026-12-23",
    "firstSeen": "2026-12-10",
    "id": "1e912feba238413490914c298f661f56",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/1e912feba238413490914c298f661f56/view",
    "naics": "531120",
    "office": "Pbs R6 Office Of Leasing",
@@ -1279,6 +1302,30 @@
    "state": "CA",
    "title": "US Government Awards Extension in San Diego, CA",
    "type": "Award Notice"
+  },
+  "1fb7a7843c8e4d3e9fec98b9d0e4e165": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "36208",
+   "deadline": "2026-12-14",
+   "firstSeen": "2026-12-11",
+   "id": "1fb7a7843c8e4d3e9fec98b9d0e4e165",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/1fb7a7843c8e4d3e9fec98b9d0e4e165/view",
+   "naics": "531120",
+   "office": "Pbs R7 Office Of Leasing",
+   "poc": {
+    "email": "michael.sianan@gsa.gov",
+    "name": "Michael Sianan",
+    "phone": "8179781504"
+   },
+   "posted": "2026-12-10",
+   "setAside": "",
+   "solnum": "6TX0960",
+   "state": "TX",
+   "title": "General Services Administration (GSA) Lease: Office Space Houston, Texas",
+   "type": "Presolicitation"
   },
   "2048dbf0579042dda23c918588437edd": {
    "active": true,
@@ -1768,6 +1815,30 @@
    "title": "SOLICITATION: RLP PACKAGE: The Government is seeking to lease office and related space in FT. LEE, NEW JERSEY for a minimum of 24,936 ANSI/BOMA (ABOA) to a maximum of 26,183 ABOA square feet.",
    "type": "Solicitation"
   },
+  "2a19b5f7b7a247848194a6407fc142c6": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Abilene",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-11",
+   "id": "2a19b5f7b7a247848194a6407fc142c6",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/2a19b5f7b7a247848194a6407fc142c6/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "nicole.simmerman@gsa.gov",
+    "name": "Nicole Simmerman",
+    "phone": ""
+   },
+   "posted": "2026-12-10",
+   "setAside": "",
+   "solnum": "3TX1215_Abilene",
+   "state": "TX",
+   "title": "Lease of Office Space within ABILENE, TX. Request for Lease Proposals (RLP) #26NAT01 - Office Space",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "2a98a6ac96414882bc31fdb5017e9454": {
    "active": true,
    "awardAmount": "",
@@ -2079,7 +2150,6 @@
    "deadline": "2027-01-08",
    "firstSeen": "2026-12-10",
    "id": "3619921336634fc4ba1b976fc02cce88",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/3619921336634fc4ba1b976fc02cce88/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -2337,7 +2407,6 @@
    "deadline": "",
    "firstSeen": "2026-12-10",
    "id": "3b62168acf5049e183457d164336d0dc",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/3b62168acf5049e183457d164336d0dc/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2570,7 +2639,6 @@
    "deadline": "",
    "firstSeen": "2026-12-10",
    "id": "41348f5903814bd19437b3eaa5ac2298",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/41348f5903814bd19437b3eaa5ac2298/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3726,6 +3794,30 @@
    "title": "Request for Lease Proposals - GSA seeks to lease the following space to be used as a Community Outpatient Clinic (CBOC) by the Department of Veterans Affairs in Philadelphia, PA",
    "type": "Solicitation"
   },
+  "6cef03bec5a54bc4addbe760e753fc70": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Red Hook",
+   "deadline": "2026-12-15",
+   "firstSeen": "2026-12-11",
+   "id": "6cef03bec5a54bc4addbe760e753fc70",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/6cef03bec5a54bc4addbe760e753fc70/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "richard.downey@gsa.gov",
+    "name": "Richard T. Downey, Jr.",
+    "phone": "2025855664"
+   },
+   "posted": "2026-12-10",
+   "setAside": "",
+   "solnum": "5NY0716",
+   "state": "NY",
+   "title": "U.S. Government Seeks to Lease Warehouse and Related space in Brooklyn, NY",
+   "type": "Presolicitation"
+  },
   "6cf903edb8164a048e6db7195ff26a60": {
    "active": true,
    "awardAmount": "",
@@ -3758,7 +3850,6 @@
    "deadline": "2027-01-11",
    "firstSeen": "2026-12-10",
    "id": "6d4a4fdf9174465cbf511feff34b1261",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/6d4a4fdf9174465cbf511feff34b1261/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4132,7 +4223,6 @@
    "deadline": "2027-01-04",
    "firstSeen": "2026-12-10",
    "id": "7c435f876f1346fa9ede887dc0282ebd",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/7c435f876f1346fa9ede887dc0282ebd/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -5860,7 +5950,6 @@
    "deadline": "",
    "firstSeen": "2026-12-10",
    "id": "af324b67780d46958747d35abf681dca",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/af324b67780d46958747d35abf681dca/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -7140,7 +7229,6 @@
    "deadline": "2027-01-11",
    "firstSeen": "2026-12-10",
    "id": "ce03877e848a483e85928f6b85a7abe4",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/ce03877e848a483e85928f6b85a7abe4/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -8192,7 +8280,6 @@
    "deadline": "2027-01-11",
    "firstSeen": "2026-12-10",
    "id": "ee39a2f3e2a04e14a36757e98d3554dd",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/ee39a2f3e2a04e14a36757e98d3554dd/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -8348,6 +8435,54 @@
    "state": "NE",
    "title": "NOTICE OF INTENT TO LEASE SPACE USING OTHER THAN FULL & OPEN COMPETITION OMAHA, NEBRASKA",
    "type": "Special Notice"
+  },
+  "f270335bf1b94e389b8546912c7a7e1a": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Mcallen",
+   "deadline": "2027-01-14",
+   "firstSeen": "2026-12-11",
+   "id": "f270335bf1b94e389b8546912c7a7e1a",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/f270335bf1b94e389b8546912c7a7e1a/view",
+   "naics": "531130",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "nicole.simmerman@gsa.gov",
+    "name": "Nicole Simmerman",
+    "phone": ""
+   },
+   "posted": "2026-12-10",
+   "setAside": "No Set aside used",
+   "solnum": "4TX1115",
+   "state": "TX",
+   "title": "General Services Administration (GSA) seeks to lease the following space: McAllen, Texas",
+   "type": "Solicitation"
+  },
+  "f306d8afb29b469fbcba46cbdde4d9dc": {
+   "active": true,
+   "awardAmount": "27445347.01",
+   "awardee": "ROCKSIDE EQUITIES HOLDINGS, LLC",
+   "city": "",
+   "deadline": "",
+   "firstSeen": "2026-12-11",
+   "id": "f306d8afb29b469fbcba46cbdde4d9dc",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/f306d8afb29b469fbcba46cbdde4d9dc/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "jon.vanderplough@jll.com",
+    "name": "Jon Vanderplough",
+    "phone": "2169374376"
+   },
+   "posted": "2026-12-10",
+   "setAside": "No Set aside used",
+   "solnum": "6OH0315",
+   "state": "",
+   "title": "General Services Administration (GSA) Award for 6OH0315 Cleveland, Ohio",
+   "type": "Award Notice"
   },
   "f33afee2f8db490c85cef714ca819916": {
    "active": true,
@@ -8545,7 +8680,6 @@
    "deadline": "2027-01-02",
    "firstSeen": "2026-12-10",
    "id": "faeadae460ca447ebfe191b3a82b6f1a",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/faeadae460ca447ebfe191b3a82b6f1a/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -8681,5 +8815,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-10T03:54:24+00:00"
+ "updated": "2026-12-11T06:22:39+00:00"
 }
