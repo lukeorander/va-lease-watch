@@ -1524,6 +1524,30 @@
    "title": "X1DB--Prince George County CBOC Lease RLP Reissue",
    "type": "Combined Synopsis/Solicitation"
   },
+  "62180a4b1ec34754b3244396de07c71b": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-12",
+   "id": "62180a4b1ec34754b3244396de07c71b",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/62180a4b1ec34754b3244396de07c71b/view",
+   "naics": "513210",
+   "office": "252-Network Contract Office 12 (36C252)",
+   "poc": {
+    "email": "vernise.newton@va.gov",
+    "name": "Vernise L. Newton",
+    "phone": "414-844-4850"
+   },
+   "posted": "2026-12-11",
+   "setAside": "",
+   "solnum": "36C25227Q0117",
+   "state": "",
+   "title": "7A20--CareFusion's BD Pyxis ES Support - MedKP Lease (VA-27-00007790)",
+   "type": "Presolicitation"
+  },
   "65bbc78d77954396802073af895c7151": {
    "active": true,
    "awardAmount": "",
@@ -3920,5 +3944,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-11T06:22:38+00:00"
+ "updated": "2026-12-12T06:20:08+00:00"
 }

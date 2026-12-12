@@ -54,7 +54,6 @@
    "deadline": "",
    "firstSeen": "2026-12-11",
    "id": "010877b8a4ad47d4bb8c1c6ef3806cc4",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/010877b8a4ad47d4bb8c1c6ef3806cc4/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -1311,7 +1310,6 @@
    "deadline": "2026-12-14",
    "firstSeen": "2026-12-11",
    "id": "1fb7a7843c8e4d3e9fec98b9d0e4e165",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/1fb7a7843c8e4d3e9fec98b9d0e4e165/view",
    "naics": "531120",
    "office": "Pbs R7 Office Of Leasing",
@@ -1441,6 +1439,30 @@
    "solnum": "4CO0598",
    "state": "CO",
    "title": "US GOVERNMENT NOTICE OF LEASE REQUIREMENT",
+   "type": "Presolicitation"
+  },
+  "23133220b74543d29277df5f0433d507": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Lawrence",
+   "deadline": "2026-11-20",
+   "firstSeen": "2026-12-12",
+   "id": "23133220b74543d29277df5f0433d507",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/23133220b74543d29277df5f0433d507/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-12-11",
+   "setAside": "",
+   "solnum": "2KS0137",
+   "state": "KS",
+   "title": "US GOVERNMENT SEEKS TO LEASE SPACE IN LAWRENCE, KS",
    "type": "Presolicitation"
   },
   "24394a3f19514db19cb4678b2963fcee": {
@@ -1823,7 +1845,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-11",
    "id": "2a19b5f7b7a247848194a6407fc142c6",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/2a19b5f7b7a247848194a6407fc142c6/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3802,7 +3823,6 @@
    "deadline": "2026-12-15",
    "firstSeen": "2026-12-11",
    "id": "6cef03bec5a54bc4addbe760e753fc70",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/6cef03bec5a54bc4addbe760e753fc70/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -4190,6 +4210,30 @@
    "solnum": "4LA0289",
    "state": "LA",
    "title": "Notice of Intent to Award Sole Source Lease Space Baton Rouge 4LA0289",
+   "type": "Presolicitation"
+  },
+  "7a245d121c7445bf996acc7572b115bb": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Irving",
+   "deadline": "2026-12-30",
+   "firstSeen": "2026-12-12",
+   "id": "7a245d121c7445bf996acc7572b115bb",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/7a245d121c7445bf996acc7572b115bb/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "edward.seifert@gsa.gov",
+    "name": "Edward \"Teddy\" H. Seifert",
+    "phone": "2026524189"
+   },
+   "posted": "2026-12-11",
+   "setAside": "",
+   "solnum": "6TX0984",
+   "state": "TX",
+   "title": "General Services Administration (GSA) Seeks to lease the following space: Solicitation No. 6TX0984",
    "type": "Presolicitation"
   },
   "7a853360f0ac43a9a260b9aa5e233a08": {
@@ -6036,6 +6080,30 @@
    "state": "OR",
    "title": "General Services Administration (GSA) seeks to lease office space in Portland, OR",
    "type": "Solicitation"
+  },
+  "b1d2591e3a874b64bc6927234ce5846c": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Ogden",
+   "deadline": "2026-12-04",
+   "firstSeen": "2026-12-12",
+   "id": "b1d2591e3a874b64bc6927234ce5846c",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/b1d2591e3a874b64bc6927234ce5846c/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "mike.richmond@cushwake.com",
+    "name": "Mike Richmond",
+    "phone": "8013035434"
+   },
+   "posted": "2026-12-11",
+   "setAside": "",
+   "solnum": "4UT0216",
+   "state": "UT",
+   "title": "General Services Administration (GSA) seeks to lease office space in Ogden, UT",
+   "type": "Presolicitation"
   },
   "b1da2089de7c4111ade95c09e288bd19": {
    "active": true,
@@ -8085,6 +8153,30 @@
    "title": "Redacted Justification for 0MD2322 in Baltimore, MD",
    "type": "Justification"
   },
+  "ea311a555bb74b37885d8320bcfdca2c": {
+   "active": true,
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Topeka",
+   "deadline": "2026-10-05",
+   "firstSeen": "2026-12-12",
+   "id": "ea311a555bb74b37885d8320bcfdca2c",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ea311a555bb74b37885d8320bcfdca2c/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-12-11",
+   "setAside": "",
+   "solnum": "2KS0140",
+   "state": "KS",
+   "title": "U.S. GOVERNMENT SEEKS TO LEASE SPACE IN TOPEKA, KS",
+   "type": "Presolicitation"
+  },
   "ea5c5fcb87054c52a2ecba1b06991efd": {
    "active": true,
    "awardAmount": "",
@@ -8444,7 +8536,6 @@
    "deadline": "2027-01-14",
    "firstSeen": "2026-12-11",
    "id": "f270335bf1b94e389b8546912c7a7e1a",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/f270335bf1b94e389b8546912c7a7e1a/view",
    "naics": "531130",
    "office": "Pbs Office Of Leasing",
@@ -8468,7 +8559,6 @@
    "deadline": "",
    "firstSeen": "2026-12-11",
    "id": "f306d8afb29b469fbcba46cbdde4d9dc",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/f306d8afb29b469fbcba46cbdde4d9dc/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -8815,5 +8905,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-11T06:22:39+00:00"
+ "updated": "2026-12-12T06:20:08+00:00"
 }
