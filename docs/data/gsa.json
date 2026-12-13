@@ -48,6 +48,7 @@
   },
   "010877b8a4ad47d4bb8c1c6ef3806cc4": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Hyattsville",
@@ -1235,6 +1236,7 @@
   },
   "1e912feba238413490914c298f661f56": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Saipan",
@@ -1304,6 +1306,7 @@
   },
   "1fb7a7843c8e4d3e9fec98b9d0e4e165": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "36208",
@@ -1443,13 +1446,13 @@
   },
   "23133220b74543d29277df5f0433d507": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Lawrence",
    "deadline": "2026-11-20",
    "firstSeen": "2026-12-12",
    "id": "23133220b74543d29277df5f0433d507",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/23133220b74543d29277df5f0433d507/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -1839,6 +1842,7 @@
   },
   "2a19b5f7b7a247848194a6407fc142c6": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Abilene",
@@ -2165,6 +2169,7 @@
   },
   "3619921336634fc4ba1b976fc02cce88": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Ponce",
@@ -2422,6 +2427,7 @@
   },
   "3b62168acf5049e183457d164336d0dc": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "2329480.00",
    "awardee": "MBL Ventures, LLLP",
    "city": "Vidalia",
@@ -2654,6 +2660,7 @@
   },
   "41348f5903814bd19437b3eaa5ac2298": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "48696391.65",
    "awardee": "EGP 5441 ALBUQUERQUE LLC",
    "city": "Albuquerque",
@@ -3817,6 +3824,7 @@
   },
   "6cef03bec5a54bc4addbe760e753fc70": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Red Hook",
@@ -3864,6 +3872,7 @@
   },
   "6d4a4fdf9174465cbf511feff34b1261": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Milwaukee",
@@ -4214,13 +4223,13 @@
   },
   "7a245d121c7445bf996acc7572b115bb": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Irving",
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-12",
    "id": "7a245d121c7445bf996acc7572b115bb",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/7a245d121c7445bf996acc7572b115bb/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4261,6 +4270,7 @@
   },
   "7c435f876f1346fa9ede887dc0282ebd": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Auburn",
@@ -5988,6 +5998,7 @@
   },
   "af324b67780d46958747d35abf681dca": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Albuquerque",
@@ -6083,13 +6094,13 @@
   },
   "b1d2591e3a874b64bc6927234ce5846c": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Ogden",
    "deadline": "2026-12-04",
    "firstSeen": "2026-12-12",
    "id": "b1d2591e3a874b64bc6927234ce5846c",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/b1d2591e3a874b64bc6927234ce5846c/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -7291,6 +7302,7 @@
   },
   "ce03877e848a483e85928f6b85a7abe4": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Brownsville",
@@ -8155,13 +8167,13 @@
   },
   "ea311a555bb74b37885d8320bcfdca2c": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Topeka",
    "deadline": "2026-10-05",
    "firstSeen": "2026-12-12",
    "id": "ea311a555bb74b37885d8320bcfdca2c",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/ea311a555bb74b37885d8320bcfdca2c/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -8366,6 +8378,7 @@
   },
   "ee39a2f3e2a04e14a36757e98d3554dd": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "72660",
@@ -8530,6 +8543,7 @@
   },
   "f270335bf1b94e389b8546912c7a7e1a": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Mcallen",
@@ -8553,6 +8567,7 @@
   },
   "f306d8afb29b469fbcba46cbdde4d9dc": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "27445347.01",
    "awardee": "ROCKSIDE EQUITIES HOLDINGS, LLC",
    "city": "",
@@ -8764,6 +8779,7 @@
   },
   "faeadae460ca447ebfe191b3a82b6f1a": {
    "active": true,
+   "agency": "General Services Administration",
    "awardAmount": "",
    "awardee": "",
    "city": "Orlando",
@@ -8905,5 +8921,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-12T06:20:08+00:00"
+ "updated": "2026-12-13T06:02:23+00:00"
 }

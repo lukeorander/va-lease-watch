@@ -900,29 +900,6 @@
    "title": "W065--Ameriwater Dialysis MRO Lease - Iowa City",
    "type": "Sources Sought"
   },
-  "430c42be80a144ada14ea0c44ec5458e": {
-   "active": true,
-   "awardAmount": "",
-   "awardee": "",
-   "city": "West Branch",
-   "deadline": "2026-06-15",
-   "firstSeen": "2026-10-08",
-   "id": "430c42be80a144ada14ea0c44ec5458e",
-   "link": "https://sam.gov/workspace/contract/opp/430c42be80a144ada14ea0c44ec5458e/view",
-   "naics": "531120",
-   "office": "250-Network Contract Office 10 (36C250)",
-   "poc": {
-    "email": "Lisa.newlin@va.gov",
-    "name": "Lisa Newlin",
-    "phone": "317-697-9786"
-   },
-   "posted": "2026-09-29",
-   "setAside": "",
-   "solnum": "36C25024R0209",
-   "state": "",
-   "title": "X1DB--Additional Files - West Branch 36C25024R0209",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "43b2388e35a64717b0c01eb700799e35": {
    "active": true,
    "awardAmount": "",
@@ -1526,13 +1503,13 @@
   },
   "62180a4b1ec34754b3244396de07c71b": {
    "active": true,
+   "agency": "Department of Veterans Affairs",
    "awardAmount": "",
    "awardee": "",
    "city": "",
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-12",
    "id": "62180a4b1ec34754b3244396de07c71b",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/62180a4b1ec34754b3244396de07c71b/view",
    "naics": "513210",
    "office": "252-Network Contract Office 12 (36C252)",
@@ -3944,5 +3921,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-12T06:20:08+00:00"
+ "updated": "2026-12-13T06:02:23+00:00"
 }
