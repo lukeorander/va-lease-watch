@@ -2,12 +2,22 @@ name: Daily SAM.gov VA lease pull
 
 on:
   schedule:
-    # 13:00 UTC = 7:00 AM Denver in summer (MDT), 6:00 AM in winter (MST). Weekdays only.
-    - cron: "0 13 * * 1-5"
+    # Several tries each weekday morning (times are UTC). The "Check the time" step below lets
+    # only the first try at or after 7:00 AM Denver time run, so DST is handled automatically
+    # and a late or skipped GitHub slot is covered by the next one.
+    # Off the top of the hour on purpose: GitHub delays :00 jobs the most.
+    - cron: "5 13 * * 1-5"    # 7:05 AM in summer (MDT); skipped in winter (6:05 AM)
+    - cron: "5 14 * * 1-5"    # 7:05 AM in winter (MST); backup in summer
+    - cron: "35 14 * * 1-5"   # backup
+    - cron: "5 15 * * 1-5"    # backup
   workflow_dispatch:   # adds a "Run workflow" button for manual runs
 
 permissions:
   contents: write
+
+concurrency:            # never let two runs overlap (prevents double emails)
+  group: daily-pull
+  cancel-in-progress: false
 
 jobs:
   pull:
@@ -19,10 +29,30 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check the time
+        id: gate
+        run: |
+          today=$(TZ=America/Denver date +%F)
+          hour=$(TZ=America/Denver date +%-H)
+          last=$(cat docs/data/last_run.txt 2>/dev/null || echo none)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "Manual run: going ahead."; echo "go=true" >> "$GITHUB_OUTPUT"
+          elif [ "$last" = "$today" ]; then
+            echo "Already ran today ($today, Denver). Skipping."; echo "go=false" >> "$GITHUB_OUTPUT"
+          elif [ "$hour" -lt 7 ]; then
+            echo "Before 7 AM Denver ($hour:00). Skipping; a later try will run."; echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "First try after 7 AM Denver today: going ahead."; echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - run: pip install -r requirements.txt
+        if: steps.gate.outputs.go == 'true'
 
       - name: Pull SAM.gov and send digest
-        run: python sam_daily.py
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          TZ=America/Denver date +%F > docs/data/last_run.txt
+          python sam_daily.py
         env:
           SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
           MS_TENANT_ID: ${{ secrets.MS_TENANT_ID }}
@@ -35,7 +65,7 @@ jobs:
           PORTAL_URL: ${{ vars.PORTAL_URL }}
 
       - name: Save updated data for the portal
-        if: always()
+        if: always() && steps.gate.outputs.go == 'true'
         run: |
           git config user.name "va-lease-watch-bot"
           git config user.email "va-lease-watch-bot@users.noreply.github.com"
