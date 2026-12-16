@@ -303,6 +303,31 @@
    "title": "Lease of Office Space within Multiple Cities (Contra Costa County), California. Request for Lease Proposals (RLP) #26NAT01 - Office Space",
    "type": "Combined Synopsis/Solicitation"
   },
+  "07d64e7c028e4214a42603e516b3d179": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Vernal",
+   "deadline": "",
+   "firstSeen": "2026-12-16",
+   "id": "07d64e7c028e4214a42603e516b3d179",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/07d64e7c028e4214a42603e516b3d179/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "3UT0204",
+   "state": "UT",
+   "title": "The General Services Administration (GSA) is seeking 1,680 ABOA SF of office space in Vernal, UT (3UT0204)",
+   "type": "Justification"
+  },
   "082c5ec78afc40749021153865820b48": {
    "active": true,
    "agency": "General Services Administration",
@@ -312,7 +337,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "082c5ec78afc40749021153865820b48",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/082c5ec78afc40749021153865820b48/view",
    "naics": "531120",
    "office": "Pbs R1 Office Of Leasing",
@@ -1058,7 +1082,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-16",
    "id": "18c7eb45db054fbd8f4b3061c8a1dbc9",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/18c7eb45db054fbd8f4b3061c8a1dbc9/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -1177,7 +1200,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "1b64686852154e3ca7181b50dc95b78d",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/1b64686852154e3ca7181b50dc95b78d/view",
    "naics": "531120",
    "office": "Pbs R7 Office Of Leasing",
@@ -3338,6 +3360,31 @@
    "title": "General Services Administration (GSA) seeks to lease Warehouse, Office, Light Industrial, and Wareyard space in Sumner, WA",
    "type": "Solicitation"
   },
+  "54356e320183490680f8747a44bf0ea4": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Rolla",
+   "deadline": "2027-01-24",
+   "firstSeen": "2026-12-16",
+   "id": "54356e320183490680f8747a44bf0ea4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/54356e320183490680f8747a44bf0ea4/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "kristin.schlueter@gsa.gov",
+    "name": "Kristin Schlueter",
+    "phone": "816-500-3939"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "5MO0294",
+   "state": "MO",
+   "title": "General Services Administration (GSA) Request for Lease Proposal (RLP): Solicitation No. 5MO0294",
+   "type": "Solicitation"
+  },
   "5492fefafb0e43d1bddf0d73e9206cab": {
    "active": true,
    "awardAmount": "",
@@ -3509,7 +3556,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "58a20fdf343944bd92e6d00d0a36a265",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/58a20fdf343944bd92e6d00d0a36a265/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3722,7 +3768,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-16",
    "id": "61d4822079954dfea1bd2017d9bd8c9b",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/61d4822079954dfea1bd2017d9bd8c9b/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3948,6 +3993,31 @@
    "state": "KY",
    "title": "Lease Extension Without Competition",
    "type": "Justification"
+  },
+  "6b4e450af282412f8fcc20d0854cc57e": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "1232975.60",
+   "awardee": "County of Uintah",
+   "city": "Vernal",
+   "deadline": "",
+   "firstSeen": "2026-12-16",
+   "id": "6b4e450af282412f8fcc20d0854cc57e",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/6b4e450af282412f8fcc20d0854cc57e/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "3UT0204",
+   "state": "UT",
+   "title": "The General Services Administration (GSA) is seeking 1,680 ABOA SF of office space in Vernal, UT (3UT0204)",
+   "type": "Award Notice"
   },
   "6b950d8814d84af580eb0080d85afe39": {
    "active": true,
@@ -5096,6 +5166,31 @@
    "title": "General Services Administration (GSA) seeks to lease the following space in Miami, FL: Solicitation No. 3FL0529",
    "type": "Presolicitation"
   },
+  "927e68771b8b4dd4b8767572ff2b8f3a": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Lufkin",
+   "deadline": "2026-12-20",
+   "firstSeen": "2026-12-16",
+   "id": "927e68771b8b4dd4b8767572ff2b8f3a",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/927e68771b8b4dd4b8767572ff2b8f3a/view",
+   "naics": "",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "torrence.borden@gsa.gov",
+    "name": "Torrence Borden",
+    "phone": "6828161625"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "3TX1278",
+   "state": "TX",
+   "title": "U.S. GOVERNMENT NOTICE OF LEASE REQUIREMENT IN LUFKIN, TX",
+   "type": "Presolicitation"
+  },
   "93168f616ce2411298060cbec4f29200": {
    "active": true,
    "awardAmount": "",
@@ -5968,7 +6063,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "a90777f3b001400cb061c7f6ad7e6b8b",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/a90777f3b001400cb061c7f6ad7e6b8b/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -6157,7 +6251,6 @@
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-16",
    "id": "ae0020ca61aa4798bd6164b48d1e1d41",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/ae0020ca61aa4798bd6164b48d1e1d41/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -6927,7 +7020,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "c0f8a389603f4ad5bc3ef3a1a209ea14",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/c0f8a389603f4ad5bc3ef3a1a209ea14/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -7886,7 +7978,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "d7aee7e83d4e4b88aa9d357033b2b473",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/d7aee7e83d4e4b88aa9d357033b2b473/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -8145,7 +8236,6 @@
    "deadline": "2027-01-20",
    "firstSeen": "2026-12-16",
    "id": "e14f8019ecf64a9e94847041f97257b8",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/e14f8019ecf64a9e94847041f97257b8/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -8334,7 +8424,6 @@
    "deadline": "2026-07-20",
    "firstSeen": "2026-12-16",
    "id": "e661d6f217da46aa82a2f5c8547ebedd",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/e661d6f217da46aa82a2f5c8547ebedd/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -8685,7 +8774,6 @@
    "deadline": "2027-01-04",
    "firstSeen": "2026-12-16",
    "id": "ee2e824115a14f12a0ab13543bfebc44",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/ee2e824115a14f12a0ab13543bfebc44/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9031,6 +9119,31 @@
    "title": "US Government seeks to Lease Office Space in Richmond, VA",
    "type": "Presolicitation"
   },
+  "f6c9e08f218644a7ad6cb56a42989419": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Atlanta",
+   "deadline": "2027-01-08",
+   "firstSeen": "2026-12-16",
+   "id": "f6c9e08f218644a7ad6cb56a42989419",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/f6c9e08f218644a7ad6cb56a42989419/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "edward.seifert@gsa.gov",
+    "name": "Edward \"Teddy\" H. Seifert",
+    "phone": "2026524189"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "6GA0417",
+   "state": "GA",
+   "title": "General Services Administration (GSA) seeks to lease the following space: Solicitation No. 6GA0417",
+   "type": "Presolicitation"
+  },
   "f749e02f1c2449e4a909b4443e7390dc": {
    "active": true,
    "awardAmount": "",
@@ -9135,7 +9248,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "fb35dd003ed648e59cdd7c29f3c2fca4",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/fb35dd003ed648e59cdd7c29f3c2fca4/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9271,5 +9383,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-16T06:27:46+00:00"
+ "updated": "2026-12-16T21:38:38+00:00"
 }

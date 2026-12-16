@@ -1940,6 +1940,31 @@
    "title": "6830--Medical Grade Gas Cylinder Lease for Asheville VAMC",
    "type": "Presolicitation"
   },
+  "7d867e604e6a4aa2b82416e1906678d4": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-16",
+   "id": "7d867e604e6a4aa2b82416e1906678d4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/7d867e604e6a4aa2b82416e1906678d4/view",
+   "naics": "811210",
+   "office": "252-Network Contract Office 12 (36C252)",
+   "poc": {
+    "email": "vernise.newton@va.gov",
+    "name": "Vernise L Newton",
+    "phone": "414-844-4850"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "36C25227Q0117",
+   "state": "",
+   "title": "J065--CareFusion's BD Pyxis ES Support - MedKP Lease (VA-27-00007790)",
+   "type": "Presolicitation"
+  },
   "7e11acba040f4e0eb7099ad7d6f08673": {
    "active": true,
    "awardAmount": "260081283.20",
@@ -2274,7 +2299,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "8a490c93f1b74e72962a0561cf335cac",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/8a490c93f1b74e72962a0561cf335cac/view",
    "naics": "339112",
    "office": "Network Contract Office 19 (36C259)",
@@ -2391,7 +2415,6 @@
    "deadline": "2027-02-02",
    "firstSeen": "2026-12-16",
    "id": "91e07396f08a46e9aa05bd156b383e6c",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/91e07396f08a46e9aa05bd156b383e6c/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -3567,7 +3590,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-16",
    "id": "ec359fe3084e4c4baf352defa10b70c4",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/ec359fe3084e4c4baf352defa10b70c4/view",
    "naics": "531120",
    "office": "255-Network Contract Office 15 (36C255)",
@@ -4021,5 +4043,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-16T06:27:46+00:00"
+ "updated": "2026-12-16T21:38:38+00:00"
 }
