@@ -2125,6 +2125,31 @@
    "title": "New Lease for VA Clinic (CBOC) Tarrant County, Texas",
    "type": "Solicitation"
   },
+  "861b60c9727d48ecb5c94ed868e362b7": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-16",
+   "id": "861b60c9727d48ecb5c94ed868e362b7",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/861b60c9727d48ecb5c94ed868e362b7/view",
+   "naics": "513210",
+   "office": "252-Network Contract Office 12 (36C252)",
+   "poc": {
+    "email": "vernise.newton@va.gov",
+    "name": "Vernise L. Newton",
+    "phone": "414-844-4850"
+   },
+   "posted": "2026-12-14",
+   "setAside": "",
+   "solnum": "36C25227Q0117",
+   "state": "",
+   "title": "7A20--CareFusion's BD Pyxis ES Support - MedKP Lease (VA-27-00007790)",
+   "type": "Presolicitation"
+  },
   "86c200dc84c840b790d7c2ac962eb9c8": {
    "active": true,
    "awardAmount": "",
@@ -2240,6 +2265,31 @@
    "title": "X1DB-- Katy TX OPC 175,306 ANSI/BOMA 197,219 RSF Amendment 3",
    "type": "Combined Synopsis/Solicitation"
   },
+  "8a490c93f1b74e72962a0561cf335cac": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Aurora",
+   "deadline": "",
+   "firstSeen": "2026-12-16",
+   "id": "8a490c93f1b74e72962a0561cf335cac",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/8a490c93f1b74e72962a0561cf335cac/view",
+   "naics": "339112",
+   "office": "Network Contract Office 19 (36C259)",
+   "poc": {
+    "email": "Mitchael.Purdom@va.gov",
+    "name": "Mitch Purdom",
+    "phone": "9185774435"
+   },
+   "posted": "2026-12-14",
+   "setAside": "",
+   "solnum": "36F79721D0168",
+   "state": "CO",
+   "title": "New Olympus | Pulmonary Scope Lease Base 2",
+   "type": "Justification"
+  },
   "90161704ac554dd8b698d6922b32b544": {
    "active": true,
    "awardAmount": "",
@@ -2330,6 +2380,31 @@
    "solnum": "36C24426R0018",
    "state": "PA",
    "title": "Lease of Space in Sussex County, DE for a CBOC Annex 7,533 RSF / 6,696 ABOA",
+   "type": "Combined Synopsis/Solicitation"
+  },
+  "91e07396f08a46e9aa05bd156b383e6c": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-02-02",
+   "firstSeen": "2026-12-16",
+   "id": "91e07396f08a46e9aa05bd156b383e6c",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/91e07396f08a46e9aa05bd156b383e6c/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "JAMES@DHCRES.COM",
+    "name": "James Cassidy",
+    "phone": "Office:  (917) 633-8116"
+   },
+   "posted": "2026-12-15",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "solnum": "36C10F26R0088",
+   "state": "",
+   "title": "X1DB--Macon, GA - Health Care Clinic HCC - 168,332 ANSI/BOMA Pre-bid Conference Presentation Slide Deck, Transcript, Questions and Responses, L100, Project Room Content. Exhibit A",
    "type": "Combined Synopsis/Solicitation"
   },
   "96abb0461c664370adb3cb0a229fbada": {
@@ -3483,6 +3558,31 @@
    "title": "W091--NMVAHCS Nitrogen Compressed Lease and Supply",
    "type": "Combined Synopsis/Solicitation"
   },
+  "ec359fe3084e4c4baf352defa10b70c4": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-16",
+   "id": "ec359fe3084e4c4baf352defa10b70c4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ec359fe3084e4c4baf352defa10b70c4/view",
+   "naics": "531120",
+   "office": "255-Network Contract Office 15 (36C255)",
+   "poc": {
+    "email": "terry.martin1@va.gov",
+    "name": "Terry Martin",
+    "phone": ""
+   },
+   "posted": "2026-12-14",
+   "setAside": "No Set aside used",
+   "solnum": "36C25527R0011",
+   "state": "MO",
+   "title": "Lease Medical Space, 19,000 ABOA",
+   "type": "Solicitation"
+  },
   "ed84c8000f244a8fa97ef46328b30b6b": {
    "active": true,
    "awardAmount": "22743683.91",
@@ -3921,5 +4021,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-13T06:02:23+00:00"
+ "updated": "2026-12-16T06:27:46+00:00"
 }
