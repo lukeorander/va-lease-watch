@@ -957,6 +957,31 @@
    "title": "Award Notice for General Services Administration (GSA): Tallahassee, FL - 2FL0911",
    "type": "Award Notice"
   },
+  "13c65c5fe4a34d97956ada31b7915b7d": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Vernal",
+   "deadline": "",
+   "firstSeen": "2026-12-17",
+   "id": "13c65c5fe4a34d97956ada31b7915b7d",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/13c65c5fe4a34d97956ada31b7915b7d/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "3UT0204",
+   "state": "UT",
+   "title": "The General Services Administration (GSA) is seeking 1,680 ABOA SF of office space in Vernal, UT (3UT0204)",
+   "type": "Justification"
+  },
   "15589b17af364952bb32da762f5e6ce2": {
    "active": true,
    "awardAmount": "",
@@ -1541,6 +1566,31 @@
    "title": "US GOVERNMENT NOTICE OF LEASE REQUIREMENT",
    "type": "Presolicitation"
   },
+  "2232fdf7ec8e433e8404306b7d713db6": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Irving",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-17",
+   "id": "2232fdf7ec8e433e8404306b7d713db6",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/2232fdf7ec8e433e8404306b7d713db6/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "jason.lichty@gsa.gov",
+    "name": "Jason Lichty",
+    "phone": "9727392213"
+   },
+   "posted": "2026-12-16",
+   "setAside": "",
+   "solnum": "5TX0921",
+   "state": "TX",
+   "title": "US Government is seeking office space in Irving, TX",
+   "type": "Presolicitation"
+  },
   "23133220b74543d29277df5f0433d507": {
    "active": true,
    "agency": "General Services Administration",
@@ -1796,6 +1846,31 @@
    "state": "TX",
    "title": "Lease Award - Austin, TX",
    "type": "Award Notice"
+  },
+  "2679c7f699bf4fdcb613bd801334ae22": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Springfield",
+   "deadline": "",
+   "firstSeen": "2026-12-17",
+   "id": "2679c7f699bf4fdcb613bd801334ae22",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/2679c7f699bf4fdcb613bd801334ae22/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "bena.courville@gsa.gov",
+    "name": "Bena Courville",
+    "phone": ""
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "6NJ0227",
+   "state": "NJ",
+   "title": "Justification for Other Than Full and Open Competition - Springfield, NJ",
+   "type": "Justification"
   },
   "272528a5b1004d3a94c35e1a08e5c558": {
    "active": true,
@@ -2451,6 +2526,31 @@
    "title": "U.S. Government Seeks to Lease Office and Related Space in Battle Creek, MI",
    "type": "Presolicitation"
   },
+  "38efc588a64e4d4c869d9410844e670f": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-17",
+   "id": "38efc588a64e4d4c869d9410844e670f",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/38efc588a64e4d4c869d9410844e670f/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "theodore.prillaman@gsa.gov",
+    "name": "Theodore Prillaman",
+    "phone": "3126232634"
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "0TN2112-A",
+   "state": "TN",
+   "title": "0TN2112 - U.S. Government Seeks Office Space in Clarksville, TN",
+   "type": "Presolicitation"
+  },
   "397beb55fde949a2818d6fbef2c1d398": {
    "active": true,
    "awardAmount": "",
@@ -2662,6 +2762,31 @@
    "state": "IN",
    "title": "U.S. Government Seeks to Lease Office Space in Denver, Colorado",
    "type": "Presolicitation"
+  },
+  "3d1ddd58e3e44cb2953390d7850bac09": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "8562043.82",
+   "awardee": "THE UNIVERSITY OF TULSA",
+   "city": "",
+   "deadline": "",
+   "firstSeen": "2026-12-17",
+   "id": "3d1ddd58e3e44cb2953390d7850bac09",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/3d1ddd58e3e44cb2953390d7850bac09/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "kristine.deltorto@gsa.gov",
+    "name": "Kristine Deltorto",
+    "phone": "4056305486"
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "3OK0166",
+   "state": "OK",
+   "title": "Notice of Lease Award - Tulsa, OK",
+   "type": "Award Notice"
   },
   "3d8718c8300f41c8a5724d5c10301823": {
    "active": true,
@@ -3369,7 +3494,6 @@
    "deadline": "2027-01-24",
    "firstSeen": "2026-12-16",
    "id": "54356e320183490680f8747a44bf0ea4",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/54356e320183490680f8747a44bf0ea4/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4003,7 +4127,6 @@
    "deadline": "",
    "firstSeen": "2026-12-16",
    "id": "6b4e450af282412f8fcc20d0854cc57e",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/6b4e450af282412f8fcc20d0854cc57e/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -5175,7 +5298,6 @@
    "deadline": "2026-12-20",
    "firstSeen": "2026-12-16",
    "id": "927e68771b8b4dd4b8767572ff2b8f3a",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/927e68771b8b4dd4b8767572ff2b8f3a/view",
    "naics": "",
    "office": "Pbs Office Of Leasing",
@@ -6289,6 +6411,31 @@
    "title": "General Services Administration (GSA) seeks to lease office space in Salt Lake City, UT",
    "type": "Presolicitation"
   },
+  "ae630efd673f4bd584fdbe8114c0a9a3": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Waterbury",
+   "deadline": "",
+   "firstSeen": "2026-12-17",
+   "id": "ae630efd673f4bd584fdbe8114c0a9a3",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/ae630efd673f4bd584fdbe8114c0a9a3/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "adam.ferreira@gsa.gov",
+    "name": "Adam Ferreira",
+    "phone": "6173064206"
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "6CT0095",
+   "state": "CT",
+   "title": "Justification of Other Than Full and Open Competition",
+   "type": "Justification"
+  },
   "af324b67780d46958747d35abf681dca": {
    "active": true,
    "agency": "General Services Administration",
@@ -6940,6 +7087,56 @@
    "solnum": "2TX1269-1",
    "state": "TX",
    "title": "General Services Administration (GSA) Seeks to lease the following space: Solicitation No. 2TX1269",
+   "type": "Presolicitation"
+  },
+  "bef3148daf1e4f89a865a1e01742b483": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Portland",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-17",
+   "id": "bef3148daf1e4f89a865a1e01742b483",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/bef3148daf1e4f89a865a1e01742b483/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "eduardo.depina@gsa.gov",
+    "name": "Eduardo Depina",
+    "phone": "6179211241"
+   },
+   "posted": "2026-12-17",
+   "setAside": "No Set aside used",
+   "solnum": "6ME0095",
+   "state": "ME",
+   "title": "Lease of Office Space within PORTLAND, MAINE. Request for Lease Proposals (RLP) #26NAT01",
+   "type": "Combined Synopsis/Solicitation"
+  },
+  "bfa7a9d947d9499ebc08fb76cbb9d741": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Florence",
+   "deadline": "2026-12-28",
+   "firstSeen": "2026-12-17",
+   "id": "bfa7a9d947d9499ebc08fb76cbb9d741",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/bfa7a9d947d9499ebc08fb76cbb9d741/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "michelle.head@gsa.gov",
+    "name": "Michelle Head",
+    "phone": "4044761468"
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "6AL0141",
+   "state": "AL",
+   "title": "6AL0141 Notice of Intent to Lease Space in Florence AL using other than Full and Open Competition",
    "type": "Presolicitation"
   },
   "c00b2e823cf74966bb2f6b505c33c3f1": {
@@ -9128,7 +9325,6 @@
    "deadline": "2027-01-08",
    "firstSeen": "2026-12-16",
    "id": "f6c9e08f218644a7ad6cb56a42989419",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/f6c9e08f218644a7ad6cb56a42989419/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9383,5 +9579,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-16T21:38:38+00:00"
+ "updated": "2026-12-17T18:19:14+00:00"
 }

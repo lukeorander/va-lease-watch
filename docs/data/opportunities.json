@@ -46,6 +46,31 @@
    "title": "X1AA--Annex-Pre-Proposal - Questions and Answers",
    "type": "Combined Synopsis/Solicitation"
   },
+  "0240a9ea086c4ec9879b215a6828dfc9": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-17",
+   "id": "0240a9ea086c4ec9879b215a6828dfc9",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/0240a9ea086c4ec9879b215a6828dfc9/view",
+   "naics": "532490",
+   "office": "257-Network Contract Office 17 (36C257)",
+   "poc": {
+    "email": "robyn.nussbaum@va.gov",
+    "name": "Contracting Officer",
+    "phone": ""
+   },
+   "posted": "2026-12-16",
+   "setAside": "Small Business Set Aside - Total",
+   "solnum": "36C25727Q0151",
+   "state": "TX",
+   "title": "South Texas VA Geenius HIV Lease and Reagents",
+   "type": "Solicitation"
+  },
   "02d64bb343b34acaa212263515a7911c": {
    "active": true,
    "awardAmount": "",
@@ -437,6 +462,31 @@
    "state": "ID",
    "title": "VHA seeking 20,250 RSF for a Community Based Outreach Clinic in Twin Falls, ID",
    "type": "Solicitation"
+  },
+  "25280bb28e024d60969500acbfdc619c": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Binghamton",
+   "deadline": "2027-01-19",
+   "firstSeen": "2026-12-17",
+   "id": "25280bb28e024d60969500acbfdc619c",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/25280bb28e024d60969500acbfdc619c/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "Louis.Hammond@va.gov",
+    "name": "Louis Weldon Hammond II",
+    "phone": ""
+   },
+   "posted": "2026-12-17",
+   "setAside": "",
+   "solnum": "36C24226Q0211",
+   "state": "NY",
+   "title": "Binghamton Vet Center New Replacing Lease",
+   "type": "Presolicitation"
   },
   "26542ec6a47445a7a0e3b5525ce74f58": {
    "active": true,
@@ -1949,7 +1999,6 @@
    "deadline": "2026-12-18",
    "firstSeen": "2026-12-16",
    "id": "7d867e604e6a4aa2b82416e1906678d4",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/7d867e604e6a4aa2b82416e1906678d4/view",
    "naics": "811210",
    "office": "252-Network Contract Office 12 (36C252)",
@@ -4043,5 +4092,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-16T21:38:38+00:00"
+ "updated": "2026-12-17T18:19:14+00:00"
 }
