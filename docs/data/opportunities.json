@@ -55,7 +55,6 @@
    "deadline": "2027-01-05",
    "firstSeen": "2026-12-17",
    "id": "0240a9ea086c4ec9879b215a6828dfc9",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/0240a9ea086c4ec9879b215a6828dfc9/view",
    "naics": "532490",
    "office": "257-Network Contract Office 17 (36C257)",
@@ -472,7 +471,6 @@
    "deadline": "2027-01-19",
    "firstSeen": "2026-12-17",
    "id": "25280bb28e024d60969500acbfdc619c",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/25280bb28e024d60969500acbfdc619c/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -2755,6 +2753,31 @@
    "title": "X1DB - RLP - VA ACC ANNEX | HONOLULU, HI",
    "type": "Solicitation"
   },
+  "b340ae6e6e3f470b8346e2e39d7d55f6": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Honolulu",
+   "deadline": "2027-01-28",
+   "firstSeen": "2026-12-18",
+   "id": "b340ae6e6e3f470b8346e2e39d7d55f6",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/b340ae6e6e3f470b8346e2e39d7d55f6/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "Melinda.Thome@VA.gov",
+    "name": "Melinda Thome",
+    "phone": "(808) 271-7974"
+   },
+   "posted": "2026-12-18",
+   "setAside": "",
+   "solnum": "36C10F27R0026",
+   "state": "HI",
+   "title": "NEW REPLACING - VET CENTER - HONOLULU - HAWAII",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "b4e83c60441a408ab63a2d983562a1c8": {
    "active": true,
    "awardAmount": "286341.24",
@@ -4092,5 +4115,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-17T18:19:14+00:00"
+ "updated": "2026-12-18T18:03:22+00:00"
 }
