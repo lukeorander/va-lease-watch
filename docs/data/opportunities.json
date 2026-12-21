@@ -832,6 +832,31 @@
    "title": "VISN 12 Office Headquarters Succeeding Lease",
    "type": "Award Notice"
   },
+  "3a408f5460a849079ff33aaeb7dc94cc": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Honolulu",
+   "deadline": "2027-01-28",
+   "firstSeen": "2026-12-21",
+   "id": "3a408f5460a849079ff33aaeb7dc94cc",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/3a408f5460a849079ff33aaeb7dc94cc/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "Melinda.Thome@VA.gov",
+    "name": "Melinda Thome",
+    "phone": "(808) 271-7974"
+   },
+   "posted": "2026-12-18",
+   "setAside": "",
+   "solnum": "36C10F27R0026",
+   "state": "HI",
+   "title": "NEW REPLACING - VET CENTER - HONOLULU - HAWAII",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "3a57e4beaa37406891d361bd3156b692": {
    "active": true,
    "awardAmount": "",
@@ -1733,6 +1758,31 @@
    "solnum": "36C25226R0079",
    "state": "IL",
    "title": "Peoria CBOC Succeeding Lease Sources Sought",
+   "type": "Sources Sought"
+  },
+  "6a4f289594dc497293ee471185d7bcd9": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Tucson",
+   "deadline": "2027-01-15",
+   "firstSeen": "2026-12-21",
+   "id": "6a4f289594dc497293ee471185d7bcd9",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/6a4f289594dc497293ee471185d7bcd9/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "misty.pham@va.gov",
+    "name": "Misty Pham",
+    "phone": "562-708-7191"
+   },
+   "posted": "2026-12-18",
+   "setAside": "No Set aside used",
+   "solnum": "36C10F27Q0012",
+   "state": "AZ",
+   "title": "Succeeding Lease for Tucson Vet Center",
    "type": "Sources Sought"
   },
   "6a9d5868245440efb6abb3aab6ace1c0": {
@@ -2776,6 +2826,31 @@
    "solnum": "36C10F27R0026",
    "state": "HI",
    "title": "NEW REPLACING - VET CENTER - HONOLULU - HAWAII",
+   "type": "Combined Synopsis/Solicitation"
+  },
+  "b4afc6c9fc5c45859cf6e38095dc1938": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Columbus",
+   "deadline": "2027-02-12",
+   "firstSeen": "2026-12-21",
+   "id": "b4afc6c9fc5c45859cf6e38095dc1938",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/b4afc6c9fc5c45859cf6e38095dc1938/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "patricia.restrepo@chartwellenterprises.com",
+    "name": "Patricia Restrepo",
+    "phone": "202-382-2733"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "36C10F25R0057-0002",
+   "state": "OH",
+   "title": "X1DB--Lease Franklin County Outpatient Clinic, OH. 97,449 ANSI/BOMA Square Feet",
    "type": "Combined Synopsis/Solicitation"
   },
   "b4e83c60441a408ab63a2d983562a1c8": {
@@ -4115,5 +4190,5 @@
    "type": "Special Notice"
   }
  },
- "updated": "2026-12-18T18:03:22+00:00"
+ "updated": "2026-12-21T21:38:01+00:00"
 }

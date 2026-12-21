@@ -981,6 +981,31 @@
    "title": "The General Services Administration (GSA) is seeking 1,680 ABOA SF of office space in Vernal, UT (3UT0204)",
    "type": "Justification"
   },
+  "13d2c1b526e34f0c8df23a5554ede9b0": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Jackson",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-21",
+   "id": "13d2c1b526e34f0c8df23a5554ede9b0",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/13d2c1b526e34f0c8df23a5554ede9b0/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thomas.roberts@gsa.gov",
+    "name": "Thomas Roberts",
+    "phone": "8172017519"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "6MS0161",
+   "state": "MS",
+   "title": "Lease of Office Space within Jackson, MS. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "15589b17af364952bb32da762f5e6ce2": {
    "active": true,
    "awardAmount": "",
@@ -1144,6 +1169,31 @@
    "state": "IL",
    "title": "Justification of Other than Full and Open Competition 5IL0416",
    "type": "Justification"
+  },
+  "192ffc5a1c1b4b5c87d95a81f9803df7": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "San Antonio",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-21",
+   "id": "192ffc5a1c1b4b5c87d95a81f9803df7",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/192ffc5a1c1b4b5c87d95a81f9803df7/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "eli.cruz-almonte@gsa.gov",
+    "name": "Eli Cruz-Almonte",
+    "phone": "3474154802"
+   },
+   "posted": "2026-12-19",
+   "setAside": "",
+   "solnum": "6TX0902",
+   "state": "TX",
+   "title": "Lease of Office Space within San Antonio, TX. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Combined Synopsis/Solicitation"
   },
   "1949e10a286743cd91184a8bdeb2226e": {
    "active": true,
@@ -1411,7 +1461,6 @@
    "deadline": "2027-01-08",
    "firstSeen": "2026-12-18",
    "id": "1eb6111e68cc4780b53d730ee426e642",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/1eb6111e68cc4780b53d730ee426e642/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -1496,6 +1545,31 @@
    "state": "MA",
    "title": "Award Notice for SSA East Falmouth, MA",
    "type": "Award Notice"
+  },
+  "20c73985fc2b44b18fd3fc68aeae6e38": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Chicago",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-21",
+   "id": "20c73985fc2b44b18fd3fc68aeae6e38",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/20c73985fc2b44b18fd3fc68aeae6e38/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "paul.koch@gsa.gov",
+    "name": "Paul Koch",
+    "phone": "2122649388"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "6IL",
+   "state": "IL",
+   "title": "Lease of Office Space within Chicago, IL. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Sources Sought"
   },
   "20cdab725d4a493a988444a7b8b27e09": {
    "active": true,
@@ -1847,6 +1921,31 @@
    "title": "General Services Administration Lease: Office Space Baton Rouge, Louisiana",
    "type": "Award Notice"
   },
+  "261a16f6e31841ccb0939ab8295c5673": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Southaven",
+   "deadline": "2027-01-22",
+   "firstSeen": "2026-12-21",
+   "id": "261a16f6e31841ccb0939ab8295c5673",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/261a16f6e31841ccb0939ab8295c5673/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "jason.lichty@gsa.gov",
+    "name": "Jason Lichty",
+    "phone": "9727392213"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "6ms0117",
+   "state": "MS",
+   "title": "US GOVERNMENT WANTS TO LEASE OFFICE SPACE IN SOUTHAVEN, MS",
+   "type": "Solicitation"
+  },
   "2627e1292ecb41cba2ce95b01e90cf73": {
    "active": true,
    "awardAmount": "21002913.10",
@@ -2091,7 +2190,6 @@
    "deadline": "2026-12-31",
    "firstSeen": "2026-12-18",
    "id": "2b3f1eb7a6ed4aa5a968f9f047008968",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/2b3f1eb7a6ed4aa5a968f9f047008968/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2302,7 +2400,6 @@
    "deadline": "2027-01-15",
    "firstSeen": "2026-12-18",
    "id": "2fddd76ffad44fb7852f9c6645023d0e",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/2fddd76ffad44fb7852f9c6645023d0e/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -3789,6 +3886,31 @@
    "title": "General Services Administration (GSA) seeks to lease office space in Santa Rosa, CA",
    "type": "Presolicitation"
   },
+  "5aab359af6d94874bdecbef9608b5f86": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Chicago",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-21",
+   "id": "5aab359af6d94874bdecbef9608b5f86",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/5aab359af6d94874bdecbef9608b5f86/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "paul.koch@gsa.gov",
+    "name": "Paul Koch",
+    "phone": "2122649388"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "6IL0",
+   "state": "IL",
+   "title": "Seeking Competitive Lease Proposals \u2013- Management Hub Office Space -- in Chicago, IL- Request for Lease Proposals No. 26NAT02",
+   "type": "Sources Sought"
+  },
   "5b149157dd5f45e18abcc5eeff7638e5": {
    "active": true,
    "awardAmount": "",
@@ -3845,7 +3967,6 @@
    "deadline": "",
    "firstSeen": "2026-12-18",
    "id": "5cbd0d907ef944e3a45749878bf2a3fd",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/5cbd0d907ef944e3a45749878bf2a3fd/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -4589,6 +4710,31 @@
    "title": "Request for Lease Proposals No. 2PR0171-1, U.S. Government Seeks to Lease Warehouse Space in Bayamon, PR",
    "type": "Solicitation"
   },
+  "7748a015baaa4ea6a191a7747db296ed": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Atlanta",
+   "deadline": "2027-01-22",
+   "firstSeen": "2026-12-21",
+   "id": "7748a015baaa4ea6a191a7747db296ed",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/7748a015baaa4ea6a191a7747db296ed/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "raquel.Howard@gsa.gov",
+    "name": "Raquel Howard",
+    "phone": "4045040012"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "6GA0309",
+   "state": "GA",
+   "title": "U.S. Government Seeks Office and Related Space in Atlanta, GA (6GA0309)-Solicitation",
+   "type": "Solicitation"
+  },
   "77fc4f9285d84fd2b3db08de52d48aa0": {
    "active": true,
    "awardAmount": "",
@@ -4658,6 +4804,31 @@
    "state": "LA",
    "title": "Notice of Intent to Award Sole Source Lease Space Baton Rouge 4LA0289",
    "type": "Presolicitation"
+  },
+  "79d346c5e79e47ba9cd036ed93f9389f": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Tulsa",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-21",
+   "id": "79d346c5e79e47ba9cd036ed93f9389f",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/79d346c5e79e47ba9cd036ed93f9389f/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "eli.cruz-almonte@gsa.gov",
+    "name": "Eli Cruz-Almonte",
+    "phone": "3474154802"
+   },
+   "posted": "2026-12-20",
+   "setAside": "",
+   "solnum": "Tulsa",
+   "state": "OK",
+   "title": "Lease of Office Space within Tulsa, OK. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Combined Synopsis/Solicitation"
   },
   "7a245d121c7445bf996acc7572b115bb": {
    "active": true,
@@ -4752,6 +4923,31 @@
    "state": "CA",
    "title": "General Services Administration (GSA) seeks to lease warehouse space in Los Angeles, CA",
    "type": "Presolicitation"
+  },
+  "7f05743337904f2799dce61839c1dbe0": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Inglewood",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-21",
+   "id": "7f05743337904f2799dce61839c1dbe0",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/7f05743337904f2799dce61839c1dbe0/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thomas.sisson@gsa.gov",
+    "name": "Thomas Sisson",
+    "phone": "8172335108"
+   },
+   "posted": "2026-12-19",
+   "setAside": "",
+   "solnum": "6CA1402",
+   "state": "CA",
+   "title": "Lease of Office Space within Inglewood, CA. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Combined Synopsis/Solicitation"
   },
   "7f142162092a47f5a0e50a1894d217bf": {
    "active": true,
@@ -4963,6 +5159,31 @@
    "state": "NC",
    "title": "NOTICE OF INTENT TO LEASE SPACE USING OTHER THAN FULL & OPEN COMPETITION WILMINGTON, NC",
    "type": "Sources Sought"
+  },
+  "8425d740011c464e9190bb6fec2339e5": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Alexandria",
+   "deadline": "2027-01-19",
+   "firstSeen": "2026-12-21",
+   "id": "8425d740011c464e9190bb6fec2339e5",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/8425d740011c464e9190bb6fec2339e5/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "bradford.seifert@gsa.gov",
+    "name": "Brad Seifert",
+    "phone": "2026524192"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "3LA0262-2",
+   "state": "LA",
+   "title": "General Services Administration (GSA) seeks to lease the following space: Solicitation No. 3LA0262",
+   "type": "Solicitation"
   },
   "85432d9236eb4761903af21a20d1a100": {
    "active": true,
@@ -7441,6 +7662,31 @@
    "title": "General Services Administration (GSA) seeks to lease space in Fort Myers, FL",
    "type": "Presolicitation"
   },
+  "c5263f28acf241478d9d3f1da6af1dc3": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Salt Lake City",
+   "deadline": "2026-12-22",
+   "firstSeen": "2026-12-21",
+   "id": "c5263f28acf241478d9d3f1da6af1dc3",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/c5263f28acf241478d9d3f1da6af1dc3/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "katherine.r.roxborough@gsa.gov",
+    "name": "Katherine Roxborough",
+    "phone": "7203277161"
+   },
+   "posted": "2026-12-18",
+   "setAside": "",
+   "solnum": "6UT0247",
+   "state": "UT",
+   "title": "U.S. Government Seeks to Lease Parking Spaces in Salt Lake City, UT",
+   "type": "Presolicitation"
+  },
   "c5692076911d4f6d9fb092f8cc748c75": {
    "active": true,
    "awardAmount": "",
@@ -8541,6 +8787,31 @@
    "title": "General Services Administration (GSA) seeks to lease Office, Warehouse and Secured Wareyard space in Buffalo, WY",
    "type": "Solicitation"
   },
+  "e0f4aeca92944cc2a4979a2d1547d90e": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Santa Barbara",
+   "deadline": "2026-07-10",
+   "firstSeen": "2026-12-21",
+   "id": "e0f4aeca92944cc2a4979a2d1547d90e",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/e0f4aeca92944cc2a4979a2d1547d90e/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "Susan.Baghdikian@gsa.gov",
+    "name": "Susan Baghdikian",
+    "phone": "(213) 923-3918"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "0CA3254",
+   "state": "CA",
+   "title": "General Services Administration (GSA) seeks to lease Office space in Santa Barbara, CA",
+   "type": "Solicitation"
+  },
   "e14f8019ecf64a9e94847041f97257b8": {
    "active": true,
    "agency": "General Services Administration",
@@ -9537,7 +9808,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-18",
    "id": "fadc82c791e64486948e7bef2b30eee8",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/fadc82c791e64486948e7bef2b30eee8/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9721,5 +9991,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-18T18:03:23+00:00"
+ "updated": "2026-12-21T21:38:01+00:00"
 }
