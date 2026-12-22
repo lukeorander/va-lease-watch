@@ -841,7 +841,6 @@
    "deadline": "2027-01-28",
    "firstSeen": "2026-12-21",
    "id": "3a408f5460a849079ff33aaeb7dc94cc",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/3a408f5460a849079ff33aaeb7dc94cc/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -1769,7 +1768,6 @@
    "deadline": "2027-01-15",
    "firstSeen": "2026-12-21",
    "id": "6a4f289594dc497293ee471185d7bcd9",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/6a4f289594dc497293ee471185d7bcd9/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -2837,7 +2835,6 @@
    "deadline": "2027-02-12",
    "firstSeen": "2026-12-21",
    "id": "b4afc6c9fc5c45859cf6e38095dc1938",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/b4afc6c9fc5c45859cf6e38095dc1938/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -3798,6 +3795,31 @@
    "title": "X1DB--Canton OH Outpatient Clinic 62,784 ANSI/BOMA RLP Extension",
    "type": "Combined Synopsis/Solicitation"
   },
+  "ef7665a34a4741b187c1cfda231c06f6": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Binghamton",
+   "deadline": "2027-01-19",
+   "firstSeen": "2026-12-22",
+   "id": "ef7665a34a4741b187c1cfda231c06f6",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ef7665a34a4741b187c1cfda231c06f6/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "Louis.Hammond@va.gov",
+    "name": "Louis Weldon Hammond II",
+    "phone": ""
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "36C24226Q0211",
+   "state": "NY",
+   "title": "Binghamton Vet Center New Replacing Lease",
+   "type": "Presolicitation"
+  },
   "f02e05f71b054fb980a757029a827de7": {
    "active": true,
    "awardAmount": "",
@@ -4188,7 +4210,32 @@
    "state": "",
    "title": "X1DB--***Cancellation Notice*** for Solicitation 36C25626R0038 Mobile Vet Center New/Replacing",
    "type": "Special Notice"
+  },
+  "fe9874f9a2b2414aae95bf5794d4843b": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Columbus",
+   "deadline": "2027-02-12",
+   "firstSeen": "2026-12-22",
+   "id": "fe9874f9a2b2414aae95bf5794d4843b",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/fe9874f9a2b2414aae95bf5794d4843b/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "patricia.restrepo@chartwellenterprises.com",
+    "name": "Patricia Restrepo",
+    "phone": "202-382-2733"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "36C10F25R0057-0003",
+   "state": "OH",
+   "title": "X1DB--Lease of Outpatient Clinic in Franklin County, OH",
+   "type": "Combined Synopsis/Solicitation"
   }
  },
- "updated": "2026-12-21T21:38:01+00:00"
+ "updated": "2026-12-22T19:52:58+00:00"
 }

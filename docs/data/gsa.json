@@ -1179,7 +1179,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-21",
    "id": "192ffc5a1c1b4b5c87d95a81f9803df7",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/192ffc5a1c1b4b5c87d95a81f9803df7/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2345,6 +2344,31 @@
    "title": "Seeking Competitive Lease Proposals \u2013- Management Hub -- Office Space in in Philadelphia, PA - Request for Lease Proposals No. 26NAT02",
    "type": "Combined Synopsis/Solicitation"
   },
+  "2e4c14dc8fd64e0dba965bd15bb379d2": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Philadelphia",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-22",
+   "id": "2e4c14dc8fd64e0dba965bd15bb379d2",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/2e4c14dc8fd64e0dba965bd15bb379d2/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "jennifer.kauffmann@gsa.gov",
+    "name": "jennifer kauffmann",
+    "phone": "2672945227"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "6PA0364",
+   "state": "PA",
+   "title": "Lease of Office Space within Philadelphia, PA. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Presolicitation"
+  },
   "2eb90d0341204657ab70fb10945c096e": {
    "active": true,
    "awardAmount": "",
@@ -2438,6 +2462,31 @@
    "state": "OH",
    "title": "General Services Administration (GSA) seeks to lease the following space:",
    "type": "Presolicitation"
+  },
+  "3066abebedb44991b2b110b0324a647e": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "73945412.32",
+   "awardee": "696 CONCORD TRUSTEE, LLC",
+   "city": "Concord",
+   "deadline": "",
+   "firstSeen": "2026-12-22",
+   "id": "3066abebedb44991b2b110b0324a647e",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/3066abebedb44991b2b110b0324a647e/view",
+   "naics": "",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "RITA.BRADLEY@GSA.GOV",
+    "name": "RITA BRADLEY",
+    "phone": "9175926034"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "6MA0221",
+   "state": "MA",
+   "title": "6MA0221 - Award Succeeding Lease Concord MA",
+   "type": "Award Notice"
   },
   "345c594abb5844e3be9fbd415549d84d": {
    "active": true,
@@ -3895,7 +3944,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-21",
    "id": "5aab359af6d94874bdecbef9608b5f86",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/5aab359af6d94874bdecbef9608b5f86/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4264,6 +4312,31 @@
    "state": "KS",
    "title": "U.S. GOVERNMENT SEEKS TO LEASE SPACE IN TOPEKA, KS",
    "type": "Presolicitation"
+  },
+  "678148db5f274e1a83801b94edbff7ec": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "New Town",
+   "deadline": "2027-01-08",
+   "firstSeen": "2026-12-22",
+   "id": "678148db5f274e1a83801b94edbff7ec",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/678148db5f274e1a83801b94edbff7ec/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "john.a.bell@gsa.gov",
+    "name": "JOHN A. BELL",
+    "phone": ""
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "2ND0154",
+   "state": "ND",
+   "title": "2ND0154-Solicitation for lease space in New Town, North Dakota",
+   "type": "Solicitation"
   },
   "69fd3f89ad184d58b76970b1dc1c433b": {
    "active": true,
@@ -4719,7 +4792,6 @@
    "deadline": "2027-01-22",
    "firstSeen": "2026-12-21",
    "id": "7748a015baaa4ea6a191a7747db296ed",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/7748a015baaa4ea6a191a7747db296ed/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -4814,7 +4886,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-21",
    "id": "79d346c5e79e47ba9cd036ed93f9389f",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/79d346c5e79e47ba9cd036ed93f9389f/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4933,7 +5004,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-21",
    "id": "7f05743337904f2799dce61839c1dbe0",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/7f05743337904f2799dce61839c1dbe0/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -5169,7 +5239,6 @@
    "deadline": "2027-01-19",
    "firstSeen": "2026-12-21",
    "id": "8425d740011c464e9190bb6fec2339e5",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/8425d740011c464e9190bb6fec2339e5/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -6213,6 +6282,31 @@
    "title": "US GOVERNMENT WANTS TO LEASE OFFICE SPACE IN SAN ANTONIO, TX",
    "type": "Solicitation"
   },
+  "a213f5c9860645c9a666896e1c0a052c": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "23910",
+   "deadline": "2026-12-24",
+   "firstSeen": "2026-12-22",
+   "id": "a213f5c9860645c9a666896e1c0a052c",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/a213f5c9860645c9a666896e1c0a052c/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "joel.wilson@gsa.gov",
+    "name": "Joel Wilson",
+    "phone": ""
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "3WA0613",
+   "state": "WA",
+   "title": "Ferndale Office Space",
+   "type": "Presolicitation"
+  },
   "a21649c5916b4798a4b8a1764df55bc8": {
    "active": true,
    "awardAmount": "",
@@ -6847,6 +6941,31 @@
    "title": "General Services Administration (GSA) seeks to lease office space in Portland, OR",
    "type": "Solicitation"
   },
+  "b13ed77feaf842718db37a19ef3f3a47": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Melville",
+   "deadline": "2027-01-26",
+   "firstSeen": "2026-12-22",
+   "id": "b13ed77feaf842718db37a19ef3f3a47",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/b13ed77feaf842718db37a19ef3f3a47/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "helene.a.pospischil@gsa.gov",
+    "name": "Helene Pospischil",
+    "phone": "2029146430"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "5NY0826",
+   "state": "NY",
+   "title": "Lease of Office Space within Long Island, NY. Request for Lease Proposals (RLP) #5NY0826",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "b1d2591e3a874b64bc6927234ce5846c": {
    "active": true,
    "agency": "General Services Administration",
@@ -7242,6 +7361,31 @@
    "state": "NV",
    "title": "U.S. Government Seeks to Lease Office Space in Las Vegas, NV",
    "type": "Presolicitation"
+  },
+  "bc020dd16073488e86e0b30bbfae8092": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "47866593.15",
+   "awardee": "DUKE-27 AVENUE LLC",
+   "city": "Pompano Beach",
+   "deadline": "",
+   "firstSeen": "2026-12-22",
+   "id": "bc020dd16073488e86e0b30bbfae8092",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/bc020dd16073488e86e0b30bbfae8092/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "raquel.Howard@gsa.gov",
+    "name": "Raquel Howard",
+    "phone": "4045040012"
+   },
+   "posted": "2026-12-21",
+   "setAside": "",
+   "solnum": "0FL2353",
+   "state": "FL",
+   "title": "0FL2353 Pompano Beach, FL-Award Notice / Posting redacted Justification for Other than Full and-Open Competition",
+   "type": "Award Notice"
   },
   "bcfdd21a9e354bcc9711bca9be31fef0": {
    "active": true,
@@ -7671,7 +7815,6 @@
    "deadline": "2026-12-22",
    "firstSeen": "2026-12-21",
    "id": "c5263f28acf241478d9d3f1da6af1dc3",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/c5263f28acf241478d9d3f1da6af1dc3/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -8576,6 +8719,31 @@
    "title": "5NY0727- Redacted Justification - Justification and Approval (J&A)",
    "type": "Justification"
   },
+  "da9a9847df4b4875bdad657a5c06f15a": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Chicago",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-22",
+   "id": "da9a9847df4b4875bdad657a5c06f15a",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/da9a9847df4b4875bdad657a5c06f15a/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "paul.koch@gsa.gov",
+    "name": "Paul Koch",
+    "phone": "2122649388"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "6IL",
+   "state": "IL",
+   "title": "Lease of Office Space within Chicago, IL. Request for Lease Proposals (RLP) #26NAT02",
+   "type": "Sources Sought"
+  },
   "dadef03408094b1f83dc3b75008cb1ce": {
    "active": true,
    "awardAmount": "",
@@ -9024,6 +9192,31 @@
    "title": "GSA Seeks to lease office space in Santa Rosa, CA",
    "type": "Presolicitation"
   },
+  "e74b40cf2e6f4601a93ebdc79ee19e89": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Kutztown",
+   "deadline": "2026-12-30",
+   "firstSeen": "2026-12-22",
+   "id": "e74b40cf2e6f4601a93ebdc79ee19e89",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/e74b40cf2e6f4601a93ebdc79ee19e89/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "brandon.martine@gsa.gov",
+    "name": "Brandon Martine",
+    "phone": "3012681026"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "4PA0428",
+   "state": "PA",
+   "title": "Notice of Intent to Lease Space Using Other than Full and Open Competition",
+   "type": "Sources Sought"
+  },
   "e7e93a880b5f4104877fca7b54f468e9": {
    "active": true,
    "awardAmount": "",
@@ -9138,6 +9331,31 @@
    "state": "MD",
    "title": "Redacted Justification for 0MD2322 in Baltimore, MD",
    "type": "Justification"
+  },
+  "ea0c5563e4dd4678b55f8dc055067315": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Jackson",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-22",
+   "id": "ea0c5563e4dd4678b55f8dc055067315",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ea0c5563e4dd4678b55f8dc055067315/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thomas.roberts@gsa.gov",
+    "name": "Thomas Roberts",
+    "phone": "8172017519"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "6MS0161",
+   "state": "MS",
+   "title": "Lease of Office Space within Jackson, MS. Request for Lease Proposals (RLP) #26NAT01",
+   "type": "Combined Synopsis/Solicitation"
   },
   "ea311a555bb74b37885d8320bcfdca2c": {
    "active": true,
@@ -9468,6 +9686,31 @@
    "state": "DC",
    "title": "Justification for Other Than Full and Open Competition - Washington, DC",
    "type": "Justification"
+  },
+  "f0cbfa6aeb064557ae53db5d7a68449e": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "447600",
+   "awardee": "HOUSTON FIRST CORPORATION",
+   "city": "36208",
+   "deadline": "",
+   "firstSeen": "2026-12-22",
+   "id": "f0cbfa6aeb064557ae53db5d7a68449e",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/f0cbfa6aeb064557ae53db5d7a68449e/view",
+   "naics": "531120",
+   "office": "Pbs R7 Office Of Leasing",
+   "poc": {
+    "email": "Chantal.wells@gsa.gov",
+    "name": "Chantal Wells",
+    "phone": ""
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "3TX1282",
+   "state": "TX",
+   "title": "AWARD General Services Administration: Parking Houston, Texas",
+   "type": "Award Notice"
   },
   "f112e625d39441898dec3fee2ffa12f5": {
    "active": true,
@@ -9942,6 +10185,31 @@
    "title": "Government seeking office space in Hattiesburg, MS",
    "type": "Presolicitation"
   },
+  "fd2d67a46bfa4bf18d18d2d86c099dc6": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Southaven",
+   "deadline": "2027-01-22",
+   "firstSeen": "2026-12-22",
+   "id": "fd2d67a46bfa4bf18d18d2d86c099dc6",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/fd2d67a46bfa4bf18d18d2d86c099dc6/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "jason.lichty@gsa.gov",
+    "name": "Jason Lichty",
+    "phone": "9727392213"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "6ms0117",
+   "state": "MS",
+   "title": "US GOVERNMENT WANTS TO LEASE OFFICE SPACE IN SOUTHAVEN, MS",
+   "type": "Solicitation"
+  },
   "fdd5dd80e0134b469a1668d4a8f7a965": {
    "active": true,
    "awardAmount": "",
@@ -9991,5 +10259,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-21T21:38:01+00:00"
+ "updated": "2026-12-22T19:52:59+00:00"
 }
