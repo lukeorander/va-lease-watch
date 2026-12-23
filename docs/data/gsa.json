@@ -2353,7 +2353,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-22",
    "id": "2e4c14dc8fd64e0dba965bd15bb379d2",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/2e4c14dc8fd64e0dba965bd15bb379d2/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -2472,7 +2471,6 @@
    "deadline": "",
    "firstSeen": "2026-12-22",
    "id": "3066abebedb44991b2b110b0324a647e",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/3066abebedb44991b2b110b0324a647e/view",
    "naics": "",
    "office": "Pbs Office Of Leasing",
@@ -2556,6 +2554,31 @@
    "state": "MA",
    "title": "Post Award Synopsis TSA Vineyard Haven On-Airport Renewal",
    "type": "Award Notice"
+  },
+  "36037e56844f4facacb28c39c793795c": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Portland",
+   "deadline": "2027-01-12",
+   "firstSeen": "2026-12-23",
+   "id": "36037e56844f4facacb28c39c793795c",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/36037e56844f4facacb28c39c793795c/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "dana.mcneil@gsa.gov",
+    "name": "Dana McNeil",
+    "phone": "5033831783"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "5OR0261",
+   "state": "OR",
+   "title": "U.S. Government Seeks Office Space in Portland, OR",
+   "type": "Presolicitation"
   },
   "3619921336634fc4ba1b976fc02cce88": {
    "active": true,
@@ -2791,6 +2814,31 @@
    "state": "DC",
    "title": "The U.S. General Services Administration seeks to lease the following space:",
    "type": "Presolicitation"
+  },
+  "39c61db71a5d4105852246fb009bf68f": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "San Antonio",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-23",
+   "id": "39c61db71a5d4105852246fb009bf68f",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/39c61db71a5d4105852246fb009bf68f/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thomas.sisson@gsa.gov",
+    "name": "Thomas Sisson",
+    "phone": "(817) 233-5108"
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "4TX1039-Amended",
+   "state": "TX",
+   "title": "Lease of Office Space within San Antonio, TX. Request for Lease Proposals (RLP) #26NAT02 - Office Space",
+   "type": "Combined Synopsis/Solicitation"
   },
   "39cd0214a0684009ba4c838aceb57fa9": {
    "active": true,
@@ -4690,6 +4738,31 @@
    "title": "General Services Administration Lease: Office Space Pearl, TX",
    "type": "Justification"
   },
+  "726d0f6491434dad878f47f26d12e7de": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "3999027.86",
+   "awardee": "THE TAYLOR STREET COMPANY, LLC",
+   "city": "Columbia",
+   "deadline": "",
+   "firstSeen": "2026-12-23",
+   "id": "726d0f6491434dad878f47f26d12e7de",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/726d0f6491434dad878f47f26d12e7de/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "raffaela.battiloro@gsa.gov",
+    "name": "Raffaela Battiloro",
+    "phone": "2122643446"
+   },
+   "posted": "2026-12-22",
+   "setAside": "No Set aside used",
+   "solnum": "5SC0131",
+   "state": "SC",
+   "title": "Lease Award - LSC03117",
+   "type": "Award Notice"
+  },
   "72869ce6c283459480977867dad0d2b7": {
    "active": true,
    "awardAmount": "19839124.32",
@@ -5419,6 +5492,31 @@
    "state": "TX",
    "title": "Lease of Office Space in Beaumont, Texas",
    "type": "Award Notice"
+  },
+  "87eae48955294247b689299bd3e96fb4": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Atlanta",
+   "deadline": "2027-01-12",
+   "firstSeen": "2026-12-23",
+   "id": "87eae48955294247b689299bd3e96fb4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/87eae48955294247b689299bd3e96fb4/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "bradford.seifert@gsa.gov",
+    "name": "Brad Seifert",
+    "phone": "2026524192"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "6GA0306",
+   "state": "GA",
+   "title": "General Services Administration (GSA) seeks to lease the following space in Atlanta, GA: Solicitation No. 6GA0306",
+   "type": "Solicitation"
   },
   "88b1872f03384fe3b2f88dd25db54b31": {
    "active": true,
@@ -6291,7 +6389,6 @@
    "deadline": "2026-12-24",
    "firstSeen": "2026-12-22",
    "id": "a213f5c9860645c9a666896e1c0a052c",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/a213f5c9860645c9a666896e1c0a052c/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -6950,7 +7047,6 @@
    "deadline": "2027-01-26",
    "firstSeen": "2026-12-22",
    "id": "b13ed77feaf842718db37a19ef3f3a47",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/b13ed77feaf842718db37a19ef3f3a47/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -7371,7 +7467,6 @@
    "deadline": "",
    "firstSeen": "2026-12-22",
    "id": "bc020dd16073488e86e0b30bbfae8092",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/bc020dd16073488e86e0b30bbfae8092/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -8728,7 +8823,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-22",
    "id": "da9a9847df4b4875bdad657a5c06f15a",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/da9a9847df4b4875bdad657a5c06f15a/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9201,7 +9295,6 @@
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-22",
    "id": "e74b40cf2e6f4601a93ebdc79ee19e89",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/e74b40cf2e6f4601a93ebdc79ee19e89/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9341,7 +9434,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-22",
    "id": "ea0c5563e4dd4678b55f8dc055067315",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/ea0c5563e4dd4678b55f8dc055067315/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -9591,6 +9683,31 @@
    "state": "IL",
    "title": "Succeeding Lease Westchester, IL 4IL0511",
    "type": "Presolicitation"
+  },
+  "ee31551120ae4309a033959f99260aae": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "New Town",
+   "deadline": "2027-01-08",
+   "firstSeen": "2026-12-23",
+   "id": "ee31551120ae4309a033959f99260aae",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ee31551120ae4309a033959f99260aae/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "john.a.bell@gsa.gov",
+    "name": "JOHN A. BELL",
+    "phone": ""
+   },
+   "posted": "2026-12-22",
+   "setAside": "",
+   "solnum": "2ND0154",
+   "state": "ND",
+   "title": "2ND0154-Solicitation for lease space in New Town, North Dakota",
+   "type": "Solicitation"
   },
   "ee39a2f3e2a04e14a36757e98d3554dd": {
    "active": true,
@@ -10194,7 +10311,6 @@
    "deadline": "2027-01-22",
    "firstSeen": "2026-12-22",
    "id": "fd2d67a46bfa4bf18d18d2d86c099dc6",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/fd2d67a46bfa4bf18d18d2d86c099dc6/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -10259,5 +10375,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-22T19:52:59+00:00"
+ "updated": "2026-12-23T19:31:39+00:00"
 }

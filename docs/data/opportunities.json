@@ -254,6 +254,31 @@
    "title": "36-month Olympus surgical scope lease",
    "type": "Award Notice"
   },
+  "13c2125dd13f458194bd351a4f383624": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-20",
+   "firstSeen": "2026-12-23",
+   "id": "13c2125dd13f458194bd351a4f383624",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/13c2125dd13f458194bd351a4f383624/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "mayra.rosa@va.gov",
+    "name": "Mayra I Rosa",
+    "phone": "813-834-7971"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "36C10F27Q0019",
+   "state": "",
+   "title": "X1DB--Cumberland County. PA Outpatient Clinic 152,530 to 175,410 ANSI/BOMA",
+   "type": "Sources Sought"
+  },
   "1742c600510343e8b3b0c112f38f61a4": {
    "active": true,
    "awardAmount": "",
@@ -2801,6 +2826,31 @@
    "title": "X1DB - RLP - VA ACC ANNEX | HONOLULU, HI",
    "type": "Solicitation"
   },
+  "b0a7922b8555444fac9c0272d143b44f": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Detroit",
+   "deadline": "2027-01-25",
+   "firstSeen": "2026-12-23",
+   "id": "b0a7922b8555444fac9c0272d143b44f",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/b0a7922b8555444fac9c0272d143b44f/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "kevin.adkins@va.gov",
+    "name": "Kevin Adkins",
+    "phone": "317-988-1544"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "36C10F27R0025",
+   "state": "",
+   "title": "X1GZ--New Replacing Detroit Warehouse",
+   "type": "Sources Sought"
+  },
   "b340ae6e6e3f470b8346e2e39d7d55f6": {
    "active": true,
    "agency": "Department of Veterans Affairs",
@@ -3804,7 +3854,6 @@
    "deadline": "2027-01-19",
    "firstSeen": "2026-12-22",
    "id": "ef7665a34a4741b187c1cfda231c06f6",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/ef7665a34a4741b187c1cfda231c06f6/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -4220,7 +4269,6 @@
    "deadline": "2027-02-12",
    "firstSeen": "2026-12-22",
    "id": "fe9874f9a2b2414aae95bf5794d4843b",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/fe9874f9a2b2414aae95bf5794d4843b/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -4237,5 +4285,5 @@
    "type": "Combined Synopsis/Solicitation"
   }
  },
- "updated": "2026-12-22T19:52:58+00:00"
+ "updated": "2026-12-23T19:31:39+00:00"
 }
