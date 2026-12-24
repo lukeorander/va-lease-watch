@@ -206,7 +206,6 @@
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-23",
    "id": "01bb6f6cc2b742818c2c40439b586495",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/01bb6f6cc2b742818c2c40439b586495/view",
    "naics": "334512",
    "office": "Dla Aviation",
@@ -773,7 +772,6 @@
    "deadline": "2027-01-11",
    "firstSeen": "2026-12-23",
    "id": "0cd46559f92e48a6bb3817a8a615ef48",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/0cd46559f92e48a6bb3817a8a615ef48/view",
    "naics": "561210",
    "office": "Phoenix Area Indian Health Svc",
@@ -838,6 +836,31 @@
    "state": "",
    "title": "47--COUPLING HALF,QUICK DI",
    "type": "Combined Synopsis/Solicitation"
+  },
+  "0f6fed91e24f4d6eb61a0035fed948b2": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-29",
+   "firstSeen": "2026-12-24",
+   "id": "0f6fed91e24f4d6eb61a0035fed948b2",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/0f6fed91e24f4d6eb61a0035fed948b2/view",
+   "naics": "324110",
+   "office": "Bureau Of Indian Affairs",
+   "poc": {
+    "email": "Melanie.Schiaveto@bia.gov",
+    "name": "Schiaveto, Melanie",
+    "phone": "4807444870"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A0127Q0060",
+   "state": "",
+   "title": "Diesel #1 Clear Fuel for Cheyenne River Agency",
+   "type": "Solicitation"
   },
   "0f792a81b144471c9568a20067e6a290": {
    "active": true,
@@ -1334,6 +1357,31 @@
    "state": "",
    "title": "56--FENCING AND MATERIALS",
    "type": "Solicitation"
+  },
+  "155ed40dd6bd4c36a37afe39f5b3eb03": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-24",
+   "id": "155ed40dd6bd4c36a37afe39f5b3eb03",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/155ed40dd6bd4c36a37afe39f5b3eb03/view",
+   "naics": "721110",
+   "office": "Bureau Of Indian Affairs",
+   "poc": {
+    "email": "Athena.Straniere@bia.gov",
+    "name": "Straniere, Athena",
+    "phone": "0000"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A1627Q0115",
+   "state": "",
+   "title": "X--Buy Indian Day Conference and Meeting Facility Sup",
+   "type": "Combined Synopsis/Solicitation"
   },
   "158d7d1e21844be28f85761be2321f04": {
    "active": true,
@@ -2075,31 +2123,6 @@
    "title": "Fetal Monitor - Zuni Comprehensive Community Health Center (ZCCHC)",
    "type": "Sources Sought"
   },
-  "220d6f0308424370b244eb9bd4ddc664": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "220d6f0308424370b244eb9bd4ddc664",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/220d6f0308424370b244eb9bd4ddc664/view",
-   "naics": "332722",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T067T",
-   "state": "",
-   "title": "53--NUT,SELF-LOCKING,PLATE",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "2215fb6809c842bdb788e0deae7327b8": {
    "active": true,
    "agency": "Department of Health and Human Services",
@@ -2554,7 +2577,6 @@
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-23",
    "id": "2b3954397e20453eb0eb99887e486334",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/2b3954397e20453eb0eb99887e486334/view",
    "naics": "334512",
    "office": "Dla Aviation",
@@ -2815,31 +2837,6 @@
    "title": "49--CASE,TEST SET",
    "type": "Combined Synopsis/Solicitation"
   },
-  "2fddc260f7534f4f85358716eb001655": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "2fddc260f7534f4f85358716eb001655",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/2fddc260f7534f4f85358716eb001655/view",
-   "naics": "332999",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A527T3198",
-   "state": "",
-   "title": "40--CLAMP,WIRE ROPE,SADDLE",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "30ad20986d274aae912ae87168badade": {
    "active": true,
    "agency": "Department of Health and Human Services",
@@ -2937,31 +2934,6 @@
    "solnum": "SPE4A627T348U",
    "state": "",
    "title": "66--INDICATOR,TEMPERATURE,",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "326ba25d84e64d0db57ddec1a7f11250": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "326ba25d84e64d0db57ddec1a7f11250",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/326ba25d84e64d0db57ddec1a7f11250/view",
-   "naics": "332722",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T089R",
-   "state": "",
-   "title": "53--WASHER,SPRING TENSION",
    "type": "Combined Synopsis/Solicitation"
   },
   "32a592b1e4e74f86a49196acbd09f0b7": {
@@ -3087,6 +3059,31 @@
    "title": "59--CABLE ASSEMBLY,SPECIAL",
    "type": "Combined Synopsis/Solicitation"
   },
+  "34940217d14f4b8caa385529ad36149b": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-19",
+   "firstSeen": "2026-12-24",
+   "id": "34940217d14f4b8caa385529ad36149b",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/34940217d14f4b8caa385529ad36149b/view",
+   "naics": "337211",
+   "office": "Great Plains Region",
+   "poc": {
+    "email": "crystal.keys@bia.gov",
+    "name": "Keys, Crystal",
+    "phone": "4059336016"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A0127Q0058",
+   "state": "",
+   "title": "TRAINING COURTROOM FURNITURE USIPA ATC",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "35321e2b58734ab385fedf8f9a2be736": {
    "active": true,
    "agency": "Dept of Defense",
@@ -3136,6 +3133,31 @@
    "state": "",
    "title": "40--HELI-VAC FAST ROPE",
    "type": "Combined Synopsis/Solicitation"
+  },
+  "35c237a979cb4d2ba30f9b8aaaa0518a": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-29",
+   "firstSeen": "2026-12-24",
+   "id": "35c237a979cb4d2ba30f9b8aaaa0518a",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/35c237a979cb4d2ba30f9b8aaaa0518a/view",
+   "naics": "325120",
+   "office": "Bureau Of Indian Affairs",
+   "poc": {
+    "email": "Adam.Lowery@bia.gov",
+    "name": "Lowery, Adam",
+    "phone": "571-560-0622"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A0127Q0059",
+   "state": "",
+   "title": "Propane for Standing Rock Agency",
+   "type": "Solicitation"
   },
   "3715a139939244448b6bf41afdf4dd8b": {
    "active": true,
@@ -3630,6 +3652,31 @@
    "title": "Fort Yates Pharmacy USP Renovation",
    "type": "Solicitation"
   },
+  "3d8cd4d4e74f438fab0e09ca1eaa5f0d": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "id": "3d8cd4d4e74f438fab0e09ca1eaa5f0d",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/3d8cd4d4e74f438fab0e09ca1eaa5f0d/view",
+   "naics": "562111",
+   "office": "Indian Education Acquisition Office",
+   "poc": {
+    "email": "olivia.wall@bie.edu",
+    "name": "Wall, Olivia",
+    "phone": "0000000000"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A2327Q0332",
+   "state": "",
+   "title": "S--WEEKLY REFUSE SERVICES FOR KCS",
+   "type": "Solicitation"
+  },
   "3dbd6018be3b413686bd80062bbe09b4": {
    "active": true,
    "agency": "Dept of Defense",
@@ -3924,6 +3971,31 @@
    "solnum": "SPE7L427U0294",
    "state": "",
    "title": "25--BACKREST,REAR LH",
+   "type": "Combined Synopsis/Solicitation"
+  },
+  "427431a919e54ef3a743a6220c8fae3f": {
+   "active": true,
+   "agency": "Dept of Defense",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-31",
+   "firstSeen": "2026-12-24",
+   "id": "427431a919e54ef3a743a6220c8fae3f",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/427431a919e54ef3a743a6220c8fae3f/view",
+   "naics": "332722",
+   "office": "Dla Aviation",
+   "poc": {
+    "email": "DibbsBSM@dla.mil",
+    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
+    "phone": ""
+   },
+   "posted": "2026-12-23",
+   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
+   "solnum": "SPE4A627T432C",
+   "state": "",
+   "title": "53--BOLT,SHOULDER",
    "type": "Combined Synopsis/Solicitation"
   },
   "43eb0e3b55bb4a859c85f30f98592541": {
@@ -4546,31 +4618,6 @@
    "state": "MN",
    "title": "Bemidji Area Wide Dental Services",
    "type": "Solicitation"
-  },
-  "4fb0599d067c4cd8b990db8ad8c78c49": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "4fb0599d067c4cd8b990db8ad8c78c49",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/4fb0599d067c4cd8b990db8ad8c78c49/view",
-   "naics": "332722",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T080C",
-   "state": "",
-   "title": "53--WASHER,FLAT",
-   "type": "Combined Synopsis/Solicitation"
   },
   "506fcb9ff49e4785ab588ffd8763f8f3": {
    "active": true,
@@ -5519,7 +5566,6 @@
    "deadline": "2027-01-21",
    "firstSeen": "2026-12-23",
    "id": "5f7897498587406a9dce389387f3f5ef",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/5f7897498587406a9dce389387f3f5ef/view",
    "naics": "334111",
    "office": "Indian Education Acquisition Office",
@@ -5607,31 +5653,6 @@
    "solnum": "SPE7M327T2271",
    "state": "",
    "title": "47--CLAMP,HOSE,ASSORTMENT",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "609486662ea440ce86780bf0563a70a2": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "609486662ea440ce86780bf0563a70a2",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/609486662ea440ce86780bf0563a70a2/view",
-   "naics": "336419",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A527T3140",
-   "state": "",
-   "title": "14--TRACKER,INFRARED,GUIDE",
    "type": "Combined Synopsis/Solicitation"
   },
   "61273b193d244fbd97a8f0f3c539656a": {
@@ -6083,31 +6104,6 @@
    "title": "59--CONNECTOR BODY,PLUG,EL",
    "type": "Combined Synopsis/Solicitation"
   },
-  "666abef715464e27b51357c212ef2c5a": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "666abef715464e27b51357c212ef2c5a",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/666abef715464e27b51357c212ef2c5a/view",
-   "naics": "339991",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T080P",
-   "state": "",
-   "title": "53--BOLT,SHEAR",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "668e3547653645a7a1c9252beee4ada6": {
    "active": true,
    "agency": "Dept of Defense",
@@ -6357,31 +6353,6 @@
    "title": "66--TRANSDUCER,MOTIONAL",
    "type": "Combined Synopsis/Solicitation"
   },
-  "68b5297dbaec43b9a903dd50fb959acf": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "68b5297dbaec43b9a903dd50fb959acf",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/68b5297dbaec43b9a903dd50fb959acf/view",
-   "naics": "334419",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T079V",
-   "state": "",
-   "title": "61--CABLE ASSEMBLY,SPECIAL",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "68e32669bb05454ba158da3ff8dc49a3": {
    "active": true,
    "agency": "Dept of Defense",
@@ -6406,6 +6377,31 @@
    "title": "47--ELBOW,TUBE",
    "type": "Combined Synopsis/Solicitation"
   },
+  "693283e431714088a179f762deba1562": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-19",
+   "firstSeen": "2026-12-24",
+   "id": "693283e431714088a179f762deba1562",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/693283e431714088a179f762deba1562/view",
+   "naics": "561210",
+   "office": "Usgs Contracting Activity",
+   "poc": {
+    "email": "tricia_rampersad@ios.doi.gov",
+    "name": "Rampersad, Tricia",
+    "phone": "7036487382"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140GG027R0007",
+   "state": "",
+   "title": "S--EROS Facilities O&M Support Services",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "69d880b35037459bb7fc3b3957d43875": {
    "active": true,
    "agency": "Department of Health and Human Services",
@@ -6415,7 +6411,6 @@
    "deadline": "2027-01-26",
    "firstSeen": "2026-12-23",
    "id": "69d880b35037459bb7fc3b3957d43875",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/69d880b35037459bb7fc3b3957d43875/view",
    "naics": "236220",
    "office": "Div Of Engineering Svcs - Seattle",
@@ -6878,6 +6873,31 @@
    "title": "25--ARMOR,SUPPLEMENTAL,SMA",
    "type": "Combined Synopsis/Solicitation"
   },
+  "73709cfe74dc4c69b08e83b1f6be22d4": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-28",
+   "firstSeen": "2026-12-24",
+   "id": "73709cfe74dc4c69b08e83b1f6be22d4",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/73709cfe74dc4c69b08e83b1f6be22d4/view",
+   "naics": "337214",
+   "office": "Great Plains Region",
+   "poc": {
+    "email": "crystal.keys@bia.gov",
+    "name": "Keys, Crystal",
+    "phone": "4059336016"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A0127Q0057",
+   "state": "",
+   "title": "71--USIPA ATC CLASSROOM STUDENT FURNITURE",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "73a337868c334e96b738f1c991137595": {
    "active": true,
    "agency": "Dept of Defense",
@@ -7245,31 +7265,6 @@
    "solnum": "SPE8EE27T0605",
    "state": "",
    "title": "40--HELI-VAC FAST ROPE",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "7b3b4412d9e247c38e3d194700ec130e": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "7b3b4412d9e247c38e3d194700ec130e",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/7b3b4412d9e247c38e3d194700ec130e/view",
-   "naics": "332618",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A127T0368",
-   "state": "",
-   "title": "40--CHAIN ASSEMBLY,SINGLE",
    "type": "Combined Synopsis/Solicitation"
   },
   "7fa2291d2eec496f9f9fca8d6c29c5f6": {
@@ -7874,7 +7869,6 @@
    "deadline": "2027-01-15",
    "firstSeen": "2026-12-23",
    "id": "8b7ed25de8a244b28ee935ec9f1a23db",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/8b7ed25de8a244b28ee935ec9f1a23db/view",
    "naics": "236220",
    "office": "W6Qm Micc Ft Mccoy (Rc)",
@@ -9151,6 +9145,31 @@
    "title": "20--DOOR,METAL,MARINE STRU",
    "type": "Combined Synopsis/Solicitation"
   },
+  "a18d0d94bd5c4c9a93294dbbed6b8e35": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-29",
+   "firstSeen": "2026-12-24",
+   "id": "a18d0d94bd5c4c9a93294dbbed6b8e35",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/a18d0d94bd5c4c9a93294dbbed6b8e35/view",
+   "naics": "335131",
+   "office": "Indian Education Acquisition Office",
+   "poc": {
+    "email": "jeff.morris@bie.edu",
+    "name": "Morris, Jeff",
+    "phone": "5053642130"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A2327Q0327",
+   "state": "",
+   "title": "LED FLOODLIGHTS AND MOUNTING BRACKETS, SIPI",
+   "type": "Solicitation"
+  },
   "a1edab079adc475599768de83320d25f": {
    "active": true,
    "agency": "Dept of Defense",
@@ -9470,31 +9489,6 @@
    "title": "42--SLEEVE,SAFETY,CLIMBING",
    "type": "Combined Synopsis/Solicitation"
   },
-  "a44a993e993d4c1d9558f9330b0df22a": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "a44a993e993d4c1d9558f9330b0df22a",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/a44a993e993d4c1d9558f9330b0df22a/view",
-   "naics": "332510",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T068R",
-   "state": "",
-   "title": "53--COLLAR,PIN-RIVET",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "a44ff7607cac49848a0c6ccb0380d2fa": {
    "active": true,
    "agency": "Dept of Defense",
@@ -9504,7 +9498,6 @@
    "deadline": "2027-01-04",
    "firstSeen": "2026-12-23",
    "id": "a44ff7607cac49848a0c6ccb0380d2fa",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/a44ff7607cac49848a0c6ccb0380d2fa/view",
    "naics": "332911",
    "office": "Dla Weapons Support",
@@ -9814,31 +9807,6 @@
    "solnum": "SPE7L327U0638",
    "state": "",
    "title": "47--COUPLING ASSEMBLY,TUBE",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "a7f50d13b7b6465bb6abcfa2631caf70": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "a7f50d13b7b6465bb6abcfa2631caf70",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/a7f50d13b7b6465bb6abcfa2631caf70/view",
-   "naics": "334419",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T068G",
-   "state": "",
-   "title": "61--CABLE ASSEMBLY",
    "type": "Combined Synopsis/Solicitation"
   },
   "a90aab4ea2b94a5ebf72f56586b28f76": {
@@ -10452,31 +10420,6 @@
    "solnum": "SPE7M427T5262",
    "state": "",
    "title": "20--WINDOW,MARINE",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "b74c7306209d447680a9fedc39175f7f": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "b74c7306209d447680a9fedc39175f7f",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/b74c7306209d447680a9fedc39175f7f/view",
-   "naics": "332722",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A727T4289",
-   "state": "",
-   "title": "53--BOLT,SHOULDER",
    "type": "Combined Synopsis/Solicitation"
   },
   "b849332d12344e61a75af4d51cd22a2c": {
@@ -11474,6 +11417,31 @@
    "title": "Technical, Managerial, and Financial (TMF) Support and Training for Tribal Solid Waste Programs",
    "type": "Sources Sought"
   },
+  "c7d9b49ee4c24776ba995455504b134d": {
+   "active": true,
+   "agency": "Dept of Defense",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-31",
+   "firstSeen": "2026-12-24",
+   "id": "c7d9b49ee4c24776ba995455504b134d",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/c7d9b49ee4c24776ba995455504b134d/view",
+   "naics": "334419",
+   "office": "Dla Aviation",
+   "poc": {
+    "email": "DibbsBSM@dla.mil",
+    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
+    "phone": ""
+   },
+   "posted": "2026-12-23",
+   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
+   "solnum": "SPE4A727T7360",
+   "state": "",
+   "title": "49--ADAPTER ASSEMBLY,SPECI",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "c8440b51698f4a88bb5dc74eeb8601d8": {
    "active": true,
    "agency": "Dept of Defense",
@@ -11920,6 +11888,31 @@
    "title": "48--VALVE,REGULATING,TEMPE",
    "type": "Combined Synopsis/Solicitation"
   },
+  "ceae08905c8944169dc2f5d7b754ab9b": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2026-12-24",
+   "firstSeen": "2026-12-24",
+   "id": "ceae08905c8944169dc2f5d7b754ab9b",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/ceae08905c8944169dc2f5d7b754ab9b/view",
+   "naics": "561730",
+   "office": "Western Region",
+   "poc": {
+    "email": "crystal.keys@bia.gov",
+    "name": "Keys, Crystal",
+    "phone": "4059336016"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A1127Q0092",
+   "state": "",
+   "title": "S--Eastern Nevada Agency - Landscaping Services",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "cf009928c42d4fb8b085623e3b125cc1": {
    "active": true,
    "agency": "Dept of Defense",
@@ -12103,7 +12096,6 @@
    "deadline": "2026-12-30",
    "firstSeen": "2026-12-23",
    "id": "d42626d8da6b4384b1d237c384fff342",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/d42626d8da6b4384b1d237c384fff342/view",
    "naics": "332722",
    "office": "Dla Aviation",
@@ -12662,31 +12654,6 @@
    "solnum": "SPE7M427T4362",
    "state": "",
    "title": "43--FILTER ELEMENT,FLUID",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "dd00fc4bd1dc434b9e6b88f19fd4db12": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "dd00fc4bd1dc434b9e6b88f19fd4db12",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/dd00fc4bd1dc434b9e6b88f19fd4db12/view",
-   "naics": "332722",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T085X",
-   "state": "",
-   "title": "53--BOLT,SHOULDER",
    "type": "Combined Synopsis/Solicitation"
   },
   "dd49a9f0c8ba454d933b9226438f7861": {
@@ -13628,6 +13595,31 @@
    "title": "66--METER,FLOW RATE IND",
    "type": "Combined Synopsis/Solicitation"
   },
+  "ed670cff8aa34967a411944a845721e6": {
+   "active": true,
+   "agency": "Department of the Interior",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-05",
+   "firstSeen": "2026-12-24",
+   "id": "ed670cff8aa34967a411944a845721e6",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/ed670cff8aa34967a411944a845721e6/view",
+   "naics": "325320",
+   "office": "Southern Plains Region",
+   "poc": {
+    "email": "crystal.keys@bia.gov",
+    "name": "Keys, Crystal",
+    "phone": "4059336016"
+   },
+   "posted": "2026-12-23",
+   "setAside": "Indian Small Business Economic Enterprise",
+   "solnum": "140A0327Q0017",
+   "state": "",
+   "title": "Herbicide for Anadarko Agency",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "ee145b4238b44571ab75d61d8ef2a1e0": {
    "active": true,
    "agency": "Department of Justice",
@@ -14171,56 +14163,6 @@
    "title": "59--CONNECTOR BODY,PLUG,EL",
    "type": "Combined Synopsis/Solicitation"
   },
-  "f8b4321dbdd642a8937cdc123a748bc6": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "f8b4321dbdd642a8937cdc123a748bc6",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/f8b4321dbdd642a8937cdc123a748bc6/view",
-   "naics": "332721",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T093P",
-   "state": "",
-   "title": "53--BOLT,MACHINE",
-   "type": "Combined Synopsis/Solicitation"
-  },
-  "f8ce49bf050245d4acdca281ac2fa6fd": {
-   "active": true,
-   "agency": "Dept of Defense",
-   "awardAmount": "",
-   "awardee": "",
-   "city": "",
-   "deadline": "2026-11-23",
-   "firstSeen": "2026-12-13",
-   "id": "f8ce49bf050245d4acdca281ac2fa6fd",
-   "isUpdate": false,
-   "link": "https://sam.gov/workspace/contract/opp/f8ce49bf050245d4acdca281ac2fa6fd/view",
-   "naics": "332991",
-   "office": "Dla Aviation",
-   "poc": {
-    "email": "DibbsBSM@dla.mil",
-    "name": "Questions regarding this solicitation should be emailed to the buyer listed in block 5 of the solicitation document which can be found under the Additional Information link.\nIf the Additional Information link does not work, please go to https://www.dibbs.bsm.dla.mil/Solicitations/ and type the solicitation number in the Global Search box.\n",
-    "phone": ""
-   },
-   "posted": "2026-11-15",
-   "setAside": "Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "solnum": "SPE4A627T082V",
-   "state": "",
-   "title": "31--BEARING,ROLLER,NEED",
-   "type": "Combined Synopsis/Solicitation"
-  },
   "f961af6ac46947819daed2416d8e8cf4": {
    "active": true,
    "agency": "Dept of Defense",
@@ -14494,5 +14436,5 @@
    "type": "Combined Synopsis/Solicitation"
   }
  },
- "updated": "2026-12-23T19:31:41+00:00"
+ "updated": "2026-12-24T19:28:53+00:00"
 }

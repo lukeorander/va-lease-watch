@@ -263,7 +263,6 @@
    "deadline": "2027-01-20",
    "firstSeen": "2026-12-23",
    "id": "13c2125dd13f458194bd351a4f383624",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/13c2125dd13f458194bd351a4f383624/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -927,6 +926,31 @@
    "title": "Middletown NY Vet Center New/Replacing Lease",
    "type": "Sources Sought"
   },
+  "40223026436e4d569e924ea6d0a76312": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-01-15",
+   "firstSeen": "2026-12-24",
+   "id": "40223026436e4d569e924ea6d0a76312",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/40223026436e4d569e924ea6d0a76312/view",
+   "naics": "531120",
+   "office": "248-Network Contract Office 8 (36C248)",
+   "poc": {
+    "email": "javier.correaochoa@va.gov",
+    "name": "Javier Correa Ochoa",
+    "phone": "786-299-2659"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "36C24826R0042",
+   "state": "",
+   "title": "X1DB--FY27 New: Primary Care Clinic Vero Beach New Lease",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "408de9936a124779b0173e8deb642764": {
    "active": true,
    "awardAmount": "",
@@ -1390,6 +1414,31 @@
    "state": "",
    "title": "X1DB--New Lease Relocation Carmel CBOC",
    "type": "Sources Sought"
+  },
+  "548931cf0c2e454182f0a8f8adaf70b2": {
+   "active": true,
+   "agency": "Department of Veterans Affairs",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "",
+   "deadline": "2027-02-18",
+   "firstSeen": "2026-12-24",
+   "id": "548931cf0c2e454182f0a8f8adaf70b2",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/548931cf0c2e454182f0a8f8adaf70b2/view",
+   "naics": "531120",
+   "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
+   "poc": {
+    "email": "mayra.rosa@va.gov",
+    "name": "Mayra I Rosa",
+    "phone": "813-834-7971"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "36C10F26R0089",
+   "state": "",
+   "title": "X1DB--Hampden County, MA Outpatient Clinic",
+   "type": "Combined Synopsis/Solicitation"
   },
   "54bef5f54a834a7cb2708338ab069edd": {
    "active": true,
@@ -2835,7 +2884,6 @@
    "deadline": "2027-01-25",
    "firstSeen": "2026-12-23",
    "id": "b0a7922b8555444fac9c0272d143b44f",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/b0a7922b8555444fac9c0272d143b44f/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -4285,5 +4333,5 @@
    "type": "Combined Synopsis/Solicitation"
   }
  },
- "updated": "2026-12-23T19:31:39+00:00"
+ "updated": "2026-12-24T19:28:52+00:00"
 }

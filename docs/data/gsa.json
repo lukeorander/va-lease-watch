@@ -2227,6 +2227,31 @@
    "title": "General Services Administration (GSA) seeks to lease the following space: Mandeville, Louisiana",
    "type": "Justification"
   },
+  "2bf4b5130526424381cfd046b4831b00": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Vernal",
+   "deadline": "",
+   "firstSeen": "2026-12-24",
+   "id": "2bf4b5130526424381cfd046b4831b00",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/2bf4b5130526424381cfd046b4831b00/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "bruce.keyes@gsa.gov",
+    "name": "Bruce Keyes",
+    "phone": "7192375740"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "3UT0204",
+   "state": "UT",
+   "title": "The General Services Administration (GSA) is seeking 1,680 ABOA SF of office space in Vernal, UT (3UT0204)",
+   "type": "Justification"
+  },
   "2ce1f5ccb93a4d2584dd4a54ba9f0906": {
    "active": true,
    "awardAmount": "",
@@ -2564,7 +2589,6 @@
    "deadline": "2027-01-12",
    "firstSeen": "2026-12-23",
    "id": "36037e56844f4facacb28c39c793795c",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/36037e56844f4facacb28c39c793795c/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -2824,7 +2848,6 @@
    "deadline": "2027-01-07",
    "firstSeen": "2026-12-23",
    "id": "39c61db71a5d4105852246fb009bf68f",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/39c61db71a5d4105852246fb009bf68f/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -4747,7 +4770,6 @@
    "deadline": "",
    "firstSeen": "2026-12-23",
    "id": "726d0f6491434dad878f47f26d12e7de",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/726d0f6491434dad878f47f26d12e7de/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -5398,6 +5420,31 @@
    "title": "Lease of Office Space in NE Buffalo / Williamsville, New York - Request for Lease Proposals (RLP) #26NAT01 - Office Space",
    "type": "Combined Synopsis/Solicitation"
   },
+  "85f825ded77e40508c7c96ff4f65cbd8": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Spokane",
+   "deadline": "2027-02-03",
+   "firstSeen": "2026-12-24",
+   "id": "85f825ded77e40508c7c96ff4f65cbd8",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/85f825ded77e40508c7c96ff4f65cbd8/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "Jose.l.Chaires@gsa.gov",
+    "name": "Jose Chaires",
+    "phone": "(510) 407-2080"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "2WA0660A",
+   "state": "WA",
+   "title": "General Services Administration (GSA) seeks to lease office space in Spokane, WA",
+   "type": "Presolicitation"
+  },
   "864988f1306c4c06b192fedb490a88ad": {
    "active": true,
    "awardAmount": "",
@@ -5502,7 +5549,6 @@
    "deadline": "2027-01-12",
    "firstSeen": "2026-12-23",
    "id": "87eae48955294247b689299bd3e96fb4",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/87eae48955294247b689299bd3e96fb4/view",
    "naics": "531120",
    "office": "Pbs Office Of Leasing",
@@ -6941,6 +6987,31 @@
    "state": "CT",
    "title": "Justification of Other Than Full and Open Competition",
    "type": "Justification"
+  },
+  "af1f14535b4e457a9a83e57eba6c53fd": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Jacksonville",
+   "deadline": "2027-01-21",
+   "firstSeen": "2026-12-24",
+   "id": "af1f14535b4e457a9a83e57eba6c53fd",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/af1f14535b4e457a9a83e57eba6c53fd/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "spencer.parsons@gsa.gov",
+    "name": "Spencer Parsons - PRAA-C",
+    "phone": "9726921513"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "0FL2441_",
+   "state": "FL",
+   "title": "US Government wants to lease space in Jacksonville, FL",
+   "type": "Solicitation"
   },
   "af324b67780d46958747d35abf681dca": {
    "active": true,
@@ -9356,6 +9427,31 @@
    "title": "General Services Administration (GSA) Lease: Office Space Muskogee, Oklahoma",
    "type": "Award Notice"
   },
+  "e830d553ce334c92a8fd892f78fcf647": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Los Angeles",
+   "deadline": "2027-01-15",
+   "firstSeen": "2026-12-24",
+   "id": "e830d553ce334c92a8fd892f78fcf647",
+   "isUpdate": false,
+   "link": "https://sam.gov/workspace/contract/opp/e830d553ce334c92a8fd892f78fcf647/view",
+   "naics": "531120",
+   "office": "Pbs R00 Center For Broker Services",
+   "poc": {
+    "email": "Jose.l.Chaires@gsa.gov",
+    "name": "Jose Chaires",
+    "phone": "(510) 407-2080"
+   },
+   "posted": "2026-12-23",
+   "setAside": "",
+   "solnum": "6CA1181",
+   "state": "CA",
+   "title": "General Services Administration (GSA) seeks to lease office space in Los Angeles, CA",
+   "type": "Presolicitation"
+  },
   "e8414219de54459b90564ad9d02a6a84": {
    "active": true,
    "awardAmount": "",
@@ -9693,7 +9789,6 @@
    "deadline": "2027-01-08",
    "firstSeen": "2026-12-23",
    "id": "ee31551120ae4309a033959f99260aae",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/ee31551120ae4309a033959f99260aae/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -10375,5 +10470,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-23T19:31:39+00:00"
+ "updated": "2026-12-24T19:28:53+00:00"
 }
