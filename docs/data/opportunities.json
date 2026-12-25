@@ -935,7 +935,6 @@
    "deadline": "2027-01-15",
    "firstSeen": "2026-12-24",
    "id": "40223026436e4d569e924ea6d0a76312",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/40223026436e4d569e924ea6d0a76312/view",
    "naics": "531120",
    "office": "248-Network Contract Office 8 (36C248)",
@@ -1424,7 +1423,6 @@
    "deadline": "2027-02-18",
    "firstSeen": "2026-12-24",
    "id": "548931cf0c2e454182f0a8f8adaf70b2",
-   "isUpdate": true,
    "link": "https://sam.gov/workspace/contract/opp/548931cf0c2e454182f0a8f8adaf70b2/view",
    "naics": "531120",
    "office": "Office Of Construction &  Facilities Mgmt (36C10F)",
@@ -4333,5 +4331,5 @@
    "type": "Combined Synopsis/Solicitation"
   }
  },
- "updated": "2026-12-24T19:28:52+00:00"
+ "updated": "2026-12-25T19:16:08+00:00"
 }

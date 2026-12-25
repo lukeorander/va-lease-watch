@@ -5043,6 +5043,31 @@
    "title": "U.S. Government Seeks to Lease Office and Related Space in Lexington, KY",
    "type": "Presolicitation"
   },
+  "7a8a9c80cb324881a94f2a18f00565c2": {
+   "active": true,
+   "agency": "General Services Administration",
+   "awardAmount": "",
+   "awardee": "",
+   "city": "Jackson",
+   "deadline": "2027-01-07",
+   "firstSeen": "2026-12-25",
+   "id": "7a8a9c80cb324881a94f2a18f00565c2",
+   "isUpdate": true,
+   "link": "https://sam.gov/workspace/contract/opp/7a8a9c80cb324881a94f2a18f00565c2/view",
+   "naics": "531120",
+   "office": "Pbs Office Of Leasing",
+   "poc": {
+    "email": "thomas.roberts@gsa.gov",
+    "name": "Thomas Roberts",
+    "phone": "8172017519"
+   },
+   "posted": "2026-12-24",
+   "setAside": "",
+   "solnum": "6MS0161",
+   "state": "MS",
+   "title": "Lease of Office Space within Jackson, MS. Request for Lease Proposals (RLP) #26NAT01",
+   "type": "Combined Synopsis/Solicitation"
+  },
   "7c435f876f1346fa9ede887dc0282ebd": {
    "active": true,
    "agency": "General Services Administration",
@@ -5429,7 +5454,6 @@
    "deadline": "2027-02-03",
    "firstSeen": "2026-12-24",
    "id": "85f825ded77e40508c7c96ff4f65cbd8",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/85f825ded77e40508c7c96ff4f65cbd8/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -6997,7 +7021,6 @@
    "deadline": "2027-01-21",
    "firstSeen": "2026-12-24",
    "id": "af1f14535b4e457a9a83e57eba6c53fd",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/af1f14535b4e457a9a83e57eba6c53fd/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -9436,7 +9459,6 @@
    "deadline": "2027-01-15",
    "firstSeen": "2026-12-24",
    "id": "e830d553ce334c92a8fd892f78fcf647",
-   "isUpdate": false,
    "link": "https://sam.gov/workspace/contract/opp/e830d553ce334c92a8fd892f78fcf647/view",
    "naics": "531120",
    "office": "Pbs R00 Center For Broker Services",
@@ -10470,5 +10492,5 @@
    "type": "Solicitation"
   }
  },
- "updated": "2026-12-24T19:28:53+00:00"
+ "updated": "2026-12-25T19:16:09+00:00"
 }
